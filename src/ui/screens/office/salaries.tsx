@@ -168,14 +168,6 @@ export function Salaries() {
           <table class="t" id="payroll-grid">
             <thead><tr>{th('name', 'Player')}{th('pos', 'Pos')}{th('age', 'Age', 'r')}{th('end', 'Signed through', 'c')}{years.map((y, i) => th(`y${i}`, String(y), 'r', i === 0 ? 'This league year' : undefined))}</tr></thead>
             <tbody>
-              {sorted.map(r => (
-                <tr>
-                  <td><PlayerLink id={r.p.id} /> {STATUS[r.p.status] && <span class="dim small" title={STATUS[r.p.status]}>{r.p.status}</span>} {r.p.contract?.tag && <Pill kind="info">{r.p.contract.tag === 'franchise' ? 'Franchise tag' : r.p.contract.tag === 'transition' ? 'Transition tag' : 'Tender'}</Pill>}</td>
-                  <td>{r.p.pos}</td><td class="r">{r.p.age}</td>
-                  <td class="c">{r.last} {r.expiring && <Pill kind="warn">Expiring: {r.fa}</Pill>}{r.p.extension && <Pill kind="good">Extended</Pill>}</td>
-                  {years.map((_, i) => cell(r, i))}
-                </tr>
-              ))}
               {mode === 'hit' ? <>
                 <tr class="office-total"><td colSpan={4}>All {rows.length} contracts</td>{years.map((_, i) => <td class="r"><Money v={total(i)} d={2} /></td>)}</tr>
                 <tr class="office-sub"><td colSpan={4} title="Charges for players no longer on the roster (team dead money plus void-year charges)">Dead money</td>{years.map((y, i) => <td class="r" title={`Booked ${fmtMoney(dead(y), 2)}${sums[i].voidCharges ? ` + void-year charges ${fmtMoney(sums[i].voidCharges, 2)}` : ''}`}><Money v={sums[i].deadMoney} d={2} /></td>)}</tr>
@@ -187,6 +179,14 @@ export function Salaries() {
                 <tr class="office-sub"><td colSpan={4}>Owner's cash budget</td><td class="r"><Money v={t.finance.cashBudget} d={2} /></td>{years.slice(1).map(() => <td class="r dim">not set</td>)}</tr>
                 <tr class="office-total"><td colSpan={4}>Under / over budget</td><td class="r"><Money v={t.finance.cashBudget - total(0)} d={2} sign /></td>{years.slice(1).map(() => <td class="r dim">-</td>)}</tr>
               </>}
+              {sorted.map(r => (
+                <tr>
+                  <td><PlayerLink id={r.p.id} /> {STATUS[r.p.status] && <span class="dim small" title={STATUS[r.p.status]}>{r.p.status}</span>} {r.p.contract?.tag && <Pill kind="info">{r.p.contract.tag === 'franchise' ? 'Franchise tag' : r.p.contract.tag === 'transition' ? 'Transition tag' : 'Tender'}</Pill>}</td>
+                  <td>{r.p.pos}</td><td class="r">{r.p.age}</td>
+                  <td class="c">{r.last} {r.expiring && <Pill kind="warn">Expiring: {r.fa}</Pill>}{r.p.extension && <Pill kind="good">Extended</Pill>}</td>
+                  {years.map((_, i) => cell(r, i))}
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>

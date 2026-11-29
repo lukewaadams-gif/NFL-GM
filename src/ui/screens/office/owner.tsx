@@ -34,7 +34,7 @@ export function Owner() {
   return (
     <div class="stack">
       <OfficeNav here="owner" links={['finances', 'accounting', 'personnel']} />
-      {owner && <div class="speech" id="owner-is-you"><b>You own this club.</b> As owner and general manager you answer to nobody: you cannot be fired, the goals below are your own yardstick, and you set the ticket price and budgets yourself on the Finances page. {o.name} is listed as the previous owner's profile for the club's spending habits.</div>}
+      {owner && <div class="speech" id="owner-is-you"><b>You own this club.</b> As owner and general manager you answer to nobody: you cannot be fired, the goals below are your own yardstick, and you set the ticket price and budgets yourself on the Finances page. The profile below still shapes the cash budget the club works to.</div>}
       <div class="grid cols-3">
         <Panel title="Owner">
           <div class="big bold" style={{ marginBottom: '6px' }}>{o.name}</div>

@@ -1,0 +1,48 @@
+/* Trade, scouting and draft screens */
+.deals-boxhead { font-family: var(--display); font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--fg2); margin-bottom: 4px; }
+.deals-subhead { font-family: var(--display); font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--fg2); padding: 8px 10px 4px; border-top: 1px solid var(--line); }
+.deals-asset { padding: 5px 0; border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.deals-asset:first-of-type { border-top: 0; }
+.deals-terms { background: var(--bg2); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; margin-top: 4px; }
+.deals-terms select { max-width: 100%; }
+.deals-traderow .drop { min-height: 150px; }
+.deals-form { display: grid; grid-template-columns: max-content 1fr; gap: 6px 10px; align-items: center; margin-top: 10px; }
+.deals-form > label, .deals-form > span { color: var(--fg2); }
+.deals-offer { border: 1px solid var(--line); border-radius: 5px; padding: 8px 10px; margin-bottom: 8px; background: color-mix(in srgb, var(--panel2) 50%, transparent); }
+.deals-offerrow { display: flex; gap: 10px; align-items: center; padding: 5px 0; border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.deals-wrap { white-space: normal; }
+td .deals-wrap, td.deals-wrap { white-space: normal; min-width: 240px; }
+.deals-grades { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; }
+.deals-stage { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; padding: 3px 8px; border-left: 3px solid var(--line2); }
+.deals-stage.on { border-left-color: var(--good); background: color-mix(in srgb, var(--good) 9%, transparent); }
+.deals-stage b { min-width: 130px; }
+.deals-stagetext { flex-basis: 100%; }
+.deals-poolpips { flex-wrap: wrap; margin-top: 3px; }
+.deals-grid td { padding: 7px 7px; vertical-align: top; }
+.deals-grid tr.deals-nfl td { border-top: 2px solid var(--line2); }
+.deals-cellpips { margin-bottom: 3px; }
+.deals-cellpips button { width: 18px; height: 14px; border-radius: 3px; background: var(--bg); border: 1px solid var(--line2); cursor: pointer; padding: 0; }
+.deals-cellpips button.on { background: var(--accent); border-color: var(--accent); }
+.deals-cellpips button:hover { border-color: var(--fg2); }
+.deals-star { background: none; border: 0; cursor: pointer; font-size: 16px; line-height: 1; color: var(--fg3); padding: 0 4px; }
+.deals-star.on { color: var(--warn); }
+.deals-board tr.deals-over td { border-top: 2px solid var(--good); }
+.deals-board tr.deals-dnd td { opacity: 0.6; }
+.deals-board tr.deals-dnd td:last-child, .deals-board tr.deals-dnd td:nth-last-child(2) { opacity: 1; }
+.deals-count { font-family: var(--display); font-size: 84px; font-weight: 700; line-height: 1; text-align: center; color: var(--fg); }
+.deals-strip { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
+.deals-onclock { border-left: 4px solid var(--line2); padding-left: 10px; min-width: 200px; }
+.deals-onclock.mine { border-left-color: var(--go); }
+.deals-clockteam { font-family: var(--display); font-size: 26px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; line-height: 1.1; }
+.deals-timer { font-family: var(--display); font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.deals-next { flex: 1; min-width: 260px; }
+.deals-chip { border: 1px solid var(--line2); border-radius: 4px; padding: 1px 6px; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.deals-chip.mine { border-color: var(--go); background: color-mix(in srgb, var(--go) 22%, transparent); font-weight: 700; }
+.deals-draftgrid { display: grid; gap: 12px; align-items: start; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.25fr) minmax(0, 1fr); }
+@media (max-width: 1250px) { .deals-draftgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .deals-draftgrid { grid-template-columns: minmax(0, 1fr); } }
+.deals-rec { border: 1px solid var(--line2); border-radius: 5px; padding: 6px 8px; background: var(--panel2); }
+.deals-cardname { font-family: var(--display); font-size: 24px; font-weight: 700; }
+.deals-cardgrid { display: grid; grid-template-columns: repeat(3, max-content minmax(0, 1fr)); gap: 3px 10px; }
+@media (max-width: 900px) { .deals-cardgrid { grid-template-columns: max-content minmax(0, 1fr); } }
+.deals-needs td { vertical-align: top; }

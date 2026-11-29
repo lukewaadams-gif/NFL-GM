@@ -74,12 +74,12 @@ function YourStaff() {
     { key: 'name', label: 'Name', render: r => r.c ? <CoachLink id={r.c.id} /> : <span class="warn">Vacant{s.flags[`proposal_${r.role}`] ? ': see the proposal below' : r.role === 'HC' ? ': hire one under Available' : ''}</span> },
     { key: 'age', label: 'Age', align: 'r', render: r => r.c?.age ?? '' },
     { key: 'ovr', label: 'Overall', render: r => r.c ? <Grade v={coachOverall(r.c)} /> : null },
-    { key: 'scheme', label: 'Scheme', render: r => r.c ? <span title={SCHEME[r.c.scheme]?.blurb}>{schemeName(r.c)}{r.c.role === 'HC' && r.c.playCaller && r.c.playCaller !== 'none' && r.c.playCaller !== 'no' ? <span class="dim small"> · calls the {r.c.playCaller === 'yes' ? 'plays' : r.c.playCaller}</span> : null}</span> : null },
-    { key: 'ratings', label: 'Ratings', render: r => r.c ? <Chips list={ratingsOf(r.c)} ratings={r.c.ratings} /> : null },
+    { key: 'scheme', label: 'Scheme', render: r => r.c ? <span class="office-wrap office-scheme" title={SCHEME[r.c.scheme]?.blurb}>{schemeName(r.c)}{r.c.role === 'HC' && r.c.playCaller && r.c.playCaller !== 'none' && r.c.playCaller !== 'no' ? <span class="dim small"> · calls the {r.c.playCaller === 'yes' ? 'plays' : r.c.playCaller}</span> : null}</span> : null },
+    { key: 'ratings', label: 'Ratings', width: '36%', render: r => r.c ? <Chips list={ratingsOf(r.c)} ratings={r.c.ratings} /> : null },
     { key: 'rep', label: 'Reputation', render: r => r.c ? <Grade v={r.c.ratings.reputation} /> : null },
     { key: 'sal', label: 'Salary', align: 'r', render: r => r.c ? <Money v={r.c.contract.salary} d={2} /> : null },
     { key: 'yrs', label: 'Years left', align: 'r', render: r => r.c ? <span class={r.c.contract.years <= 1 ? 'warn' : ''}>{r.c.contract.years}</span> : null },
-    { key: 'act', label: '', align: 'r', render: r => r.c ? <ConfirmButton id={`fire-${r.role}`} danger label={`Fire ${COACH_LABEL[r.role].toLowerCase()}`} confirm={`Confirm: fire ${r.c.name}${buyout(r.c) ? ` (buyout ${fmtMoney(buyout(r.c), 2)})` : ''}`} onConfirm={() => { act(st => fireCoach(st, st.userTeam, r.role)); toast(`${r.c!.name} has been fired.`); }} /> : null },
+    { key: 'act', label: '', align: 'r', render: r => r.c ? <ConfirmButton id={`fire-${r.role}`} danger label="Fire" title={`Fire ${COACH_LABEL[r.role].toLowerCase()} ${r.c.name}`} confirm={`Confirm: fire ${r.c.name}${buyout(r.c) ? ` (buyout ${fmtMoney(buyout(r.c), 2)})` : ''}`} onConfirm={() => { act(st => fireCoach(st, st.userTeam, r.role)); toast(`${r.c!.name} has been fired.`); }} /> : null },
   ];
   const staffCols: Col<typeof staffRows[number]>[] = [
     { key: 'job', label: 'Job', render: r => <span title={WHAT[r.role]}>{STAFF_LABEL[r.role]}</span> },
@@ -91,7 +91,7 @@ function YourStaff() {
     { key: 'pref', label: 'Leaning', render: r => r.st && r.role === 'SCOUT' ? SCOUT_PREF_LABEL(r.st.pref) : <span class="dim">-</span> },
     { key: 'sal', label: 'Salary', align: 'r', render: r => r.st ? <Money v={r.st.contract.salary} d={2} /> : null },
     { key: 'yrs', label: 'Years left', align: 'r', render: r => r.st ? <span class={r.st.contract.years <= 1 ? 'warn' : ''}>{r.st.contract.years}</span> : null },
-    { key: 'act', label: '', align: 'r', render: r => r.st ? <ConfirmButton id={`fire-${r.role}`} danger label={`Fire ${STAFF_LABEL[r.role].toLowerCase()}`} confirm={`Confirm: fire ${r.st.name}`} onConfirm={() => { act(st => fireStaff(st, r.role)); toast(`${r.st!.name} has been let go.`); }} /> : null },
+    { key: 'act', label: '', align: 'r', render: r => r.st ? <ConfirmButton id={`fire-${r.role}`} danger label="Fire" title={`Fire ${STAFF_LABEL[r.role].toLowerCase()} ${r.st.name}`} confirm={`Confirm: fire ${r.st.name}`} onConfirm={() => { act(st => fireStaff(st, r.role)); toast(`${r.st!.name} has been let go.`); }} /> : null },
   ];
   return (
     <div class="stack">

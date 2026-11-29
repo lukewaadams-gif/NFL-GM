@@ -88,7 +88,7 @@ export function Finances() {
           ]} />
           <div style={{ marginTop: '8px' }}>
             <div class="small muted">Attendance by home game, {d.latestSeason}</div>
-            <Spark values={d.att} w={320} h={60} max={t.stadiumCapacity} color="var(--good)" />
+            <Spark values={d.att} w={320} h={60} min={Math.round(Math.min(...d.att, t.stadiumCapacity) * 0.9)} max={t.stadiumCapacity} color="var(--good)" />
           </div>
           {owner && s.settings.auto.ticketPrice === 'staff' && <Note>Ticket pricing is delegated to your staff in the automation settings; a price you set here can be changed by them.</Note>}
         </Panel>

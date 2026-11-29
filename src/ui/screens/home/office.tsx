@@ -177,7 +177,7 @@ function Injuries() {
     { key: 'name', label: 'Player', render: p => <PlayerLink id={p.id} /> },
     { key: 'inj', label: 'Injury', render: p => p.inj!.desc },
     { key: 'out', label: 'Out', align: 'r', sort: left, render: p => (p.inj!.seasonEnding ? <span class="bad">Season</span> : p.inj!.weeksLeft ? `${p.inj!.weeksLeft} wk` : 'Day to day') },
-    { key: 'st', label: 'List', render: p => (p.status === 'IR' ? <Pill kind="bad">Injured reserve</Pill> : p.status === 'PUP' ? <Pill kind="warn">PUP</Pill> : <span class="dim">Active roster</span>) },
+    { key: 'st', label: 'List', render: p => (p.status === 'IR' ? <Pill kind="bad">IR</Pill> : p.status === 'PUP' ? <Pill kind="warn">PUP</Pill> : <span class="dim">Active</span>) },
   ];
   return <Panel title="Team Injuries" flush right={<button class="btn sm" id="office-open-injuries" onClick={() => go('injuries')}>Injury report</button>}><Table rows={rows} cols={cols} initialSort="out" rowKey={p => p.id} empty="Nobody is injured." maxHeight={260} /></Panel>;
 }

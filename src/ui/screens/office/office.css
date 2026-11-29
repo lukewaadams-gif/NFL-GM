@@ -51,3 +51,6 @@ table.t.office-sheet td.why { white-space: normal; color: var(--fg2); min-width:
 .office-list { margin: 0; padding-left: 18px; } .office-list li { margin: 2px 0; }
 .office-wrap { white-space: normal !important; }
 .office-form { display: grid; grid-template-columns: max-content 1fr; gap: 8px 12px; align-items: center; }
+.office-scheme { display: inline-block; max-width: 300px; }
+table.t td .office-chips { white-space: normal; }
+.office-ledger { grid-template-columns: 220px 100px 1fr; }

@@ -57,7 +57,7 @@ export function CoachProfile({ id }: { id: string }) {
             ['Age', c.age],
             ['Scheme', schemeName(c)],
             ...(sch ? [['System family', <span>{sch.name}{sch.front ? <span class="dim"> · {sch.front} front</span> : null}</span>] as [any, any]] : []),
-            ['Play-calling', <span class="office-wrap">{calls}</span>],
+            ['Play-calling', <span class="office-wrap">{calls.charAt(0).toUpperCase() + calls.slice(1)}</span>],
             ['Contract', c.team ? <span><Money v={c.contract.salary} d={2} /> a year, {c.contract.years} year{c.contract.years === 1 ? '' : 's'} left</span> : ask ? <span>Asking <Money v={ask.salary} d={2} /> a year for {ask.years} years</span> : '-'],
             ...(c.role === 'HC' ? [['Head-coaching record', rec && games ? <span class="num">{rec.w}-{rec.l}{rec.t ? `-${rec.t}` : ''} <span class="dim">({(100 * (rec.w + rec.t / 2) / games).toFixed(1)}%)</span>{rec.pw + rec.pl > 0 && <span class="dim"> · playoffs {rec.pw}-{rec.pl}</span>}</span> : <span class="dim">No games as a head coach</span>] as [any, any]] : []),
             ...(c.role === 'HC' && c.team ? [['Hot seat', <div class="row tight"><div class="grow"><Track v={c.hotSeat ?? 0} max={100} color={(c.hotSeat ?? 0) >= 50 ? 'var(--bad)' : (c.hotSeat ?? 0) >= 25 ? 'var(--warn)' : 'var(--good)'} /></div><span>{hot(c.hotSeat ?? 0)} <span class="dim num">{c.hotSeat ?? 0}</span></span></div>] as [any, any]] : []),
@@ -82,7 +82,7 @@ export function CoachProfile({ id }: { id: string }) {
           {tend.length ? <div class="office-meter">
             {tend.flatMap(d => { const v = c.tend[d.key] as number; const avg = DEFAULT_TEND[d.key]; const diff = v - avg;
               return [<span class="lbl" title={d.why}>{d.label}</span>, <Track v={v} max={d.key === 'passRate' || d.key === 'shotgun' || d.key === 'motion' || d.key === 'fourthDown' || d.key === 'lightBox' ? 1 : 0.6} mark={avg} color={d.side === 'def' ? 'var(--warn)' : 'var(--info)'} />,
-                <span class="val num" title={`League average ${(avg * 100).toFixed(0)}%`}>{(v * 100).toFixed(0)}% <span class={`small ${Math.abs(diff) < 0.03 ? 'dim' : diff > 0 ? 'good' : 'bad'}`}>{diff >= 0 ? '+' : ''}{(diff * 100).toFixed(0)}</span></span>]; })}
+                <span class="val num" title={`League average ${(avg * 100).toFixed(0)}%`}>{(v * 100).toFixed(0)}% <span class={`small ${Math.abs(diff) < 0.03 ? 'dim' : 'info'}`}>{diff >= 0 ? '+' : ''}{(diff * 100).toFixed(0)}</span></span>]; })}
           </div> : <div class="dim">{c.role === 'STC' ? 'Special teams coordinators have no offensive or defensive tendencies.' : 'No tendencies on file: he has not called plays in the league.'}</div>}
           <Note>These feed the game simulation when he calls the plays. The small number is the gap to the league average in percentage points.</Note>
         </Panel>

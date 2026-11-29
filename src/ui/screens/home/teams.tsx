@@ -131,7 +131,7 @@ export function TeamPage({ id }: { id?: string }) {
                   <tr key={p.id}>
                     <td class="muted">{p.pos}</td><td><PlayerLink id={p.id} />{p.onBlock ? <span class="info small"> on the block</span> : null}</td><td class="r">{Math.floor(p.age)}</td><td class="r">{p.exp}</td>
                     <td class="r"><Rt v={v.ovr} /></td><td class="r"><Rt v={v.schemeOvr} /></td><td class="r"><Rt v={v.pot} dim /></td>
-                    <td>{st ? <Pill kind={st[1]}>{st[0]}</Pill> : null}{p.inj ? <span class="bad small"> {p.inj.desc}{p.inj.seasonEnding ? ' (season)' : p.inj.weeksLeft ? ` (${p.inj.weeksLeft} wk)` : ''}</span> : !st ? <span class="dim">Active</span> : null}</td>
+                    <td>{st ? <Pill kind={st[1]}>{st[0]}</Pill> : null}{p.inj && !(st && /^Injured \(/.test(p.inj.desc)) ? <span class="bad small"> {p.inj.desc}{p.inj.seasonEnding ? ' (season)' : p.inj.weeksLeft ? ` (${p.inj.weeksLeft} wk)` : ''}</span> : !st ? <span class="dim">Active</span> : p.inj?.seasonEnding ? <span class="bad small"> out for the season</span> : null}</td>
                     <td class="r"><Money v={p.contract?.apy} /></td><td class="r">{p.contract ? Math.max(left, 0) : <span class="dim">-</span>}</td>
                   </tr>
                 )];
