@@ -1,0 +1,579 @@
+{
+ "ARI": {
+  "owner": {
+   "name": "Michael Bidwill",
+   "patience": 45,
+   "spending": 40,
+   "meddling": 55
+  },
+  "stadiumCapacity": 63400,
+  "market": 3,
+  "fanLoyalty": 50,
+  "gm": {
+   "name": "Monti Ossenfort",
+   "tradeFreq": 60,
+   "favorPicks": 65,
+   "faSpend": 45,
+   "risk": 45
+  }
+ },
+ "ATL": {
+  "owner": {
+   "name": "Arthur Blank",
+   "patience": 55,
+   "spending": 75,
+   "meddling": 45
+  },
+  "stadiumCapacity": 71000,
+  "market": 4,
+  "fanLoyalty": 50,
+  "gm": {
+   "name": "Ian Cunningham",
+   "tradeFreq": 50,
+   "favorPicks": 55,
+   "faSpend": 55,
+   "risk": 50
+  }
+ },
+ "BAL": {
+  "owner": {
+   "name": "Steve Bisciotti",
+   "patience": 80,
+   "spending": 65,
+   "meddling": 25
+  },
+  "stadiumCapacity": 70700,
+  "market": 3,
+  "fanLoyalty": 80,
+  "gm": {
+   "name": "Eric DeCosta",
+   "tradeFreq": 55,
+   "favorPicks": 70,
+   "faSpend": 40,
+   "risk": 45
+  }
+ },
+ "BUF": {
+  "owner": {
+   "name": "Terry Pegula",
+   "patience": 65,
+   "spending": 65,
+   "meddling": 35
+  },
+  "stadiumCapacity": 62000,
+  "market": 2,
+  "fanLoyalty": 90,
+  "gm": {
+   "name": "Brandon Beane",
+   "tradeFreq": 60,
+   "favorPicks": 45,
+   "faSpend": 55,
+   "risk": 50
+  }
+ },
+ "CAR": {
+  "owner": {
+   "name": "David Tepper",
+   "patience": 25,
+   "spending": 85,
+   "meddling": 80
+  },
+  "stadiumCapacity": 74900,
+  "market": 3,
+  "fanLoyalty": 60,
+  "gm": {
+   "name": "Dan Morgan",
+   "tradeFreq": 50,
+   "favorPicks": 55,
+   "faSpend": 60,
+   "risk": 50
+  }
+ },
+ "CHI": {
+  "owner": {
+   "name": "George McCaskey",
+   "patience": 55,
+   "spending": 60,
+   "meddling": 35
+  },
+  "stadiumCapacity": 61500,
+  "market": 5,
+  "fanLoyalty": 85,
+  "gm": {
+   "name": "Ryan Poles",
+   "tradeFreq": 65,
+   "favorPicks": 50,
+   "faSpend": 65,
+   "risk": 55
+  }
+ },
+ "CIN": {
+  "owner": {
+   "name": "Mike Brown",
+   "patience": 85,
+   "spending": 25,
+   "meddling": 60
+  },
+  "stadiumCapacity": 65500,
+  "market": 2,
+  "fanLoyalty": 65,
+  "gm": {
+   "name": "Duke Tobin",
+   "tradeFreq": 20,
+   "favorPicks": 60,
+   "faSpend": 30,
+   "risk": 40
+  }
+ },
+ "CLE": {
+  "owner": {
+   "name": "Jimmy Haslam",
+   "patience": 30,
+   "spending": 85,
+   "meddling": 70
+  },
+  "stadiumCapacity": 67400,
+  "market": 3,
+  "fanLoyalty": 85,
+  "gm": {
+   "name": "Andrew Berry",
+   "tradeFreq": 70,
+   "favorPicks": 55,
+   "faSpend": 60,
+   "risk": 65
+  }
+ },
+ "DAL": {
+  "owner": {
+   "name": "Jerry Jones",
+   "patience": 50,
+   "spending": 70,
+   "meddling": 99
+  },
+  "stadiumCapacity": 80000,
+  "market": 5,
+  "fanLoyalty": 90,
+  "gm": {
+   "name": "Jerry Jones",
+   "tradeFreq": 55,
+   "favorPicks": 45,
+   "faSpend": 40,
+   "risk": 60
+  }
+ },
+ "DEN": {
+  "owner": {
+   "name": "Greg Penner",
+   "patience": 60,
+   "spending": 90,
+   "meddling": 40
+  },
+  "stadiumCapacity": 76100,
+  "market": 3,
+  "fanLoyalty": 85,
+  "gm": {
+   "name": "George Paton",
+   "tradeFreq": 55,
+   "favorPicks": 45,
+   "faSpend": 65,
+   "risk": 55
+  }
+ },
+ "DET": {
+  "owner": {
+   "name": "Sheila Ford Hamp",
+   "patience": 75,
+   "spending": 70,
+   "meddling": 25
+  },
+  "stadiumCapacity": 65000,
+  "market": 4,
+  "fanLoyalty": 80,
+  "gm": {
+   "name": "Brad Holmes",
+   "tradeFreq": 65,
+   "favorPicks": 60,
+   "faSpend": 45,
+   "risk": 65
+  }
+ },
+ "GB": {
+  "owner": {
+   "name": "Ed Policy (team president)",
+   "patience": 85,
+   "spending": 55,
+   "meddling": 15
+  },
+  "stadiumCapacity": 81400,
+  "market": 1,
+  "fanLoyalty": 99,
+  "gm": {
+   "name": "Brian Gutekunst",
+   "tradeFreq": 55,
+   "favorPicks": 75,
+   "faSpend": 40,
+   "risk": 55
+  }
+ },
+ "HOU": {
+  "owner": {
+   "name": "Cal McNair",
+   "patience": 55,
+   "spending": 65,
+   "meddling": 45
+  },
+  "stadiumCapacity": 72200,
+  "market": 4,
+  "fanLoyalty": 65,
+  "gm": {
+   "name": "Nick Caserio",
+   "tradeFreq": 75,
+   "favorPicks": 50,
+   "faSpend": 55,
+   "risk": 50
+  }
+ },
+ "IND": {
+  "owner": {
+   "name": "Carlie Irsay-Gordon",
+   "patience": 55,
+   "spending": 60,
+   "meddling": 50
+  },
+  "stadiumCapacity": 67000,
+  "market": 2,
+  "fanLoyalty": 70,
+  "gm": {
+   "name": "Chris Ballard",
+   "tradeFreq": 35,
+   "favorPicks": 70,
+   "faSpend": 30,
+   "risk": 45
+  }
+ },
+ "JAX": {
+  "owner": {
+   "name": "Shad Khan",
+   "patience": 40,
+   "spending": 70,
+   "meddling": 45
+  },
+  "stadiumCapacity": 67800,
+  "market": 2,
+  "fanLoyalty": 55,
+  "gm": {
+   "name": "James Gladstone",
+   "tradeFreq": 80,
+   "favorPicks": 65,
+   "faSpend": 50,
+   "risk": 70
+  }
+ },
+ "KC": {
+  "owner": {
+   "name": "Clark Hunt",
+   "patience": 80,
+   "spending": 60,
+   "meddling": 20
+  },
+  "stadiumCapacity": 76400,
+  "market": 2,
+  "fanLoyalty": 90,
+  "gm": {
+   "name": "Brett Veach",
+   "tradeFreq": 65,
+   "favorPicks": 55,
+   "faSpend": 50,
+   "risk": 60
+  }
+ },
+ "LV": {
+  "owner": {
+   "name": "Mark Davis",
+   "patience": 25,
+   "spending": 55,
+   "meddling": 65
+  },
+  "stadiumCapacity": 65000,
+  "market": 3,
+  "fanLoyalty": 80,
+  "gm": {
+   "name": "John Spytek",
+   "tradeFreq": 55,
+   "favorPicks": 55,
+   "faSpend": 60,
+   "risk": 50
+  }
+ },
+ "LAC": {
+  "owner": {
+   "name": "Dean Spanos",
+   "patience": 60,
+   "spending": 45,
+   "meddling": 40
+  },
+  "stadiumCapacity": 70200,
+  "market": 5,
+  "fanLoyalty": 40,
+  "gm": {
+   "name": "Joe Hortiz",
+   "tradeFreq": 45,
+   "favorPicks": 65,
+   "faSpend": 40,
+   "risk": 45
+  }
+ },
+ "LA": {
+  "owner": {
+   "name": "Stan Kroenke",
+   "patience": 65,
+   "spending": 80,
+   "meddling": 30
+  },
+  "stadiumCapacity": 70200,
+  "market": 5,
+  "fanLoyalty": 50,
+  "gm": {
+   "name": "Les Snead",
+   "tradeFreq": 85,
+   "favorPicks": 35,
+   "faSpend": 60,
+   "risk": 70
+  }
+ },
+ "MIA": {
+  "owner": {
+   "name": "Stephen Ross",
+   "patience": 35,
+   "spending": 85,
+   "meddling": 60
+  },
+  "stadiumCapacity": 65300,
+  "market": 4,
+  "fanLoyalty": 60,
+  "gm": {
+   "name": "Jon-Eric Sullivan",
+   "tradeFreq": 50,
+   "favorPicks": 70,
+   "faSpend": 40,
+   "risk": 50
+  }
+ },
+ "MIN": {
+  "owner": {
+   "name": "Zygi Wilf",
+   "patience": 55,
+   "spending": 80,
+   "meddling": 40
+  },
+  "stadiumCapacity": 66900,
+  "market": 3,
+  "fanLoyalty": 80,
+  "gm": {
+   "name": "Rob Brzezinski",
+   "tradeFreq": 50,
+   "favorPicks": 50,
+   "faSpend": 60,
+   "risk": 45
+  }
+ },
+ "NE": {
+  "owner": {
+   "name": "Robert Kraft",
+   "patience": 45,
+   "spending": 70,
+   "meddling": 50
+  },
+  "stadiumCapacity": 65900,
+  "market": 4,
+  "fanLoyalty": 85,
+  "gm": {
+   "name": "Eliot Wolf",
+   "tradeFreq": 55,
+   "favorPicks": 60,
+   "faSpend": 65,
+   "risk": 50
+  }
+ },
+ "NO": {
+  "owner": {
+   "name": "Gayle Benson",
+   "patience": 70,
+   "spending": 75,
+   "meddling": 25
+  },
+  "stadiumCapacity": 73200,
+  "market": 2,
+  "fanLoyalty": 80,
+  "gm": {
+   "name": "Mickey Loomis",
+   "tradeFreq": 60,
+   "favorPicks": 35,
+   "faSpend": 55,
+   "risk": 60
+  }
+ },
+ "NYG": {
+  "owner": {
+   "name": "John Mara",
+   "patience": 50,
+   "spending": 70,
+   "meddling": 45
+  },
+  "stadiumCapacity": 82500,
+  "market": 5,
+  "fanLoyalty": 80,
+  "gm": {
+   "name": "Joe Schoen",
+   "tradeFreq": 55,
+   "favorPicks": 55,
+   "faSpend": 55,
+   "risk": 55
+  }
+ },
+ "NYJ": {
+  "owner": {
+   "name": "Woody Johnson",
+   "patience": 25,
+   "spending": 75,
+   "meddling": 85
+  },
+  "stadiumCapacity": 82500,
+  "market": 5,
+  "fanLoyalty": 70,
+  "gm": {
+   "name": "Darren Mougey",
+   "tradeFreq": 65,
+   "favorPicks": 65,
+   "faSpend": 45,
+   "risk": 50
+  }
+ },
+ "PHI": {
+  "owner": {
+   "name": "Jeffrey Lurie",
+   "patience": 60,
+   "spending": 90,
+   "meddling": 45
+  },
+  "stadiumCapacity": 69900,
+  "market": 4,
+  "fanLoyalty": 95,
+  "gm": {
+   "name": "Howie Roseman",
+   "tradeFreq": 95,
+   "favorPicks": 55,
+   "faSpend": 60,
+   "risk": 65
+  }
+ },
+ "PIT": {
+  "owner": {
+   "name": "Art Rooney II",
+   "patience": 95,
+   "spending": 55,
+   "meddling": 25
+  },
+  "stadiumCapacity": 68400,
+  "market": 2,
+  "fanLoyalty": 95,
+  "gm": {
+   "name": "Omar Khan",
+   "tradeFreq": 70,
+   "favorPicks": 45,
+   "faSpend": 55,
+   "risk": 50
+  }
+ },
+ "SF": {
+  "owner": {
+   "name": "Jed York",
+   "patience": 65,
+   "spending": 75,
+   "meddling": 30
+  },
+  "stadiumCapacity": 68500,
+  "market": 4,
+  "fanLoyalty": 75,
+  "gm": {
+   "name": "John Lynch",
+   "tradeFreq": 75,
+   "favorPicks": 45,
+   "faSpend": 55,
+   "risk": 65
+  }
+ },
+ "SEA": {
+  "owner": {
+   "name": "Jody Allen",
+   "patience": 70,
+   "spending": 65,
+   "meddling": 20
+  },
+  "stadiumCapacity": 68700,
+  "market": 3,
+  "fanLoyalty": 85,
+  "gm": {
+   "name": "John Schneider",
+   "tradeFreq": 75,
+   "favorPicks": 55,
+   "faSpend": 50,
+   "risk": 65
+  }
+ },
+ "TB": {
+  "owner": {
+   "name": "Joel Glazer",
+   "patience": 60,
+   "spending": 60,
+   "meddling": 30
+  },
+  "stadiumCapacity": 69200,
+  "market": 3,
+  "fanLoyalty": 55,
+  "gm": {
+   "name": "Jason Licht",
+   "tradeFreq": 50,
+   "favorPicks": 55,
+   "faSpend": 50,
+   "risk": 50
+  }
+ },
+ "TEN": {
+  "owner": {
+   "name": "Amy Adams Strunk",
+   "patience": 30,
+   "spending": 60,
+   "meddling": 55
+  },
+  "stadiumCapacity": 69100,
+  "market": 2,
+  "fanLoyalty": 60,
+  "gm": {
+   "name": "Mike Borgonzi",
+   "tradeFreq": 50,
+   "favorPicks": 60,
+   "faSpend": 50,
+   "risk": 50
+  }
+ },
+ "WAS": {
+  "owner": {
+   "name": "Josh Harris",
+   "patience": 55,
+   "spending": 85,
+   "meddling": 45
+  },
+  "stadiumCapacity": 64000,
+  "market": 4,
+  "fanLoyalty": 65,
+  "gm": {
+   "name": "Adam Peters",
+   "tradeFreq": 65,
+   "favorPicks": 50,
+   "faSpend": 60,
+   "risk": 55
+  }
+ },
+ "_note": "Owner and GM trait numbers are editable estimates (1-99). Minnesota GM needs checking."
+}
