@@ -4,7 +4,8 @@ import { build } from 'vite';
 import preact from '@preact/preset-vite';
 import fs from 'node:fs'; import path from 'node:path';
 const out = path.resolve('dist-page'); fs.rmSync(out, { recursive: true, force: true });
-const res = await build({ plugins: [preact()], logLevel: 'warn', build: { write: false, target: 'es2022', cssCodeSplit: false, rollupOptions: { output: { inlineDynamicImports: true } } } });
+// hosted pages cannot hand the viewer a file, so the download control is left out of this build
+const res = await build({ plugins: [preact()], logLevel: 'warn', define: { 'import.meta.env.VITE_HOSTED': JSON.stringify('1') }, build: { write: false, target: 'es2022', cssCodeSplit: false, rollupOptions: { output: { inlineDynamicImports: true } } } });
 const chunks = (Array.isArray(res) ? res[0] : res).output;
 const js = chunks.find(c => c.type === 'chunk' && c.isEntry).code;
 const css = chunks.filter(c => c.type === 'asset' && c.fileName.endsWith('.css')).map(c => c.source).join('\n');

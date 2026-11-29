@@ -120,7 +120,7 @@ export function App() {
           <button class="iconbtn" onClick={() => setFileMenu(v => !v)}>File ▾</button>
           {fileMenu && <div class="menu" style={{ left: 0, top: '100%' }} onMouseLeave={() => setFileMenu(false)}>
             <button onClick={() => { setFileMenu(false); void saveGame('auto').then(ok => toast(ok ? 'Game saved in this browser' : 'Could not save in this browser')); }}>Save game</button>
-            <button onClick={() => { setFileMenu(false); exportSave(); }}>Download save file</button>
+            {!import.meta.env.VITE_HOSTED && <button onClick={() => { setFileMenu(false); exportSave(); }}>Download save file</button>}
             <button onClick={() => { setFileMenu(false); go('options'); }}>Manager options</button>
             <button onClick={() => { setFileMenu(false); store.game = null; notify(); }}>Quit to start screen</button>
           </div>}
