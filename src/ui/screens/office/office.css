@@ -1,0 +1,53 @@
+/* Front Office screens. All classes are prefixed with "office-". */
+.office-nav { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.office-nav .lead { color: var(--fg2); margin-right: 4px; }
+.office-note { color: var(--fg2); font-size: 12px; line-height: 1.45; }
+.office-note + .office-note { margin-top: 4px; }
+.office-meter { display: grid; grid-template-columns: minmax(110px, 34%) 1fr auto; gap: 4px 10px; align-items: center; }
+.office-meter .lbl { color: var(--fg2); }
+.office-meter .val { text-align: right; white-space: nowrap; }
+.office-track { position: relative; height: 9px; background: var(--bg); border-radius: 5px; min-width: 70px; }
+.office-track > i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 5px; display: block; }
+.office-track > b { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--fg); border-radius: 1px; }
+.office-grade { font-weight: 600; white-space: nowrap; }
+.office-chips { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.office-chips > span { white-space: nowrap; }
+.office-chips .k { color: var(--fg3); margin-right: 4px; }
+
+/* plain-language cap explainer */
+.office-capline { font-size: 15px; line-height: 1.6; text-wrap: pretty; }
+.office-capline b { font-variant-numeric: tabular-nums; }
+.office-eq { display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch; margin: 10px 0 4px; }
+.office-eq .box { background: var(--panel2); border: 1px solid var(--line); border-radius: 4px; padding: 5px 10px; min-width: 104px; }
+.office-eq .box .n { font-family: var(--display); font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.office-eq .box .l { color: var(--fg2); font-size: 11.5px; }
+.office-eq .box.total { border-color: var(--line2); background: var(--bg2); }
+.office-eq .op { align-self: center; color: var(--fg3); font-size: 18px; font-weight: 600; }
+.office-ledger { display: grid; grid-template-columns: minmax(150px, 22%) 92px 1fr; }
+.office-ledger > div { padding: 4px 6px; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+.office-ledger .k { font-weight: 600; }
+.office-ledger .k.sub { font-weight: 400; padding-left: 18px; color: var(--fg2); }
+.office-ledger .v { text-align: right; font-variant-numeric: tabular-nums; }
+.office-ledger .e { color: var(--fg2); white-space: normal; }
+.office-ledger .tot { background: color-mix(in srgb, var(--panel2) 70%, transparent); }
+@media (max-width: 720px) { .office-ledger { grid-template-columns: 1fr 92px; } .office-ledger .e { grid-column: 1 / -1; border-bottom-color: var(--line); } .office-ledger .k, .office-ledger .v { border-bottom: 0; } }
+
+/* payroll grid and accounting sheet */
+table.t td.office-cell { line-height: 1.2; }
+.office-cell .sub { display: block; font-size: 10.5px; color: var(--fg3); }
+.office-cell.void { color: var(--warn); }
+.office-cell.gone { color: var(--fg3); text-align: center; }
+table.t tr.office-total td { background: var(--bg2); font-weight: 600; border-top: 1px solid var(--line2); position: sticky; }
+table.t tr.office-sub td { background: color-mix(in srgb, var(--panel2) 55%, transparent); }
+table.t tr.office-head td { background: var(--bg2); color: var(--fg2); font-family: var(--display); font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; }
+table.t td.office-indent { padding-left: 22px; }
+table.t.office-sheet td { padding-top: 5px; padding-bottom: 5px; }
+table.t.office-sheet td.why { white-space: normal; color: var(--fg2); min-width: 220px; }
+.office-seg { display: inline-flex; border: 1px solid var(--line2); border-radius: 4px; overflow: hidden; }
+.office-seg button { background: var(--panel2); border: 0; padding: 3px 12px; cursor: pointer; color: var(--fg2); }
+.office-seg button + button { border-left: 1px solid var(--line2); }
+.office-seg button.on { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.office-bigstat { font-family: var(--display); font-size: 30px; font-weight: 600; line-height: 1; }
+.office-list { margin: 0; padding-left: 18px; } .office-list li { margin: 2px 0; }
+.office-wrap { white-space: normal !important; }
+.office-form { display: grid; grid-template-columns: max-content 1fr; gap: 8px 12px; align-items: center; }
