@@ -16,5 +16,5 @@ export const fmtDate = (isoDate: string, withDow = true) => { const d = toDate(i
 export const fmtMoney = (m: number, d = 1) => (Math.abs(m) >= 1 ? `$${m.toFixed(d)}M` : `$${Math.round(m * 1000)}K`);
 export const fmtHt = (inches: number | null) => (inches ? `${Math.floor(inches / 12)}'${inches % 12}"` : '-');
 export const ageOn = (bd: string | null, date: string, fallback = 25) => (bd ? round(daysBetween(bd, date) / 365.25, 1) : fallback);
-// League year of a date: the new league year starts in mid-March.
-export const leagueYear = (isoDate: string) => { const d = toDate(isoDate); const y = d.getUTCFullYear(); return d.getUTCMonth() < 2 || (d.getUTCMonth() === 2 && d.getUTCDate() < 11) ? y - 1 : y; };
+// League year of a date: the new league year starts on March 10.
+export const leagueYear = (isoDate: string) => { const d = toDate(isoDate); const y = d.getUTCFullYear(); return d.getUTCMonth() < 2 || (d.getUTCMonth() === 2 && d.getUTCDate() < 10) ? y - 1 : y; };

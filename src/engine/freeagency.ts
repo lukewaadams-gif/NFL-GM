@@ -37,7 +37,7 @@ export function aiResignOwn(s: GameState) {
     for (const e of expiringContracts(s, t.id)) {
       const p = s.players[e.pid]; if (!p || p.extension) continue;
       if (e.faType !== 'UFA') continue;
-      const keep = p.ovr >= 74 && p.age <= 30 && chance(s, 0.3 + (p.ovr - 74) * 0.03 + p.pers.loyalty / 400);
+      const keep = p.ovr >= 70 && p.age <= 31 && chance(s, 0.42 + (p.ovr - 70) * 0.025 + p.pers.loyalty / 400);
       if (!keep) continue;
       const mv = marketValue(s, p); const years = Math.max(1, Math.min(4, mv.years));
       const start = lastContractYear(p.contract!) + 1;
@@ -78,7 +78,7 @@ export function rolloverLeagueYear(s: GameState) {
     p.lastTeam = team; p.faStatus = type === 'UFA' ? 'UFA' : 'UFA'; p.team = null; p.status = 'FA'; p.contract = undefined; p.onBlock = false; p.tradeRequest = false; p.holdout = false;
     if (team === s.userTeam) userLost.push(p);
   }
-  s.season = year; s.week = 0;
+  s.season = year; s.week = 0; s.phase = 'FREE_AGENCY';   // the cap engine keys salary-earned and top-51 rules off the phase
   for (const t of Object.values(s.teams)) { t.record = emptyRecord(); t.eliminated = false; t.playoffSeed = null; }
   invalidateValueCache(s);
   for (const id in s.teams) if (id !== s.userTeam || s.settings.auto.restructures === 'staff') aiCapFix(s, id, id === s.userTeam ? 1 : 6);
@@ -130,6 +130,7 @@ export function faDaily(s: GameState) {
 const WANT0: Partial<Record<Pos, number>> = { QB: 3, RB: 4, WR: 8, TE: 4, OT: 5, OG: 5, C: 3, EDGE: 6, DT: 6, LB: 6, CB: 8, S: 6, K: 1, P: 1, LS: 1 };
 /** Offseason depth signings at the minimum, so every club reaches camp with a full depth chart. */
 export function aiOffseasonFill(s: GameState, teamId: string, target = 75) {
+  if (teamId !== s.userTeam) aiCapFix(s, teamId, 3);
   let guard = 40; const WANT = { ...WANT0 };
   while (guard-- > 0) {
     const c = rosterCounts(s, teamId); if (c.active + c.ps >= Math.min(target, LIMITS.offseason)) break;
@@ -157,14 +158,14 @@ export function fifthYearDecisions(s: GameState) {
 
 /** Get a computer-run club under the cap the way real clubs do: restructure big base salaries first, then release the worst value for money. */
 export function aiCapFix(s: GameState, teamId: string, room = 1.5) {
-  let guard = 25;
+  let guard = 70;
   while (guard-- > 0) {
     const cs = teamCapSummary(s, teamId); if (cs.space >= room) return;
     const mine = Object.values(s.players).filter(p => p.team === teamId && p.contract && p.status !== 'PS');
     // 1) restructure the largest convertible base salary
-    let best: { pid: string; save: number; amount: number } | null = null;
-    for (const p of mine) { if (p.age > 33) continue; const r = restructureOptions(s, p.id); if (!r.ok || !r.options.length) continue; const o = r.options[0]; if (o.capSavedNow > (best?.save ?? 1.2)) best = { pid: p.id, save: o.capSavedNow, amount: o.maxConvert }; }
-    if (best) { const need = room - cs.space; const amt = Math.min(best.amount, best.amount * Math.min(1, (need + 0.5) / best.save)); const r = applyRestructure(s, best.pid, amt, 0); if (r.ok) { tx(s, teamId, 'restructure', `${s.teams[teamId].nick} restructure the contract of ${s.players[best.pid].pos} ${s.players[best.pid].name}, creating ${fmtMoney(r.capSavedNow)} of cap room`, [best.pid]); continue; } }
+    let best: { pid: string; save: number; amount: number; voidYears: number } | null = null;
+    for (const p of mine) { if (p.age > 33) continue; const r = restructureOptions(s, p.id); if (!r.ok || !r.options.length) continue; const o = r.options.slice().sort((a, b) => b.capSavedNow - a.capSavedNow)[0]; if (o.capSavedNow > (best?.save ?? 1.2)) best = { pid: p.id, save: o.capSavedNow, amount: o.maxConvert, voidYears: o.voidYears }; }
+    if (best) { const need = room - cs.space; const amt = Math.min(best.amount, best.amount * Math.min(1, (need + 0.5) / best.save)); const r = applyRestructure(s, best.pid, amt, best.voidYears); if (r.ok) { tx(s, teamId, 'restructure', `${s.teams[teamId].nick} restructure the contract of ${s.players[best.pid].pos} ${s.players[best.pid].name}, creating ${fmtMoney(r.capSavedNow)} of cap room`, [best.pid]); continue; } }
     // 2) release: most cap saved per unit of value lost
     let cut: { pid: string; score: number } | null = null;
     for (const p of mine) { const imp = releaseImpact(s, p.id); if (!imp.ok || imp.savingsNow < 0.8) continue; const v = Math.max(5, playerValue(s, p.id, teamId, { own: true })); const sc = imp.savingsNow / v; if (!cut || sc > cut.score) cut = { pid: p.id, score: sc }; }
