@@ -1,0 +1,6102 @@
+[
+ {
+  "name": "Mike LaFleur",
+  "team": "Arizona Cardinals",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1987,
+  "first_year_in_this_job": 2026,
+  "play_caller": "offense (HC calls offensive plays; said he would be primary play-caller)",
+  "scheme": {
+   "label": "Shanahan wide-zone/play-action",
+   "description": "Kyle Shanahan-rooted outside-zone run game with heavy pre-snap motion and play-action built off it, flavored by three years in Sean McVay's Rams system.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Run-first identity: zone-run scheme with a disciplined, high-volume ground game is the stated philosophy",
+   "Heavy emphasis on pre-snap execution, shifts and motion (first week of 2026 camp spent on pre-snap operation before installing plays)",
+   "Play-action and condensed formations from the Shanahan/McVay family",
+   "Prizes versatile blocking receivers and tight ends who fit the run game",
+   "As Jets OC (2021-22) units finished bottom-third in scoring with unstable QB play"
+  ],
+  "mentors": [
+   "Kyle Shanahan",
+   "Sean McVay",
+   "Robert Saleh",
+   "Matt LaFleur (brother)"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2009",
+    "team": "Elmhurst",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2010-2012",
+    "team": "Saint Joseph's (IN)",
+    "role": "Offensive coordinator/QB coach"
+   },
+   {
+    "years": "2013",
+    "team": "Davidson",
+    "role": "Offensive coordinator, QB & WR coach"
+   },
+   {
+    "years": "2014",
+    "team": "Cleveland Browns",
+    "role": "Offensive intern"
+   },
+   {
+    "years": "2015-2016",
+    "team": "Atlanta Falcons",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2017-2020",
+    "team": "San Francisco 49ers",
+    "role": "WR coach / passing game coordinator"
+   },
+   {
+    "years": "2021-2022",
+    "team": "New York Jets",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2023-2025",
+    "team": "Los Angeles Rams",
+    "role": "Offensive coordinator (non-play-calling under McVay)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "3-8 (2026, per Wikipedia as of late Nov 2026)",
+   "playoffs": "0-0",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "NFC champion staff member (Falcons 2016, 49ers 2019)",
+   "Rams offenses ranked in the top 10 during his OC tenure (McVay called plays)",
+   "First NFL head-coaching win Sept 13, 2026 vs Chargers"
+  ],
+  "reputation_text": "First-year head coach from the Shanahan/McVay tree and younger brother of Packers coach Matt LaFleur. Hired Feb 1, 2026 to replace Jonathan Gannon; the rebuild has started slowly (3-8 per Wikipedia in late November) and he already fired inherited DC Nick Rallis on Nov 23, 2026. Viewed as a bright scheme mind still proving he can run a whole program.",
+  "strengths": [
+   "Run-game and play-action design",
+   "Teaching/detail orientation",
+   "Pedigree in the league's most successful offensive system"
+  ],
+  "weaknesses": [
+   "No prior head-coaching experience",
+   "Mixed results as a play-caller with the Jets",
+   "Thin roster and unsettled QB situation; poor first-year record"
+  ],
+  "ratings": {
+   "leadership": 68,
+   "game_management": 60,
+   "offense_acumen": 80,
+   "defense_acumen": 45,
+   "player_development": 68,
+   "discipline": 65,
+   "ego": 60,
+   "reputation": 58
+  },
+  "ratings_rationale": "Strong offensive pedigree but an unproven head coach with a losing first season; ego moderate (insisted on Hackett \"and nobody else\" as OC but kept the incumbent DC).",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mike_LaFleur",
+   "https://www.thescore.com/nfl/news/3481342/cardinals-la-fleur-wanted-hackett-and-nobody-else-for-oc-role",
+   "https://www.azfamily.com/2026/06/05/lafleur-discusses-cardinals-new-offense-building-team-culture/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Nathaniel Hackett",
+  "team": "Arizona Cardinals",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1979,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no (HC Mike LaFleur calls plays; Hackett installs and game-plans)",
+  "scheme": {
+   "label": "West Coast / Shanahan wide-zone hybrid",
+   "description": "West Coast passing concepts married to the outside-zone/play-action run game he ran with Matt LaFleur in Green Bay.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Role in Arizona is installation, game-plan help and mentoring a first-time HC rather than calling plays",
+   "Historically run-leaning when he had personnel (Bills 2013 and Jaguars 2017 led NFL in rushing attempts/yards)",
+   "Quarterback-friendly, upbeat communicator (Aaron Rodgers back-to-back MVPs 2020-21 with Hackett as OC)",
+   "Was stripped of play-calling twice (Broncos 2022, Jets 2024)"
+  ],
+  "mentors": [
+   "Paul Hackett (father)",
+   "Doug Marrone",
+   "Matt LaFleur",
+   "Jon Gruden"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2003-2005",
+    "team": "Stanford",
+    "role": "Assistant / recruiting coordinator"
+   },
+   {
+    "years": "2006-2007",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Offensive quality control"
+   },
+   {
+    "years": "2008-2009",
+    "team": "Buffalo Bills",
+    "role": "Offensive quality control"
+   },
+   {
+    "years": "2010-2012",
+    "team": "Syracuse",
+    "role": "QB/TE coach, then offensive coordinator"
+   },
+   {
+    "years": "2013-2014",
+    "team": "Buffalo Bills",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2015-2018",
+    "team": "Jacksonville Jaguars",
+    "role": "QB coach, then offensive coordinator (2016-18)"
+   },
+   {
+    "years": "2019-2021",
+    "team": "Green Bay Packers",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2022",
+    "team": "Denver Broncos",
+    "role": "Head coach (fired after 4-11)"
+   },
+   {
+    "years": "2023-2024",
+    "team": "New York Jets",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2025",
+    "team": "Green Bay Packers",
+    "role": "Defensive analyst"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "4-11 (Denver 2022)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "Denver Broncos 2022"
+   ]
+  },
+  "accomplishments": [
+   "Packers offense No. 1 in scoring in 2020",
+   "Jaguars No. 1 rushing offense in 2017 (AFC Championship Game)"
+  ],
+  "reputation_text": "A well-liked retread whose stock collapsed after a 4-11 head-coaching stint in Denver and a rocky Jets tenure in which he lost play-calling. Briefly agreed to be Miami's QB coach in Jan 2026 before Mike LaFleur hired him on Feb 13, 2026; the hire was widely second-guessed.",
+  "strengths": [
+   "Experience across many systems",
+   "Relationships with quarterbacks",
+   "Energy and teaching"
+  ],
+  "weaknesses": [
+   "Game management and play-calling record when in charge",
+   "Units cratered without elite QB play",
+   "Credibility hit from Denver/New York"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 50,
+   "player_development": 62,
+   "adaptability": 58,
+   "ego": 62,
+   "reputation": 48
+  },
+  "ratings_rationale": "Solid system knowledge but repeatedly relieved of play-calling; reputation is below average for a veteran coordinator.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nathaniel_Hackett",
+   "https://www.thescore.com/nfl/news/3481342/cardinals-la-fleur-wanted-hackett-and-nobody-else-for-oc-role",
+   "https://deadspin.com/cardinals-mike-lafleur-defends-oc-choice-nathaniel-hackett/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Teryl Austin",
+  "team": "Arizona Cardinals",
+  "role": "DC",
+  "status": "interim",
+  "birth_year": 1965,
+  "first_year_in_this_job": 2026,
+  "play_caller": "presumed yes as interim DC since Nov 23, 2026 (not confirmed in sources found)",
+  "scheme": {
+   "label": "Multiple; 3-4 personnel inherited from Rallis/Gannon with Steelers-style zone pressure",
+   "description": "Veteran coordinator running the inherited odd-front, two-high system on an interim basis, with a background in 4-3 (Detroit) and Pittsburgh's 3-4 fire-zone defense.",
+   "base_front": "3-4"
+  },
+  "tendencies": [
+   "Detroit units (2014) were built on a dominant 4-man front and run defense (No. 2 total defense in 2014)",
+   "Pittsburgh years: zone-pressure 3-4 with heavy takeaway emphasis; Mike Tomlin shared play-calling",
+   "Secondary specialist by background",
+   "Interim: unlikely to overhaul scheme mid-season"
+  ],
+  "mentors": [
+   "Jim Caldwell",
+   "John Harbaugh",
+   "Mike Tomlin",
+   "Mike Holmgren"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1991-1992",
+    "team": "Penn State",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "1993-1995",
+    "team": "Wake Forest",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "1996-1998",
+    "team": "Syracuse",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "1999-2002",
+    "team": "Michigan",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2003-2006",
+    "team": "Seattle Seahawks",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2007-2009",
+    "team": "Arizona Cardinals",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2010",
+    "team": "Florida",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2011-2013",
+    "team": "Baltimore Ravens",
+    "role": "Secondary coach"
+   },
+   {
+    "years": "2014-2017",
+    "team": "Detroit Lions",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2018",
+    "team": "Cincinnati Bengals",
+    "role": "Defensive coordinator (fired in-season)"
+   },
+   {
+    "years": "2019-2021",
+    "team": "Pittsburgh Steelers",
+    "role": "Senior defensive assistant/secondary"
+   },
+   {
+    "years": "2022-2025",
+    "team": "Pittsburgh Steelers",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2026",
+    "team": "Arizona Cardinals",
+    "role": "Senior defensive assistant (to Nov 23)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl XLVII champion (Ravens secondary coach)",
+   "Lions No. 2 total defense in 2014",
+   "Multiple head-coach interviews in the mid-2010s"
+  ],
+  "reputation_text": "A respected, steady veteran who joined Arizona in March 2026 as a senior assistant and was elevated to interim defensive coordinator on Nov 23, 2026 when Nick Rallis was fired. Seen as a caretaker with real coordinator credentials rather than a long-term answer.",
+  "strengths": [
+   "Experience (four prior DC jobs)",
+   "Secondary coaching",
+   "Calm, professional presence"
+  ],
+  "weaknesses": [
+   "Interim status",
+   "Bengals stint ended in a mid-season firing",
+   "Pittsburgh defenses faded late in his tenure"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 64,
+   "player_development": 68,
+   "adaptability": 64,
+   "ego": 35,
+   "reputation": 62
+  },
+  "ratings_rationale": "Credible veteran coordinator with one elite unit (2014) and long Steelers tenure; low ego, average-plus reputation.",
+  "staff_change": "Replaced Nick Rallis, who was fired Nov 23, 2026; Austin named interim DC the same day (per Wikipedia). Input list already showed Austin.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Teryl_Austin",
+   "https://www.azcardinals.com/news/cardinals-bring-in-teryl-austin-to-aid-defensive-staff-2026",
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_defensive_coordinators"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Nick Rallis",
+  "team": "Arizona Cardinals",
+  "role": "DC",
+  "status": "fired in-season (Nov 23, 2026)",
+  "birth_year": 1993,
+  "first_year_in_this_job": 2023,
+  "play_caller": "yes while in the job (called the defense under Gannon and in 2026)",
+  "scheme": {
+   "label": "Fangio-influenced two-high/match zone from a 3-4 shell",
+   "description": "Light-box, two-high disguise defense inherited from the Gannon/Fangio family, heavy on simulated pressures and position-less defensive backs.",
+   "base_front": "3-4"
+  },
+  "tendencies": [
+   "Heavy use of dime/\"penny\" sub packages and safeties (Budda Baker) as chess pieces",
+   "Disguise and simulated pressure over raw blitz volume",
+   "Run defense was a persistent weakness; 2025 unit statistically among NFL's worst"
+  ],
+  "mentors": [
+   "Jonathan Gannon",
+   "Mike Zimmer",
+   "Nick Sirianni"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2018-2020",
+    "team": "Minnesota Vikings",
+    "role": "Defensive quality control / assistant linebackers"
+   },
+   {
+    "years": "2021-2022",
+    "team": "Philadelphia Eagles",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2023-2026",
+    "team": "Arizona Cardinals",
+    "role": "Defensive coordinator (fired Nov 23, 2026)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Youngest coordinator in the NFL when hired at 29 (2023)",
+   "Eagles LB coach on 2022 NFC champions"
+  ],
+  "reputation_text": "Once the league's youngest coordinator, he was surprisingly retained by Mike LaFleur after Gannon's firing, then dismissed on Nov 23, 2026 with the defense struggling again. Stock is down; likely a position coach or analyst next.",
+  "strengths": [
+   "Creative sub packages",
+   "Energy/relatability"
+  ],
+  "weaknesses": [
+   "Run defense",
+   "Results in 2025-26",
+   "Thin resume"
+  ],
+  "ratings": {
+   "scheme_design": 60,
+   "play_calling": 52,
+   "player_development": 58,
+   "adaptability": 55,
+   "ego": 45,
+   "reputation": 40
+  },
+  "ratings_rationale": "Inventive but results were poor two years running and he was fired in-season.",
+  "staff_change": "Fired Nov 23, 2026; replaced by interim DC Teryl Austin.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Teryl_Austin",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-lafleur-will-retain-nick-rallis-as-cardinals-defensive-coordinator",
+   "https://www.si.com/nfl/cardinals/onsi/nick-rallis-didnt-run-arizona-cardinals-collapse"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Michael Ghobrial",
+  "team": "Arizona Cardinals",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1988,
+  "first_year_in_this_job": 2026,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: aggressive return/coverage units",
+   "description": "College-rooted coordinator who stresses core-teamer development and adapting to the dynamic kickoff.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Giants units (2024-25) were inconsistent, including kicker instability",
+   "Background coaching DL/OLB as well as teams",
+   "Was not retained by John Harbaugh in Jan 2026"
+  ],
+  "mentors": [
+   "Brant Boyer",
+   "Brian Daboll",
+   "Todd Graham"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2009-2013",
+    "team": "UCLA",
+    "role": "Undergraduate assistant / QC / graduate assistant"
+   },
+   {
+    "years": "2014",
+    "team": "Syracuse",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2015",
+    "team": "Colorado Mesa",
+    "role": "Co-special teams coordinator/DL/OLB"
+   },
+   {
+    "years": "2016-2017",
+    "team": "Tarleton State",
+    "role": "Special teams coordinator/DL/OLB"
+   },
+   {
+    "years": "2017",
+    "team": "Detroit Lions",
+    "role": "Bill Walsh diversity fellow"
+   },
+   {
+    "years": "2018-2019",
+    "team": "Hawaii",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2020",
+    "team": "Washington State",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2021-2023",
+    "team": "New York Jets",
+    "role": "Assistant special teams coordinator"
+   },
+   {
+    "years": "2024-2025",
+    "team": "New York Giants",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Helped Jets field top-10 special teams units under Brant Boyer"
+  ],
+  "reputation_text": "A young coordinator on his second NFL STC job after two up-and-down years with the Giants. Hired by Arizona on Feb 13, 2026; regarded as energetic but unproven.",
+  "strengths": [
+   "Energy",
+   "Teaching fundamentals"
+  ],
+  "weaknesses": [
+   "Uneven Giants results",
+   "Short track record"
+  ],
+  "ratings": {
+   "scheme_design": 55,
+   "play_calling": 55,
+   "player_development": 58,
+   "adaptability": 56,
+   "ego": 35,
+   "reputation": 45
+  },
+  "ratings_rationale": "Limited and mixed coordinator track record.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Ghobrial"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Kevin Stefanski",
+  "team": "Atlanta Falcons",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1982,
+  "first_year_in_this_job": 2026,
+  "play_caller": "neither (OC Tommy Rees calls the offense; Stefanski confirmed in Nov 2026 that Rees keeps the job)",
+  "scheme": {
+   "label": "Shanahan/Kubiak wide-zone/play-action",
+   "description": "Under-center outside-zone run game with heavy play-action, bootlegs and multiple-tight-end personnel learned from Gary Kubiak in Minnesota.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Heavy 12/13 personnel and under-center play-action when the QB fits",
+   "Analytics-friendly: among the league leaders in 4th-down attempts during his Browns tenure",
+   "Physicality and run-game identity stressed on arrival in Atlanta (Bijan Robinson-centred)",
+   "Adapted to shotgun/spread for Deshaun Watson and Joe Flacco with mixed results",
+   "Delegated play-calling late in 2024 and 2025 and again in Atlanta"
+  ],
+  "mentors": [
+   "Gary Kubiak",
+   "Mike Zimmer",
+   "Brad Childress",
+   "Pat Shurmur",
+   "Norv Turner"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2005",
+    "team": "Penn",
+    "role": "Assistant director of football operations"
+   },
+   {
+    "years": "2006-2013",
+    "team": "Minnesota Vikings",
+    "role": "Assistant to head coach / assistant QB coach"
+   },
+   {
+    "years": "2014-2015",
+    "team": "Minnesota Vikings",
+    "role": "Tight ends coach"
+   },
+   {
+    "years": "2016",
+    "team": "Minnesota Vikings",
+    "role": "Running backs coach"
+   },
+   {
+    "years": "2017-2018",
+    "team": "Minnesota Vikings",
+    "role": "Quarterbacks coach (interim OC late 2018)"
+   },
+   {
+    "years": "2019",
+    "team": "Minnesota Vikings",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2020-2025",
+    "team": "Cleveland Browns",
+    "role": "Head coach (45-56, playoffs 1-2)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "48-63 (Browns 45-56; Falcons 3-7 as of mid-Nov 2026 per Wikipedia)",
+   "playoffs": "1-2",
+   "prior_hc_stints": [
+    "Cleveland Browns 2020-2025 (45-56)"
+   ]
+  },
+  "accomplishments": [
+   "2x AP NFL Coach of the Year (2020, 2023)",
+   "Ended Browns' 17-year playoff drought (2020) and won a playoff game",
+   "2023 playoff berth with four starting QBs"
+  ],
+  "reputation_text": "A two-time Coach of the Year whose Cleveland tenure soured (8-26 over 2024-25) amid the Deshaun Watson fallout; fired Jan 5, 2026 and hired by Atlanta 12 days later on a five-year deal. Year one has been rough (3-7 per Wikipedia in mid-November) with the offense and Michael Penix Jr. struggling, so the honeymoon is already over.",
+  "strengths": [
+   "Calm, steady leadership",
+   "Run-game/play-action system design",
+   "Getting production from backup QBs",
+   "Collaborative with front office and analytics"
+  ],
+  "weaknesses": [
+   "Offenses declined sharply 2024-26",
+   "Questions about QB development",
+   "Stoic style can read as lacking fire"
+  ],
+  "ratings": {
+   "leadership": 78,
+   "game_management": 74,
+   "offense_acumen": 78,
+   "defense_acumen": 50,
+   "player_development": 66,
+   "discipline": 72,
+   "ego": 45,
+   "reputation": 70
+  },
+  "ratings_rationale": "Proven culture-setter with two COY awards, discounted for three straight poor seasons; low ego and known for collaboration.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Stefanski",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-stefanski-says-tommy-rees-will-call-offensive-plays-for-falcons",
+   "https://www.ajc.com/sports/2026/11/falcons-rees-play-caller/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Tommy Rees",
+  "team": "Atlanta Falcons",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1992,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes (calls the offense; retained the role after a Nov 2026 review)",
+  "scheme": {
+   "label": "Wide-zone/play-action with pro-style, multiple-TE roots",
+   "description": "Stefanski's system blended with Rees's Notre Dame/Alabama pro-style background: tight-end heavy, play-action, protection-first.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Tight-end-centric passing game (Notre Dame's Michael Mayer; Browns TEs)",
+   "Run-first sequencing; quick-game and screens to protect the QB",
+   "Took over Browns play-calling Week 10 of 2025",
+   "2026 Falcons offense has struggled with Penix; play-calling publicly questioned"
+  ],
+  "mentors": [
+   "Brian Kelly",
+   "Nick Saban",
+   "Kevin Stefanski",
+   "Marcus Freeman"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2015",
+    "team": "Northwestern",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2016",
+    "team": "San Diego Chargers",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2017-2019",
+    "team": "Notre Dame",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2020-2022",
+    "team": "Notre Dame",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2023",
+    "team": "Alabama",
+    "role": "Offensive coordinator/QB coach"
+   },
+   {
+    "years": "2024",
+    "team": "Cleveland Browns",
+    "role": "Tight ends coach/pass game specialist"
+   },
+   {
+    "years": "2025",
+    "team": "Cleveland Browns",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Notre Dame College Football Playoff appearance (2020) as OC",
+   "SEC champion OC at Alabama (2023)"
+  ],
+  "reputation_text": "A 34-year-old former Notre Dame quarterback long tabbed as a future head coach. His first full year as an NFL play-caller has been rocky, and Stefanski had to publicly reaffirm him in November 2026.",
+  "strengths": [
+   "Football IQ/QB perspective",
+   "Tight end usage",
+   "Poise"
+  ],
+  "weaknesses": [
+   "Limited NFL play-calling track record",
+   "2026 production",
+   "Explosive pass game"
+  ],
+  "ratings": {
+   "scheme_design": 68,
+   "play_calling": 60,
+   "player_development": 68,
+   "adaptability": 65,
+   "ego": 45,
+   "reputation": 58
+  },
+  "ratings_rationale": "Bright young coach but NFL results as a caller are below average so far.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tommy_Rees_(American_football)",
+   "https://www.ajc.com/sports/2026/11/falcons-rees-play-caller/",
+   "https://www.ajc.com/sports/2026/11/falcons-offensive-struggles-michael-penix-jr-play-calling/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Jeff Ulbrich",
+  "team": "Atlanta Falcons",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1977,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "Multiple, pressure-heavy evolution of the Saleh/Seattle 4-3",
+   "description": "Started from the Seattle/Saleh attacking 4-3 but in Atlanta became a multiple, blitz- and simulated-pressure-heavy unit that set a franchise sack record.",
+   "base_front": "multiple"
+  },
+  "tendencies": [
+   "2025 Falcons set franchise record with 57 sacks after years at the bottom",
+   "Said \"multiplicity\" grew significantly in 2025 and is the key lesson for 2026",
+   "Jets years: 4-man rush, wide alignments, press-man corners (Sauce Gardner), top-5 defenses 2022-23",
+   "Prizes fast, undersized linebackers and waves of pass rushers; rookie edge usage"
+  ],
+  "mentors": [
+   "Robert Saleh",
+   "Dan Quinn",
+   "Pete Carroll",
+   "Jim Mora"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2010-2011",
+    "team": "Seattle Seahawks",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2012-2014",
+    "team": "UCLA",
+    "role": "LB/special teams coach, then defensive coordinator (2014)"
+   },
+   {
+    "years": "2015-2020",
+    "team": "Atlanta Falcons",
+    "role": "Linebackers coach (interim DC 2020)"
+   },
+   {
+    "years": "2021-2024",
+    "team": "New York Jets",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2024",
+    "team": "New York Jets",
+    "role": "Interim head coach (3-9)"
+   },
+   {
+    "years": "2025-present",
+    "team": "Atlanta Falcons",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "3-9 (Jets interim 2024)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "New York Jets interim 2024"
+   ]
+  },
+  "accomplishments": [
+   "Jets top-5 total defense in 2022 and 2023",
+   "Falcons franchise-record 57 sacks (2025)"
+  ],
+  "reputation_text": "A former 49ers linebacker and popular players' coach who rebuilt his stock in Atlanta after a difficult interim head-coaching stint with the Jets. Retained by Stefanski on Jan 19, 2026 and regarded as one of the better defensive coordinators in the NFC.",
+  "strengths": [
+   "Pass-rush design",
+   "Player relationships",
+   "Developing young defenders"
+  ],
+  "weaknesses": [
+   "Run defense lapses",
+   "Interim HC record (3-9)",
+   "Late-game situational defense in New York"
+  ],
+  "ratings": {
+   "scheme_design": 78,
+   "play_calling": 76,
+   "player_development": 78,
+   "adaptability": 76,
+   "ego": 45,
+   "reputation": 74
+  },
+  "ratings_rationale": "Two top-5 Jets units and a dramatic Falcons pass-rush turnaround.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeff_Ulbrich",
+   "https://www.ajc.com/sports/2026/01/falcons-jeff-ulbrich-to-return-as-defensive-coordinator-for-stefanski/",
+   "https://www.ajc.com/sports/2026/02/falcons-coordinators-excited-about-potential/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Craig Aukerman",
+  "team": "Atlanta Falcons",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1976,
+  "first_year_in_this_job": 2026,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: fundamentals/coverage-first",
+   "description": "Veteran coordinator whose Titans units were strong in coverage and punting for several years.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Titans units ranked top-10 in several seasons (2018-2021)",
+   "Fired by Tennessee Dec 4, 2023 after two blocked punts in a loss to the Colts",
+   "Not retained in Miami after 2025"
+  ],
+  "mentors": [
+   "Mike Vrabel",
+   "Mike Mularkey",
+   "Ken Whisenhunt"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2000",
+    "team": "Findlay",
+    "role": "Wide receivers coach"
+   },
+   {
+    "years": "2001-2002",
+    "team": "Miami (OH)",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2003-2004",
+    "team": "Western Kentucky",
+    "role": "Special teams coordinator/LB"
+   },
+   {
+    "years": "2005-2008",
+    "team": "Miami (OH)",
+    "role": "Special teams coordinator/LB"
+   },
+   {
+    "years": "2009",
+    "team": "Kent State",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2010",
+    "team": "Denver Broncos",
+    "role": "Defensive assistant"
+   },
+   {
+    "years": "2011-2012",
+    "team": "Jacksonville Jaguars",
+    "role": "Defensive assistant / assistant special teams"
+   },
+   {
+    "years": "2013-2015",
+    "team": "San Diego Chargers",
+    "role": "Assistant special teams, then coordinator"
+   },
+   {
+    "years": "2016-2017",
+    "team": "Tennessee Titans",
+    "role": "Assistant special teams coordinator"
+   },
+   {
+    "years": "2018-2023",
+    "team": "Tennessee Titans",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Miami Dolphins",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Coached All-Pro punter Brett Kern"
+  ],
+  "reputation_text": "An experienced special teams coach on his fourth coordinator job, hired by Atlanta Jan 26, 2026. Solid but carries the memory of a high-profile mid-season firing in Tennessee.",
+  "strengths": [
+   "Experience",
+   "Coverage units"
+  ],
+  "weaknesses": [
+   "Protection breakdowns that cost him the Titans job",
+   "Few game-changing return units"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 62,
+   "player_development": 60,
+   "adaptability": 60,
+   "ego": 35,
+   "reputation": 52
+  },
+  "ratings_rationale": "Competent veteran with average league standing.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Craig_Aukerman"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Jesse Minter",
+  "team": "Baltimore Ravens",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1983,
+  "first_year_in_this_job": 2026,
+  "play_caller": "defense (HC calls defensive plays)",
+  "scheme": {
+   "label": "Ravens/Macdonald-style multiple with simulated pressures and two-high disguise",
+   "description": "Positionless, disguise-heavy defense from the Martindale-to-Macdonald Ravens lineage: simulated pressures, late rotation, match zones.",
+   "base_front": "multiple (3-4 personnel)"
+  },
+  "tendencies": [
+   "Chargers led NFL in scoring defense in 2024 (first year) with modest talent",
+   "Low true-blitz rate but heavy creepers/sim pressures and coverage rotation",
+   "Prizes versatile safeties (Derwin James role) and smart linebackers",
+   "Michigan defenses 2022-23 ranked top-5 nationally; 2023 national title",
+   "Described in Baltimore as willing to be \"bold\" in his blueprint"
+  ],
+  "mentors": [
+   "John Harbaugh",
+   "Jim Harbaugh",
+   "Don \"Wink\" Martindale",
+   "Mike Macdonald",
+   "Rick Minter (father)"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2006",
+    "team": "Notre Dame",
+    "role": "Defensive intern"
+   },
+   {
+    "years": "2007-2008",
+    "team": "Cincinnati",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2009-2012",
+    "team": "Indiana State",
+    "role": "Linebackers coach, then defensive coordinator"
+   },
+   {
+    "years": "2013-2016",
+    "team": "Georgia State",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2017-2020",
+    "team": "Baltimore Ravens",
+    "role": "Defensive assistant / assistant DB / defensive backs coach"
+   },
+   {
+    "years": "2021",
+    "team": "Vanderbilt",
+    "role": "Defensive coordinator/safeties"
+   },
+   {
+    "years": "2022-2023",
+    "team": "Michigan",
+    "role": "Defensive coordinator (1-0 as acting HC)"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Los Angeles Chargers",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "4-5 (2026, per Wikipedia as of mid-Nov 2026)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "Michigan acting HC 1 game (1-0), 2023"
+   ]
+  },
+  "accomplishments": [
+   "CFP national champion (Michigan, 2023)",
+   "No. 1 scoring defense in NFL (Chargers, 2024)",
+   "Broyles Award finalist (2023)"
+  ],
+  "reputation_text": "One of the most coveted defensive minds of the 2026 cycle, hired Jan 22, 2026 to replace John Harbaugh after 18 seasons. The Ravens were 4-5 per Wikipedia in mid-November; he is judged on whether an elite scheme coach can manage a veteran, Lamar Jackson-led contender.",
+  "strengths": [
+   "Defensive scheme and game-planning",
+   "Teaching/communication",
+   "Familiarity with Ravens organization"
+  ],
+  "weaknesses": [
+   "First-time head coach",
+   "Handing the offense to a 30-year-old first-time caller",
+   "Game-management sample is small"
+  ],
+  "ratings": {
+   "leadership": 74,
+   "game_management": 66,
+   "offense_acumen": 50,
+   "defense_acumen": 90,
+   "player_development": 78,
+   "discipline": 72,
+   "ego": 50,
+   "reputation": 74
+  },
+  "ratings_rationale": "Elite defensive resume at Michigan and with the Chargers; head-coach traits still unproven.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jesse_Minter",
+   "https://www.baltimoreravens.com/news/50-words-or-less-jesse-minter-s-blueprint-for-success-could-be-bold",
+   "https://www.cbssports.com/nfl/news/ravens-hire-declan-doyle-offensive-coordinator-bears-jesse-minter"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Declan Doyle",
+  "team": "Baltimore Ravens",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1996,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes (first time as primary play-caller; calls from the booth)",
+  "scheme": {
+   "label": "Payton/Ben Johnson-influenced multiple run game with play-action, adapted to Lamar Jackson",
+   "description": "Blend of Sean Payton's West Coast-based system and Ben Johnson's motion/shift-heavy, under-center play-action attack built around a mobile QB.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Emphasis on consistency and timing in the dropback game for Lamar Jackson",
+   "Says defenses must \"defend two plays on every play\" with Jackson's off-script ability",
+   "Tight end background (Broncos TE coach); heavy personnel friendly",
+   "Bears (2025) used extensive motion, shifts and trick plays with Johnson calling"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Ben Johnson",
+   "Kirk Ferentz"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2016-2018",
+    "team": "Iowa",
+    "role": "Student assistant"
+   },
+   {
+    "years": "2019-2022",
+    "team": "New Orleans Saints",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2023-2024",
+    "team": "Denver Broncos",
+    "role": "Tight ends coach"
+   },
+   {
+    "years": "2025",
+    "team": "Chicago Bears",
+    "role": "Offensive coordinator (non-play-calling)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "OC of 2025 Bears offense that won the NFC North (Johnson called plays)",
+   "Youngest coordinator in the NFL when hired by Chicago at 28"
+  ],
+  "reputation_text": "A 30-year-old fast riser who left Chicago after one year for the chance to call plays for Lamar Jackson. Considered a future head-coaching candidate if the Ravens offense rebounds, but he is learning play-calling on the job.",
+  "strengths": [
+   "Sharp, detail-oriented",
+   "Exposure to two elite play-callers",
+   "Relates to young players"
+  ],
+  "weaknesses": [
+   "No prior play-calling experience",
+   "Age/experience with veteran stars"
+  ],
+  "ratings": {
+   "scheme_design": 68,
+   "play_calling": 60,
+   "player_development": 64,
+   "adaptability": 66,
+   "ego": 40,
+   "reputation": 60
+  },
+  "ratings_rationale": "High-ceiling young coach with little independent track record.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Declan_Doyle",
+   "https://www.baltimoreravens.com/news/declan-doyle-ravens-offense-vision-lamar-jackson-play-caller",
+   "https://www.foxsports.com/articles/nfl/new-ravens-oc-declan-doyle-praises-lamar-jacksons-hunger-to-learn-and-seeks-consistency-from-qb"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Anthony Weaver",
+  "team": "Baltimore Ravens",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1980,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no (HC Jesse Minter calls the defense)",
+  "scheme": {
+   "label": "Ravens-style multiple front with simulated pressures",
+   "description": "Shares the Ravens/Macdonald language with Minter; his Miami defenses were multiple-front units leaning on interior line play and disguise.",
+   "base_front": "multiple (3-4 personnel)"
+  },
+  "tendencies": [
+   "Defensive-line specialist; develops interior linemen (Justin Madubuike breakout in Baltimore, Zach Sieler in Miami)",
+   "2024 Dolphins defense finished top-5 in yards allowed despite injuries; 2025 unit regressed",
+   "Strong leadership presence; frequent head-coach interviewee (including Ravens job in 2026)"
+  ],
+  "mentors": [
+   "John Harbaugh",
+   "Mike Macdonald",
+   "Romeo Crennel",
+   "Rex Ryan"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2010",
+    "team": "Florida",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2011",
+    "team": "North Texas",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2012",
+    "team": "New York Jets",
+    "role": "Assistant defensive line coach"
+   },
+   {
+    "years": "2013",
+    "team": "Buffalo Bills",
+    "role": "Defensive line coach"
+   },
+   {
+    "years": "2014-2015",
+    "team": "Cleveland Browns",
+    "role": "Defensive line coach"
+   },
+   {
+    "years": "2016-2019",
+    "team": "Houston Texans",
+    "role": "Defensive line coach"
+   },
+   {
+    "years": "2020",
+    "team": "Houston Texans",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2021-2023",
+    "team": "Baltimore Ravens",
+    "role": "Run game coordinator/DL, then assistant head coach/DL"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Miami Dolphins",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Dolphins top-5 total defense (2024)",
+   "Part of 2023 Ravens defense that led NFL in points allowed, sacks and takeaways"
+  ],
+  "reputation_text": "A former Ravens defensive end widely viewed as a head coach in waiting; interviewed for multiple top jobs. Returned Feb 10, 2026 as coordinator without play-calling, a role that leans on his leadership and front expertise.",
+  "strengths": [
+   "Leadership/command",
+   "Defensive line development",
+   "Player trust"
+  ],
+  "weaknesses": [
+   "Does not call plays here",
+   "2020 Texans and 2025 Dolphins units struggled"
+  ],
+  "ratings": {
+   "scheme_design": 72,
+   "play_calling": 68,
+   "player_development": 82,
+   "adaptability": 72,
+   "ego": 45,
+   "reputation": 74
+  },
+  "ratings_rationale": "Strong developer and leader; play-calling record is mixed across Houston and Miami.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Weaver",
+   "https://www.cbssports.com/nfl/news/ravens-hire-declan-doyle-offensive-coordinator-bears-jesse-minter"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Anthony Levine",
+  "team": "Baltimore Ravens",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1987,
+  "first_year_in_this_job": 2026,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: Ravens tradition (Rosburg/Horton)",
+   "description": "Continues Baltimore's long-standing emphasis on core special-teamers, coverage discipline and fakes.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Former Ravens special-teams captain (\"Co-Cap\") with 10 seasons as a core player",
+   "Promoted from assistant after Chris Horton followed John Harbaugh to the Giants",
+   "First-time coordinator"
+  ],
+  "mentors": [
+   "John Harbaugh",
+   "Jerry Rosburg",
+   "Chris Horton"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2022",
+    "team": "Baltimore Ravens",
+    "role": "Player personnel & coaching assistant"
+   },
+   {
+    "years": "2023",
+    "team": "Tennessee Titans",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Baltimore Ravens",
+    "role": "Assistant special teams coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl XLV ring (Packers practice squad) as a player",
+   "Longtime Ravens special teams ace"
+  ],
+  "reputation_text": "A beloved former Ravens player promoted to coordinator on Feb 10, 2026. Respected in the building for leadership, but new to running a unit.",
+  "strengths": [
+   "Player credibility",
+   "Knows Ravens system and culture"
+  ],
+  "weaknesses": [
+   "Inexperience as a coordinator"
+  ],
+  "ratings": {
+   "scheme_design": 55,
+   "play_calling": 52,
+   "player_development": 62,
+   "adaptability": 55,
+   "ego": 30,
+   "reputation": 48
+  },
+  "ratings_rationale": "First-year coordinator; ratings reflect limited evidence.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Levine"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Joe Brady",
+  "team": "Buffalo Bills",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1989,
+  "first_year_in_this_job": 2026,
+  "play_caller": "offense (remains the offensive play-caller as head coach)",
+  "scheme": {
+   "label": "Spread/RPO roots evolved into a balanced, heavy-personnel \"everybody eats\" attack",
+   "description": "LSU/Saints spread passing concepts fused with a physical run game (extra linemen, gap and zone) built around Josh Allen.",
+   "base_front": null
+  },
+  "tendencies": [
+   "\"Everybody eats\" ball distribution rather than a target-hog WR1",
+   "Heavy use of 6-OL and multiple-TE sets; James Cook led NFL in rushing in 2025",
+   "Aggressive in red zone with Allen QB runs",
+   "Low turnover rate for Allen since he took over mid-2023",
+   "GM Brandon Beane talked about a \"CEO\" profile, but Brady kept the play sheet"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Joe Moorhead",
+   "Ed Orgeron",
+   "Sean McDermott",
+   "Matt Rhule"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2013-2014",
+    "team": "William & Mary",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2015-2016",
+    "team": "Penn State",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2017-2018",
+    "team": "New Orleans Saints",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2019",
+    "team": "LSU",
+    "role": "Passing game coordinator/WR coach"
+   },
+   {
+    "years": "2020-2021",
+    "team": "Carolina Panthers",
+    "role": "Offensive coordinator (fired Dec 2021)"
+   },
+   {
+    "years": "2022-2023",
+    "team": "Buffalo Bills",
+    "role": "Quarterbacks coach (interim OC Nov 2023)"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Buffalo Bills",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "5-1 as of Wikipedia head-coach list snapshot (Oct 2026); later results not verified",
+   "playoffs": "0-0",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "Broyles Award (2019) and CFP national title with LSU's record-setting offense",
+   "Bills top-5 scoring offenses 2024-25; Josh Allen MVP (2024)"
+  ],
+  "reputation_text": "Promoted on Jan 27, 2026 after Sean McDermott was fired following another playoff exit; at 37 he is one of the youngest head coaches in the league. The Bills started fast (5-1 at the time of Wikipedia's list) but it is \"Super Bowl or bust\" in Buffalo and he is judged entirely on January.",
+  "strengths": [
+   "Play design and QB relationship with Josh Allen",
+   "Continuity for the offense",
+   "Communication"
+  ],
+  "weaknesses": [
+   "First-time head coach juggling play-calling",
+   "Carolina OC stint ended badly",
+   "Game management untested in playoffs"
+  ],
+  "ratings": {
+   "leadership": 74,
+   "game_management": 68,
+   "offense_acumen": 88,
+   "defense_acumen": 42,
+   "player_development": 74,
+   "discipline": 70,
+   "ego": 50,
+   "reputation": 76
+  },
+  "ratings_rationale": "Top-tier offensive mind with an MVP QB; leadership grades provisional in year one.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Brady_(American_football_coach)",
+   "https://www.si.com/nfl/bills/onsi/breaking-news-buffalo-bills-plan-for-offensive-play-caller-under-joe-brady-revealed",
+   "https://www.tsn.ca/nfl/article/brady-leonhard-under-the-microscope-for-super-bowl-or-bust-bills/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Pete Carmichael Jr.",
+  "team": "Buffalo Bills",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1971,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no (HC Joe Brady calls plays)",
+  "scheme": {
+   "label": "Sean Payton West Coast/Erhardt-Perkins hybrid",
+   "description": "Timing-based, personnel-grouping-heavy Saints passing game; serves as Brady's veteran sounding board and game-plan organizer.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Saints offenses: heavy personnel variation, screens, RB/TE matchups (Kamara, Graham)",
+   "Shared Saints roots with Brady (2017-18)",
+   "Called plays for the Saints in 2012, 2022 and 2023 with middling results once Brees/Payton left"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Marty Schottenheimer",
+   "Cam Cameron"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1994",
+    "team": "New Hampshire",
+    "role": "Assistant offensive line coach"
+   },
+   {
+    "years": "1995-1999",
+    "team": "Louisiana Tech",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2000",
+    "team": "Cleveland Browns",
+    "role": "Tight ends/offensive assistant"
+   },
+   {
+    "years": "2001",
+    "team": "Washington Redskins",
+    "role": "Offensive assistant/QC"
+   },
+   {
+    "years": "2002-2005",
+    "team": "San Diego Chargers",
+    "role": "Offensive assistant / assistant WR"
+   },
+   {
+    "years": "2006-2008",
+    "team": "New Orleans Saints",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2009-2023",
+    "team": "New Orleans Saints",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Denver Broncos",
+    "role": "Senior offensive assistant"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl XLIV champion",
+   "Saints offenses ranked top-10 in yards in nearly every season 2009-2020, including NFL-record 7,474 yards in 2011"
+  ],
+  "reputation_text": "A low-profile, highly respected lieutenant from the Payton/Brees Saints who was fired after 2023 and spent two years as a Denver adviser. In Buffalo he is the experienced right hand to a first-time head coach rather than the voice of the offense.",
+  "strengths": [
+   "Experience and institutional knowledge",
+   "Game-plan organization",
+   "QB room management"
+  ],
+  "weaknesses": [
+   "Offenses declined when he was the primary caller",
+   "Not a dynamic innovator on his own"
+  ],
+  "ratings": {
+   "scheme_design": 70,
+   "play_calling": 60,
+   "player_development": 70,
+   "adaptability": 62,
+   "ego": 25,
+   "reputation": 62
+  },
+  "ratings_rationale": "Long elite-offense resume as a No. 2; modest as a stand-alone caller.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pete_Carmichael_Jr.",
+   "https://www.buffalobills.com/news/we-can-sleep-on-friday-bills-coaches-recap-week-1-win-and-what-it-ll-take-to-replicate-it"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Jim Leonhard",
+  "team": "Buffalo Bills",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1982,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes (first time calling an NFL defense)",
+  "scheme": {
+   "label": "Attacking multiple front with 3-4/odd principles and coverage-driven pressure",
+   "description": "Wisconsin-style 3-4 pressure package and Vance Joseph's Denver ideas: simulated pressures, match coverage and \"coverage-fueled sacks.\"",
+   "base_front": "multiple (shifting Buffalo from a 4-3 nickel toward odd fronts)"
+  },
+  "tendencies": [
+   "Promised \"an attacking defense up front, in the back end... attack the football\"",
+   "Wisconsin defenses 2017-22 were routinely top-10 nationally in total and scoring defense",
+   "2025 Broncos allowed fewest yards per pass play (5.37) with him as pass game coordinator",
+   "Values smart, versatile safeties (his own playing profile) and press-capable corners"
+  ],
+  "mentors": [
+   "Rex Ryan",
+   "Dave Aranda",
+   "Vance Joseph",
+   "Paul Chryst"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2016",
+    "team": "Wisconsin",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2017-2022",
+    "team": "Wisconsin",
+    "role": "Defensive coordinator (interim head coach 2022, 4-3)"
+   },
+   {
+    "years": "2023",
+    "team": "Illinois",
+    "role": "Senior football analyst"
+   },
+   {
+    "years": "2024",
+    "team": "Denver Broncos",
+    "role": "Defensive backs coach/pass game coordinator"
+   },
+   {
+    "years": "2025",
+    "team": "Denver Broncos",
+    "role": "Assistant head coach/pass game coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "college": "4-3 (Wisconsin interim, 2022)"
+  },
+  "accomplishments": [
+   "Broyles Award finalist at Wisconsin",
+   "Coached Patrick Surtain II to 2024 Defensive Player of the Year",
+   "Declined the Packers DC job in 2021"
+  ],
+  "reputation_text": "Long considered one of the best defensive minds outside the NFL, the former Bills safety returned to Buffalo on Jan 31, 2026 as a first-time NFL coordinator. Some analysts say he faces more pressure than Brady given the defense's playoff failures.",
+  "strengths": [
+   "Coverage design and disguise",
+   "Secondary development",
+   "Football intelligence"
+  ],
+  "weaknesses": [
+   "First year calling plays in the NFL",
+   "Transitioning personnel built for McDermott's 4-3 zone scheme"
+  ],
+  "ratings": {
+   "scheme_design": 80,
+   "play_calling": 68,
+   "player_development": 80,
+   "adaptability": 74,
+   "ego": 45,
+   "reputation": 74
+  },
+  "ratings_rationale": "Elite college coordinator and proven NFL secondary coach; NFL play-calling grade provisional.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jim_Leonhard",
+   "https://www.nfl.com/news/bills-hiring-broncos-assistant-head-coach-jim-leonhard-as-defensive-coordinator",
+   "https://www.buffalobills.com/news/how-the-bills-can-be-an-attacking-defense-under-new-defensive-coordinator-jim-leonhard"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Jeff Rodgers",
+  "team": "Buffalo Bills",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1978,
+  "first_year_in_this_job": 2026,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: veteran, return-game oriented",
+   "description": "Experienced coordinator whose Arizona units were generally reliable, with strong kicking operations.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Held assistant head coach title in Arizona under two head coaches",
+   "Broncos and Cardinals units produced Pro Bowl returners/kickers (Trindon Holliday; Matt Prater era)",
+   "Replaces Chris Tabor after Bills staff turnover"
+  ],
+  "mentors": [
+   "John Fox",
+   "Kliff Kingsbury",
+   "Steve Wilks"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2001-2002",
+    "team": "Arizona",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2003-2007",
+    "team": "San Francisco 49ers",
+    "role": "Special teams assistant"
+   },
+   {
+    "years": "2008",
+    "team": "Kansas State",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2009-2010",
+    "team": "Carolina Panthers",
+    "role": "Assistant special teams, then coordinator"
+   },
+   {
+    "years": "2011-2014",
+    "team": "Denver Broncos",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2015-2017",
+    "team": "Chicago Bears",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2018-2025",
+    "team": "Arizona Cardinals",
+    "role": "Special teams coordinator (assistant head coach from 2019)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "AFC champion staff (Broncos 2013)",
+   "Eight straight seasons running Arizona's units"
+  ],
+  "reputation_text": "A durable, well-regarded special teams veteran now on his fifth NFL coordinator job, hired Jan 30, 2026. Seen as a safe, experienced hire for a contender.",
+  "strengths": [
+   "Experience",
+   "Organization",
+   "Kicking-game management"
+  ],
+  "weaknesses": [
+   "Units rarely elite by DVOA",
+   "Intermediate job dates partly from memory"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 66,
+   "player_development": 64,
+   "adaptability": 66,
+   "ego": 35,
+   "reputation": 62
+  },
+  "ratings_rationale": "Solid veteran coordinator with long tenure.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeff_Rodgers"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Dave Canales",
+  "team": "Carolina Panthers",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1981,
+  "first_year_in_this_job": 2024,
+  "play_caller": "neither since 2026 (handed offensive play-calling to OC Brad Idzik in Feb 2026; called plays 2024-25)",
+  "scheme": {
+   "label": "Seattle-style West Coast with wide-zone run game and play-action shots",
+   "description": "Pete Carroll-era Seahawks offense: commit to the run, marry it to play-action and deep shots, keep the QB's reads simple.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Run-game commitment is a core belief (\"stubborn\" about rushing attempts)",
+   "QB reclamation record: Geno Smith (2022), Baker Mayfield (2023), Bryce Young's recovery after 2024 benching",
+   "Relentlessly positive, Carroll-style culture",
+   "Stepped back to a \"global\" CEO role in 2026 and added Darrell Bevell as associate head coach"
+  ],
+  "mentors": [
+   "Pete Carroll",
+   "Darrell Bevell",
+   "Brian Schottenheimer",
+   "Shane Waldron"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2006-2008",
+    "team": "El Camino College",
+    "role": "Assistant coach"
+   },
+   {
+    "years": "2009",
+    "team": "USC",
+    "role": "Assistant strength coach/offensive assistant"
+   },
+   {
+    "years": "2010-2017",
+    "team": "Seattle Seahawks",
+    "role": "Offensive QC, then wide receivers coach"
+   },
+   {
+    "years": "2018-2019",
+    "team": "Seattle Seahawks",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2020-2021",
+    "team": "Seattle Seahawks",
+    "role": "Passing game coordinator"
+   },
+   {
+    "years": "2022",
+    "team": "Seattle Seahawks",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2023",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "16-24 as of Wikipedia head-coach list snapshot (Oct 2026)",
+   "playoffs": "0-1",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "Super Bowl XLVIII champion (Seahawks assistant)",
+   "NFC South title and playoff berth in 2025 (8-9)",
+   "Bucs division title as OC (2023)"
+  ],
+  "reputation_text": "An upbeat players' coach credited with rescuing Bryce Young's career and winning a weak NFC South in 2025. In 2026 he gave up play-calling, and on Oct 30 fired DC Ejiro Evero after back-to-back losses, a sign the pressure to keep progressing is real.",
+  "strengths": [
+   "Culture and positivity",
+   "Quarterback development/reclamation",
+   "Willingness to delegate"
+  ],
+  "weaknesses": [
+   "Sub-.500 career record",
+   "Defense has lagged throughout his tenure",
+   "In-game management questioned at times"
+  ],
+  "ratings": {
+   "leadership": 78,
+   "game_management": 62,
+   "offense_acumen": 76,
+   "defense_acumen": 42,
+   "player_development": 78,
+   "discipline": 66,
+   "ego": 40,
+   "reputation": 66
+  },
+  "ratings_rationale": "Good developer and culture-builder; record (16-24 at Wikipedia snapshot) and defense hold the ratings down.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.panthers.com/news/dave-canales-offensive-coordinator-brad-idzik-to-call-plays-in-2026",
+   "https://www.panthers.com/news/panthers-announce-changes-to-defensive-coaching-staff",
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_head_coaches"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Brad Idzik",
+  "team": "Carolina Panthers",
+  "role": "OC",
+  "status": "current",
+  "birth_year": null,
+  "first_year_in_this_job": 2024,
+  "play_caller": "yes (took over play-calling from Canales for 2026; first time calling NFL games)",
+  "scheme": {
+   "label": "Seattle-style West Coast/wide-zone with play-action",
+   "description": "Same Carroll/Bevell/Canales system; Idzik's 2026 version opened up the passing game for Bryce Young.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Through four games of 2026 Panthers ranked 1st in passing yards (312.5/g) and 2nd in scoring (35.5 ppg)",
+   "Receiver-coach background: detailed route teaching (Mike Evans/Chris Godwin in Tampa, Tetairoa McMillan in Carolina)",
+   "Constant communication with Bryce Young cited as key to the transition"
+  ],
+  "mentors": [
+   "Dave Canales",
+   "Pete Carroll",
+   "Darrell Bevell",
+   "David Shaw"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2014-2016",
+    "team": "Stanford",
+    "role": "Graduate assistant (approx. dates)"
+   },
+   {
+    "years": "2019-2022",
+    "team": "Seattle Seahawks",
+    "role": "Offensive assistant / assistant wide receivers coach"
+   },
+   {
+    "years": "2023",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Wide receivers coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Panthers offense among league leaders early in 2026"
+  ],
+  "reputation_text": "Son of former Jets GM John Idzik and Canales's longtime right hand. His stock rose quickly in 2026 when the offense surged after he took over play-calling; he was reported to be 32 at his Feb 2024 hiring (birth year about 1991, exact date not found).",
+  "strengths": [
+   "Passing-game detail",
+   "Chemistry with Bryce Young",
+   "Fresh ideas as caller"
+  ],
+  "weaknesses": [
+   "One season of play-calling",
+   "Run game consistency"
+  ],
+  "ratings": {
+   "scheme_design": 70,
+   "play_calling": 72,
+   "player_development": 72,
+   "adaptability": 68,
+   "ego": 35,
+   "reputation": 62
+  },
+  "ratings_rationale": "Promising first-year caller with a small sample.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/oc-brad-idzik-will-call-plays-for-panthers-in-2026",
+   "https://www.tsn.ca/nfl/article/panthers-offence-thriving-under-new-play-caller-idzik-four-game-into-the-season/",
+   "https://www.nfl.com/news/panthers-retain-defensive-coordinator-ejiro-evero-name-brad-idzik-offensive-coordinator"
+  ],
+  "data_as_of": "2026-11-29",
+  "birth_year_note": "Not confirmed; reported age 32 at Feb 2024 hiring implies c. 1991"
+ },
+ {
+  "name": "Todd Wash",
+  "team": "Carolina Panthers",
+  "role": "DC",
+  "status": "interim",
+  "birth_year": 1968,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes (interim DC calling the defense since Oct 30, 2026)",
+  "scheme": {
+   "label": "Seattle Cover 3 / 4-3 under roots, running the inherited Evero system",
+   "description": "Career 4-3 \"Seattle\" coach (single-high, big ends, LEO rusher) finishing the season with Evero's 3-4/4-3 hybrid personnel.",
+   "base_front": "multiple (inherited 3-4/4-3 mix; personal background 4-3)"
+  },
+  "tendencies": [
+   "Jaguars 2017 \"Sacksonville\": No. 2 total defense, No. 1 pass defense, 55 sacks",
+   "Four-man rush, single-high zone, emphasis on stopping the run on early downs",
+   "Defensive line technician; players said they were \"in great hands\" after the switch"
+  ],
+  "mentors": [
+   "Gus Bradley",
+   "Pete Carroll",
+   "Raheem Morris",
+   "Dan Campbell"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2007-2010",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Defensive line coach"
+   },
+   {
+    "years": "2011-2012",
+    "team": "Seattle Seahawks",
+    "role": "Defensive line coach"
+   },
+   {
+    "years": "2013-2015",
+    "team": "Jacksonville Jaguars",
+    "role": "Defensive line coach/run game coordinator"
+   },
+   {
+    "years": "2016-2020",
+    "team": "Jacksonville Jaguars",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2021-2022",
+    "team": "Detroit Lions",
+    "role": "Defensive line coach"
+   },
+   {
+    "years": "2023-2026",
+    "team": "Carolina Panthers",
+    "role": "Defensive line coach (to Oct 30, 2026)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Jaguars top-5 defenses in 2017 and 2018; AFC Championship Game in 2017"
+  ],
+  "reputation_text": "A gruff, old-school line coach who once coordinated one of the decade's best defenses in Jacksonville. Elevated to interim coordinator for the final 10 games of 2026; viewed as a steady hand, not necessarily the long-term coordinator.",
+  "strengths": [
+   "Front play and run fits",
+   "Experience as a coordinator",
+   "Player respect"
+  ],
+  "weaknesses": [
+   "Jaguars defense collapsed in 2019-20 once talent left",
+   "Scheme considered simple/predictable"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 62,
+   "player_development": 70,
+   "adaptability": 55,
+   "ego": 40,
+   "reputation": 55
+  },
+  "ratings_rationale": "One great unit with elite talent, mediocre otherwise; interim status.",
+  "staff_change": "Replaced Ejiro Evero, fired Oct 30, 2026 after a 27-19 loss to Green Bay (and 43-13 loss to Tampa Bay); Wash is interim DC for the remaining 10 games.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.panthers.com/news/panthers-announce-changes-to-defensive-coaching-staff",
+   "https://www.panthers.com/news/five-things-to-know-about-todd-wash",
+   "https://abc11.com/post/panthers-defenders-good-hands-dc-switch/20013508/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Ejiro Evero",
+  "team": "Carolina Panthers",
+  "role": "DC",
+  "status": "fired in-season (Oct 30, 2026)",
+  "birth_year": 1981,
+  "first_year_in_this_job": 2023,
+  "play_caller": "yes while in the job",
+  "scheme": {
+   "label": "Fangio two-high/match quarters from a 3-4 base",
+   "description": "Vic Fangio-style light-box, two-high shell defense with a mix of 3-4 and 4-3 fronts.",
+   "base_front": "3-4 (mixed with 4-3)"
+  },
+  "tendencies": [
+   "Bend-don't-break shell coverage; low blitz rate",
+   "Run defense was a chronic problem (2024 Panthers allowed the most rushing yards and points in NFL history)",
+   "Developed Jaycee Horn and Derrick Brown into Pro Bowl players"
+  ],
+  "mentors": [
+   "Vic Fangio",
+   "Wade Phillips",
+   "Brandon Staley",
+   "Sean McVay"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2007-2010",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Defensive quality control"
+   },
+   {
+    "years": "2011-2015",
+    "team": "San Francisco 49ers",
+    "role": "Defensive assistant"
+   },
+   {
+    "years": "2016",
+    "team": "Green Bay Packers",
+    "role": "Defensive quality control"
+   },
+   {
+    "years": "2017-2021",
+    "team": "Los Angeles Rams",
+    "role": "Safeties coach / secondary coach & pass game coordinator"
+   },
+   {
+    "years": "2022",
+    "team": "Denver Broncos",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2023-2026",
+    "team": "Carolina Panthers",
+    "role": "Defensive coordinator (fired Oct 30, 2026)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl LVI champion (Rams)",
+   "Broncos top-10 defense in 2022; multiple head-coach interviews 2023-24"
+  ],
+  "reputation_text": "Formerly a hot head-coaching candidate; signed an extension through 2027 in January 2026 but was fired on Oct 30, 2026 along with pass game coordinator Jonathan Cooley. Still respected for coverage design.",
+  "strengths": [
+   "Coverage structure",
+   "Secondary development"
+  ],
+  "weaknesses": [
+   "Run defense",
+   "Pass rush production",
+   "Results in Carolina"
+  ],
+  "ratings": {
+   "scheme_design": 70,
+   "play_calling": 62,
+   "player_development": 68,
+   "adaptability": 58,
+   "ego": 45,
+   "reputation": 52
+  },
+  "ratings_rationale": "Respected scheme coach whose Carolina units underperformed.",
+  "staff_change": "Fired Oct 30, 2026; replaced by interim DC Todd Wash.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.panthers.com/news/panthers-announce-changes-to-defensive-coaching-staff",
+   "https://abc11.com/post/panthers-relieve-ejiro-evero-defensive-coordinator-duties/20000039/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Tracy Smith",
+  "team": "Carolina Panthers",
+  "role": "STC",
+  "status": "current",
+  "birth_year": null,
+  "first_year_in_this_job": 2024,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: coverage-first",
+   "description": "Coverage-oriented coordinator; led NFL in opponent kickoff return average (24.3) in 2024.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Strong kickoff coverage in the dynamic-kickoff era",
+   "Volunteer/core-teamer culture emphasized by the club",
+   "Long apprenticeship as an assistant across five teams"
+  ],
+  "mentors": [
+   "Brad Seely",
+   "Larry Izzo",
+   "Bill O'Brien",
+   "Pete Carroll"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2009-2010",
+    "team": "Cleveland Browns",
+    "role": "Special teams assistant"
+   },
+   {
+    "years": "2011",
+    "team": "Seattle Seahawks",
+    "role": "Special teams assistant"
+   },
+   {
+    "years": "2012-2014",
+    "team": "San Francisco 49ers",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2015-2017",
+    "team": "Oakland Raiders",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2018-2019",
+    "team": "Houston Texans",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2020",
+    "team": "Houston Texans",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2021-2023",
+    "team": "Seattle Seahawks",
+    "role": "Assistant special teams coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "NFL-best opponent kickoff return average in 2024"
+  ],
+  "reputation_text": "A career special teams assistant in his second coordinator job, retained through the 2026 staff changes. Low profile league-wide; birth year not found.",
+  "strengths": [
+   "Coverage units",
+   "Experience under respected ST coaches"
+  ],
+  "weaknesses": [
+   "Return game impact",
+   "Limited coordinator track record"
+  ],
+  "ratings": {
+   "scheme_design": 58,
+   "play_calling": 58,
+   "player_development": 60,
+   "adaptability": 58,
+   "ego": 30,
+   "reputation": 48
+  },
+  "ratings_rationale": "Adequate, low-profile coordinator.",
+  "staff_change": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.panthers.com/team/coaches-roster/tracy-smith",
+   "https://www.panthers.com/news/panthers-retain-evero-announce-idzik-and-smith-to-fill-out-staff"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Ben Johnson",
+  "team": "Chicago Bears",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1986,
+  "first_year_in_this_job": 2025,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "Motion-heavy, under-center play-action with a diverse run game and trick plays",
+   "description": "Creative, multiple run game (gap and zone) from under center, heavy shifts/motion, play-action shots and frequent gadget plays.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Among the league's heaviest users of pre-snap motion and play-action (Lions led NFL in several such metrics 2022-24)",
+   "Trick plays/gadgets are a signature (hook-and-ladders, OL-eligible, throwbacks)",
+   "Aggressive on 4th down (Dan Campbell influence)",
+   "Demanding on details; hard coaching of Caleb Williams on cadence and operation",
+   "Says he has changed \"fairly significantly\" as a play-caller entering 2026"
+  ],
+  "mentors": [
+   "Dan Campbell",
+   "Mike Sherman",
+   "Joe Philbin",
+   "Adam Gase",
+   "Darrell Bevell"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2009-2011",
+    "team": "Boston College",
+    "role": "Graduate assistant, then tight ends coach"
+   },
+   {
+    "years": "2012-2018",
+    "team": "Miami Dolphins",
+    "role": "Offensive assistant / assistant QB / TE / WR coach"
+   },
+   {
+    "years": "2019",
+    "team": "Detroit Lions",
+    "role": "Offensive quality control"
+   },
+   {
+    "years": "2020-2021",
+    "team": "Detroit Lions",
+    "role": "Tight ends coach (pass game coordinator mid-2021)"
+   },
+   {
+    "years": "2022-2024",
+    "team": "Detroit Lions",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "14-7 as of Wikipedia head-coach list snapshot (Oct 2026)",
+   "playoffs": "1-1",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "NFC North title and a playoff win in his first season (2025, 11-6)",
+   "Lions top-5 scoring offenses 2022-24 (No. 1 in 2024)"
+  ],
+  "reputation_text": "The most coveted coaching candidate of the 2025 cycle delivered immediately, turning a last-place team into a division winner. Regarded in 2026 as one of the NFL's best play-callers and a rising-star head coach; some outlets call him the league's best coach.",
+  "strengths": [
+   "Play design and sequencing",
+   "Quarterback and offensive line development",
+   "Demanding standards"
+  ],
+  "weaknesses": [
+   "Intensity can wear on players",
+   "Relies on his own play-calling (succession risk as coordinators leave)"
+  ],
+  "ratings": {
+   "leadership": 86,
+   "game_management": 78,
+   "offense_acumen": 95,
+   "defense_acumen": 50,
+   "player_development": 84,
+   "discipline": 82,
+   "ego": 65,
+   "reputation": 90
+  },
+  "ratings_rationale": "Elite offensive acumen with fast team turnaround; high ego reflects strong control over staff and offense.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-i-think-im-a-better-play-caller-than-ive-been-in-the-past",
+   "https://www.espn.com/nfl/story/_/id/49652191",
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_head_coaches"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Press Taylor",
+  "team": "Chicago Bears",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1988,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no (HC Ben Johnson calls plays)",
+  "scheme": {
+   "label": "West Coast (Reid/Pederson) background inside Ben Johnson's system",
+   "description": "Eagles/Pederson West Coast and RPO background; in Chicago he coordinates the pass game and game plan within Johnson's offense.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Credited with bringing the \"Philly Special\" concept to the Eagles",
+   "As Jaguars play-caller (2023-24) offenses were pass-heavy and inconsistent in the red zone",
+   "Promoted from pass game coordinator when Declan Doyle left for Baltimore",
+   "2026 emphasis on fixing the run game early"
+  ],
+  "mentors": [
+   "Doug Pederson",
+   "Chip Kelly",
+   "Frank Reich",
+   "Ben Johnson"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2011-2012",
+    "team": "Tulsa",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2013-2017",
+    "team": "Philadelphia Eagles",
+    "role": "Offensive quality control / assistant QB coach"
+   },
+   {
+    "years": "2018-2020",
+    "team": "Philadelphia Eagles",
+    "role": "Quarterbacks coach (pass game coordinator 2020)"
+   },
+   {
+    "years": "2021",
+    "team": "Indianapolis Colts",
+    "role": "Senior offensive assistant"
+   },
+   {
+    "years": "2022-2024",
+    "team": "Jacksonville Jaguars",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2025",
+    "team": "Chicago Bears",
+    "role": "Passing game coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl LII champion (Eagles)",
+   "Jaguars top-10 offense and playoff win in 2022"
+  ],
+  "reputation_text": "Younger brother of Bengals coach Zac Taylor. His reputation dipped as the Jaguars' play-caller, but he rebuilt it as a pass-game voice for Caleb Williams and was elevated to coordinator for 2026.",
+  "strengths": [
+   "Pass-game design",
+   "QB coaching"
+  ],
+  "weaknesses": [
+   "Play-calling results in Jacksonville",
+   "Not the play-caller in Chicago"
+  ],
+  "ratings": {
+   "scheme_design": 68,
+   "play_calling": 58,
+   "player_development": 68,
+   "adaptability": 64,
+   "ego": 40,
+   "reputation": 58
+  },
+  "ratings_rationale": "Good pass-game mind with a mixed play-calling record.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.chicagobears.com/news/bears-hc-ben-johnson-believes-in-new-oc-running-backs-coach",
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_offensive_coordinators"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Dennis Allen",
+  "team": "Chicago Bears",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1972,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "Attacking 4-3 with press-man/match coverage and heavy blitzing",
+   "description": "Aggressive, complex 4-3 nickel defense built on tight man/match coverage and pressure; takeaway-driven.",
+   "base_front": "4-3"
+  },
+  "tendencies": [
+   "Bears led NFL with 33 takeaways in 2025",
+   "4th in NFL in blitz rate (40.6%) and Havoc % through 7 weeks of 2026, though pressure numbers lagged",
+   "Prizes long, physical press corners and versatile safeties",
+   "Saints defenses were top-10 in points allowed most years 2017-2023 and elite vs the run",
+   "Scheme is complex; yardage and explosive plays allowed were issues in 2025"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Gregg Williams",
+   "John Fox",
+   "R.C. Slocum"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1996-1999",
+    "team": "Texas A&M",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2000-2001",
+    "team": "Tulsa",
+    "role": "Secondary coach"
+   },
+   {
+    "years": "2002-2005",
+    "team": "Atlanta Falcons",
+    "role": "Defensive assistant / QC"
+   },
+   {
+    "years": "2006-2010",
+    "team": "New Orleans Saints",
+    "role": "Assistant DL, then secondary coach"
+   },
+   {
+    "years": "2011",
+    "team": "Denver Broncos",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2012-2014",
+    "team": "Oakland Raiders",
+    "role": "Head coach (8-28)"
+   },
+   {
+    "years": "2015-2021",
+    "team": "New Orleans Saints",
+    "role": "Senior defensive assistant, then defensive coordinator"
+   },
+   {
+    "years": "2022-2024",
+    "team": "New Orleans Saints",
+    "role": "Head coach (18-25)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "26-53 (Raiders 8-28, Saints 18-25)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "Oakland Raiders 2012-2014",
+    "New Orleans Saints 2022-2024"
+   ]
+  },
+  "accomplishments": [
+   "Super Bowl XLIV champion (Saints secondary coach)",
+   "NFL-leading 33 takeaways (2025 Bears)",
+   "Multiple top-5 Saints defenses"
+  ],
+  "reputation_text": "A failed head coach twice over (26-53) but among the most respected defensive coordinators in football. His takeaway-heavy Bears unit was central to the 2025 turnaround and he is credited alongside Ben Johnson for it.",
+  "strengths": [
+   "Coverage and pressure design",
+   "Creating turnovers",
+   "Game-planning vs top QBs"
+  ],
+  "weaknesses": [
+   "Head-coaching record",
+   "Scheme complexity/boom-or-bust",
+   "Pass-rush win rate without blitzing"
+  ],
+  "ratings": {
+   "scheme_design": 84,
+   "play_calling": 82,
+   "player_development": 74,
+   "adaptability": 76,
+   "ego": 55,
+   "reputation": 80
+  },
+  "ratings_rationale": "Proven top-tier coordinator; reputation as a DC far exceeds his HC record.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://roundtable.io/sports/nfl/bears/news/bears-defense-ranks-among-the-top-of-the-league-in-havoc-metric",
+   "https://abc7chicago.com/post/how-bears-dc-dennis-allen-has-created-takeaway-machine/18302507/",
+   "https://www.si.com/nfl/bears/onsi/grading-bears-defense-for-a-season-spent-taking-away-the-football"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Richard Hightower",
+  "team": "Chicago Bears",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1980,
+  "first_year_in_this_job": 2022,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: aggressive, block/return oriented",
+   "description": "High-energy coordinator known for blocked kicks and big returns but also volatility.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Units produce splash plays (blocked field goals, return TDs) and occasional breakdowns",
+   "Retained by Ben Johnson from the Eberflus staff",
+   "Charismatic motivator"
+  ],
+  "mentors": [
+   "Mike Shanahan",
+   "Kyle Shanahan",
+   "Gary Kubiak"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2006-2008",
+    "team": "Houston Texans",
+    "role": "Coaching assistant / special teams assistant"
+   },
+   {
+    "years": "2009",
+    "team": "Minnesota",
+    "role": "Assistant coach"
+   },
+   {
+    "years": "2010-2013",
+    "team": "Washington Redskins",
+    "role": "Offensive / special teams assistant"
+   },
+   {
+    "years": "2014",
+    "team": "Cleveland Browns",
+    "role": "Offensive quality control"
+   },
+   {
+    "years": "2015",
+    "team": "San Francisco 49ers",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2016",
+    "team": "Chicago Bears",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2017-2021",
+    "team": "San Francisco 49ers",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "NFC champion staff (49ers 2019)"
+  ],
+  "reputation_text": "A well-liked, energetic coordinator who has survived a head-coaching change in Chicago. Considered solid rather than elite; some early stops are listed from memory.",
+  "strengths": [
+   "Energy and motivation",
+   "Blocks/returns"
+  ],
+  "weaknesses": [
+   "Consistency in coverage",
+   "Penalties at times"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 62,
+   "player_development": 64,
+   "adaptability": 62,
+   "ego": 35,
+   "reputation": 58
+  },
+  "ratings_rationale": "Average-to-good coordinator with long tenure.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_special_teams_coordinators",
+   "https://www.chicagobears.com/team/coaches-roster/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Zac Taylor",
+  "team": "Cincinnati Bengals",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1983,
+  "first_year_in_this_job": 2019,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "McVay-rooted 11-personnel shotgun spread built for Joe Burrow",
+   "description": "Began as McVay's system and evolved into a shotgun, empty-heavy, isolation passing attack tailored to Burrow, Chase and Higgins.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Among the NFL's highest 11-personnel and shotgun rates; pass-heavy on early downs",
+   "Lower motion/play-action usage than other McVay-tree offenses",
+   "Slow September starts have been a pattern",
+   "Players' coach with a tight locker room; loyal to staff and ownership"
+  ],
+  "mentors": [
+   "Sean McVay",
+   "Mike Sherman (father-in-law)",
+   "Joe Philbin"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2008-2011",
+    "team": "Texas A&M",
+    "role": "Graduate assistant / tight ends"
+   },
+   {
+    "years": "2012-2015",
+    "team": "Miami Dolphins",
+    "role": "Assistant QB coach, QB coach, interim OC (2015)"
+   },
+   {
+    "years": "2016",
+    "team": "Cincinnati (college)",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2017",
+    "team": "Los Angeles Rams",
+    "role": "Assistant wide receivers coach"
+   },
+   {
+    "years": "2018",
+    "team": "Los Angeles Rams",
+    "role": "Quarterbacks coach"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "56-65-1 as of Wikipedia head-coach list snapshot (Oct 2026)",
+   "playoffs": "5-2",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "AFC champion, Super Bowl LVI appearance (2021)",
+   "Back-to-back AFC Championship Games (2021-22)",
+   "Burrow led NFL in passing yards and TDs in 2024"
+  ],
+  "reputation_text": "A players' coach who took Cincinnati to a Super Bowl but entered 2026 on most hot-seat lists after three straight seasons without a playoff berth. Ownership kept him and the full staff for 2026, calling it a critical season.",
+  "strengths": [
+   "Relationship with Joe Burrow and locker room",
+   "Pass-game design",
+   "Stability"
+  ],
+  "weaknesses": [
+   "Three straight playoff misses (2023-25)",
+   "Defense and roster depth issues on his watch",
+   "Slow starts, run-game inconsistency"
+  ],
+  "ratings": {
+   "leadership": 76,
+   "game_management": 66,
+   "offense_acumen": 82,
+   "defense_acumen": 40,
+   "player_development": 68,
+   "discipline": 62,
+   "ego": 40,
+   "reputation": 62
+  },
+  "ratings_rationale": "Super Bowl appearance and strong pass offense offset by a sub-.500 record (56-65-1 at Wikipedia snapshot) and recent decline.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.si.com/nfl/zac-taylor-bengals-wont-make-any-coaching-changes-2026-season",
+   "https://www.si.com/nfl/bengals/onsi/zac-taylor-named-among-group-of-nfl-head-coaches-on-hot-seat-before-2026-nfl-season-01ktxt7bkhtq",
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_head_coaches"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Dan Pitcher",
+  "team": "Cincinnati Bengals",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1987,
+  "first_year_in_this_job": 2024,
+  "play_caller": "no (HC Zac Taylor calls plays)",
+  "scheme": {
+   "label": "Bengals shotgun spread/11-personnel",
+   "description": "Coordinates game-planning and the QB room in Taylor's Burrow-centric passing offense.",
+   "base_front": null
+  },
+  "tendencies": [
+   "QB-room specialist; close to Joe Burrow since 2020",
+   "Offense ranked top-10 in scoring in 2024 in his first year as OC",
+   "Has drawn head-coach and play-calling OC interviews"
+  ],
+  "mentors": [
+   "Zac Taylor",
+   "Brian Callahan",
+   "Chuck Pagano"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2012-2015",
+    "team": "Indianapolis Colts",
+    "role": "Scouting assistant / pro scout"
+   },
+   {
+    "years": "2016-2018",
+    "team": "Cincinnati Bengals",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2019",
+    "team": "Cincinnati Bengals",
+    "role": "Assistant quarterbacks coach"
+   },
+   {
+    "years": "2020-2023",
+    "team": "Cincinnati Bengals",
+    "role": "Quarterbacks coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Coached Burrow to 2024 passing yardage/TD titles and Comeback Player of the Year seasons"
+  ],
+  "reputation_text": "A quiet, well-regarded young coordinator who succeeded Brian Callahan and is viewed as a future play-caller. Evaluation is clouded because Taylor calls the plays.",
+  "strengths": [
+   "Quarterback development",
+   "Game-plan detail"
+  ],
+  "weaknesses": [
+   "Has never been primary play-caller",
+   "Run game design not a strength of the unit"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 55,
+   "player_development": 74,
+   "adaptability": 62,
+   "ego": 30,
+   "reputation": 60
+  },
+  "ratings_rationale": "Respected QB coach; play-calling unknown.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_offensive_coordinators",
+   "https://www.bengals.com/team/coaches-roster/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Al Golden",
+  "team": "Cincinnati Bengals",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1969,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "Multiple-front, man-heavy pressure defense",
+   "description": "Notre Dame-style multiple fronts with tight man coverage and third-down pressure packages.",
+   "base_front": "4-3 (nickel-heavy, multiple)"
+  },
+  "tendencies": [
+   "Notre Dame 2024 defense ranked top-5 nationally in scoring and led FBS in takeaways",
+   "2025 Bengals allowed the most yards per play in the NFL (6.2) and 30+ points seven times",
+   "2026: third-down blitzes credited in win over Ravens; rebuilt pass rush improved by mid-November",
+   "Teacher-first approach with a very young defense"
+  ],
+  "mentors": [
+   "Joe Paterno",
+   "Al Groh",
+   "Tom O'Brien",
+   "Marcus Freeman"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1994-1996",
+    "team": "Virginia",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "1997-1999",
+    "team": "Boston College",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2000",
+    "team": "Penn State",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2001-2005",
+    "team": "Virginia",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2006-2010",
+    "team": "Temple",
+    "role": "Head coach (27-34)"
+   },
+   {
+    "years": "2011-2015",
+    "team": "Miami (FL)",
+    "role": "Head coach (32-25)"
+   },
+   {
+    "years": "2016-2019",
+    "team": "Detroit Lions",
+    "role": "Tight ends coach, then linebackers coach"
+   },
+   {
+    "years": "2020-2021",
+    "team": "Cincinnati Bengals",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2022-2024",
+    "team": "Notre Dame",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "college": "59-59 (Temple 27-34, Miami 32-25)"
+  },
+  "accomplishments": [
+   "National title game appearance as Notre Dame DC (2024 season)",
+   "MAC Coach of the Year at Temple (2009)",
+   "Super Bowl LVI appearance as Bengals LB coach"
+  ],
+  "reputation_text": "Hired back from Notre Dame to fix a broken unit, his first Bengals defense was historically poor before late-2025 improvement. In 2026 the line is better, but he and Taylor are both coaching for their jobs.",
+  "strengths": [
+   "Teaching and fundamentals",
+   "Pressure packages on third down",
+   "Linebacker development"
+  ],
+  "weaknesses": [
+   "2025 results",
+   "Explosive plays allowed",
+   "Thin talent in the secondary"
+  ],
+  "ratings": {
+   "scheme_design": 68,
+   "play_calling": 62,
+   "player_development": 72,
+   "adaptability": 64,
+   "ego": 45,
+   "reputation": 56
+  },
+  "ratings_rationale": "Strong college resume; NFL coordinator results below average so far.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.fox19.com/2026/10/27/bengals-left-handed-defense/",
+   "https://www.fox19.com/2026/11/17/bengals-fixed-their-pass-rush-its-made-all-difference/",
+   "https://africa.espn.com/nfl/story/_/id/48312596/bengals-need-improved-defense-regain-playoff-form"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Darrin Simmons",
+  "team": "Cincinnati Bengals",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1973,
+  "first_year_in_this_job": 2003,
+  "play_caller": "n/a (runs special teams units; also assistant head coach)",
+  "scheme": {
+   "label": "Special teams: disciplined, fundamentally sound",
+   "description": "Consistently well-drilled units with reliable specialists across two decades.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Longest-tenured coordinator with one team in the NFL (since 2003)",
+   "Units routinely top-10 in composite rankings; developed kickers/punters (Kevin Huber, Evan McPherson)",
+   "Assistant head coach since 2020"
+  ],
+  "mentors": [
+   "Marvin Lewis",
+   "Scott O'Brien",
+   "Brian Billick"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1996-1997",
+    "team": "Kansas",
+    "role": "Graduate assistant (approx.)"
+   },
+   {
+    "years": "1998",
+    "team": "Baltimore Ravens",
+    "role": "Assistant special teams/strength"
+   },
+   {
+    "years": "1999-2002",
+    "team": "Carolina Panthers",
+    "role": "Assistant special teams & assistant strength coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "24 seasons as Bengals coordinator",
+   "Super Bowl LVI appearance"
+  ],
+  "reputation_text": "An institution in Cincinnati and one of the most respected special teams coaches in the league; periodically mentioned as a head-coach candidate.",
+  "strengths": [
+   "Consistency",
+   "Specialist development",
+   "Institutional knowledge"
+  ],
+  "weaknesses": [
+   "Occasional coverage lapses in recent years"
+  ],
+  "ratings": {
+   "scheme_design": 76,
+   "play_calling": 76,
+   "player_development": 76,
+   "adaptability": 72,
+   "ego": 35,
+   "reputation": 80
+  },
+  "ratings_rationale": "Two decades of above-average units.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_current_NFL_special_teams_coordinators",
+   "https://www.bengals.com/team/coaches-roster/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Todd Monken",
+  "team": "Cleveland Browns",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1966,
+  "first_year_in_this_job": 2026,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "Vertical/Air Raid-influenced spread married to a power run game",
+   "description": "Spaces the field with Air Raid passing concepts and vertical shots while keeping a physical, multiple run game; highly adaptable to personnel.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Tailors scheme to QB: Air Raid with Fitzpatrick/Winston (2018 Bucs No. 1 passing), pro-style at Georgia, QB-run plus heavy personnel with Lamar Jackson",
+   "2024 Ravens: first team with 4,000 passing and 3,000 rushing yards",
+   "Blunt, profane, demanding communicator",
+   "Kept Jim Schwartz's defensive system after Schwartz resigned"
+  ],
+  "mentors": [
+   "Mike Gundy",
+   "Les Miles",
+   "Kirby Smart",
+   "John Harbaugh",
+   "Dirk Koetter"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1989-2001",
+    "team": "Grand Valley State / Notre Dame / Eastern Michigan / Louisiana Tech",
+    "role": "Assistant (WR, QB, coordinator roles)"
+   },
+   {
+    "years": "2002-2004",
+    "team": "Oklahoma State",
+    "role": "Passing game coordinator/WR"
+   },
+   {
+    "years": "2005-2006",
+    "team": "LSU",
+    "role": "Passing game coordinator/WR"
+   },
+   {
+    "years": "2007-2010",
+    "team": "Jacksonville Jaguars",
+    "role": "Wide receivers coach"
+   },
+   {
+    "years": "2011-2012",
+    "team": "Oklahoma State",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2013-2015",
+    "team": "Southern Miss",
+    "role": "Head coach (13-25)"
+   },
+   {
+    "years": "2016-2018",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2019",
+    "team": "Cleveland Browns",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2020-2022",
+    "team": "Georgia",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2023-2025",
+    "team": "Baltimore Ravens",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "5-2 as of Wikipedia head-coach list snapshot (Oct 2026)",
+   "playoffs": "0-0",
+   "college": "13-25 (Southern Miss 2013-15)",
+   "prior_hc_stints": [
+    "Southern Miss 2013-2015"
+   ]
+  },
+  "accomplishments": [
+   "2x CFP national champion OC (Georgia 2021, 2022)",
+   "OC for Lamar Jackson's 2023 MVP season",
+   "Ravens No. 1 total offense (2024)"
+  ],
+  "reputation_text": "A 60-year-old first-time NFL head coach hired after the Browns fired Kevin Stefanski; widely respected as an offensive designer. The Browns were a surprising 5-2 at Wikipedia's snapshot with an all-rookie coordinator staff, lifting his standing quickly.",
+  "strengths": [
+   "Offensive adaptability",
+   "Directness/accountability",
+   "Quarterback-friendly design"
+  ],
+  "weaknesses": [
+   "First NFL head-coaching job at 60",
+   "Inexperienced coordinators",
+   "2019 Browns stint was rocky"
+  ],
+  "ratings": {
+   "leadership": 76,
+   "game_management": 68,
+   "offense_acumen": 90,
+   "defense_acumen": 40,
+   "player_development": 74,
+   "discipline": 74,
+   "ego": 60,
+   "reputation": 76
+  },
+  "ratings_rationale": "Elite OC resume at Georgia and Baltimore; head-coach grades provisional but early results good.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.si.com/nfl/browns/onsi/news/browns-head-coach-todd-monken-reveals-who-will-be-calling-plays-on-offense-01kgj9t3ezar",
+   "https://www.espn.com/nfl/story/_/id/47754909/browns-hiring-todd-monken-new-coach",
+   "https://www.profootballrumors.com/2026/02/browns-hc-todd-monken-to-call-offensive-plays-latest-on-dc-jim-schwartz"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Travis Switzer",
+  "team": "Cleveland Browns",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1992,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no (HC Todd Monken calls plays)",
+  "scheme": {
+   "label": "Ravens-style multiple run game (gap, zone, QB-run/option elements)",
+   "description": "Run-game specialist from Baltimore's NFL-leading rushing attacks; says he builds the offense around players' strengths.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Ravens led or ranked near the top of the NFL in rushing 2023-25 with him as run game coordinator",
+   "Heavy personnel, pullers and misdirection",
+   "First-time coordinator"
+  ],
+  "mentors": [
+   "Todd Monken",
+   "John Harbaugh",
+   "Greg Roman"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2017-2022",
+    "team": "Baltimore Ravens",
+    "role": "Administrative assistant / offensive quality control / offensive assistant"
+   },
+   {
+    "years": "2023-2025",
+    "team": "Baltimore Ravens",
+    "role": "Run game coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Coordinated run game for 2024 Ravens (3,000+ rushing yards; Derrick Henry 1,921)"
+  ],
+  "reputation_text": "A 34-year-old Monken protege who spent nine seasons climbing the Ravens' staff. Little known outside league circles; his value is run-game design while Monken calls plays.",
+  "strengths": [
+   "Run-game design",
+   "Familiarity with Monken's system"
+  ],
+  "weaknesses": [
+   "No play-calling or coordinator experience",
+   "Pass-game exposure limited"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 50,
+   "player_development": 62,
+   "adaptability": 60,
+   "ego": 30,
+   "reputation": 50
+  },
+  "ratings_rationale": "Respected run-game coach with thin public record.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.nfl.com/news/browns-hire-former-ravens-assistant-travis-switzer-as-offensive-coordinator",
+   "https://www.clevelandbrowns.com/news/travis-switzer-strives-to-build-the-browns-offense-around-the-strengths-of-players",
+   "https://en.wikipedia.org/wiki/Travis_Switzer"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Mike Rutenberg",
+  "team": "Cleveland Browns",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1981,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes (first-time coordinator and play-caller)",
+  "scheme": {
+   "label": "4-3 attack front (Schwartz system retained) with man-heavy coverage",
+   "description": "Kept the Browns' aggressive wide-alignment 4-3 front and man coverage, with his own Saleh/Ulbrich-tree pass-defense ideas.",
+   "base_front": "4-3"
+  },
+  "tendencies": [
+   "Pass-defense specialist; secondary built for man-to-man with limited zone",
+   "Front built around Myles Garrett winning with four",
+   "Came from Ulbrich's Falcons staff (2025 franchise sack record)"
+  ],
+  "mentors": [
+   "Robert Saleh",
+   "Jeff Ulbrich",
+   "Gus Bradley",
+   "Jim Zorn"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2003-2009",
+    "team": "Washington Redskins",
+    "role": "Administrative/defensive assistant (approx.)"
+   },
+   {
+    "years": "2013-2019",
+    "team": "Jacksonville Jaguars",
+    "role": "Assistant defensive backs / defensive assistant (approx.)"
+   },
+   {
+    "years": "2020",
+    "team": "San Francisco 49ers",
+    "role": "Passing game specialist"
+   },
+   {
+    "years": "2021-2024",
+    "team": "New York Jets",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2025",
+    "team": "Atlanta Falcons",
+    "role": "Defensive pass game coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Coached Jets LBs C.J. Mosley and Quincy Williams to All-Pro honors"
+  ],
+  "reputation_text": "A 45-year-old first-time coordinator hired Feb 20, 2026 to replace Jim Schwartz, who resigned after being passed over for the head job. The hire drew lukewarm grades, though the Browns' strong start has helped; early-career job dates are approximate.",
+  "strengths": [
+   "Pass coverage teaching",
+   "Linebacker development",
+   "Continuity of an elite scheme"
+  ],
+  "weaknesses": [
+   "First time calling plays",
+   "Following a highly successful predecessor"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 60,
+   "player_development": 68,
+   "adaptability": 60,
+   "ego": 35,
+   "reputation": 52
+  },
+  "ratings_rationale": "Limited evidence as a coordinator; inherited a strong system and Myles Garrett.",
+  "staff_change": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.nfl.com/news/browns-hiring-falcons-defensive-pass-game-coordinator-mike-rutenberg-as-defensive-coordinator",
+   "https://www.si.com/nfl/who-mike-rutenberg-what-to-know-browns-new-defensive-coordinator",
+   "https://en.wikipedia.org/wiki/Mike_Rutenberg"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Byron Storer",
+  "team": "Cleveland Browns",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1984,
+  "first_year_in_this_job": 2026,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: Rich Bisaccia school",
+   "description": "Bisaccia disciple emphasizing effort, physical coverage units and core-teamer accountability.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Said he plans to \"reinvent\" a Browns unit that struggled in 2025",
+   "First-time coordinator",
+   "Former NFL fullback/special-teamer (Buccaneers)"
+  ],
+  "mentors": [
+   "Rich Bisaccia"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2010-2011",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Assistant special teams coach (approx.)"
+   },
+   {
+    "years": "2012-2017",
+    "team": "San Diego/Los Angeles Chargers",
+    "role": "Special teams assistant / assistant linebackers (approx.)"
+   },
+   {
+    "years": "2018-2021",
+    "team": "Oakland/Las Vegas Raiders",
+    "role": "Special teams assistant"
+   },
+   {
+    "years": "2022-2025",
+    "team": "Green Bay Packers",
+    "role": "Assistant special teams coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [],
+  "reputation_text": "A longtime Rich Bisaccia assistant getting his first coordinator job after Bubba Ventrone left for the Rams. Unknown quantity league-wide.",
+  "strengths": [
+   "Bisaccia pedigree",
+   "Playing background"
+  ],
+  "weaknesses": [
+   "No coordinator track record"
+  ],
+  "ratings": {
+   "scheme_design": 55,
+   "play_calling": 52,
+   "player_development": 58,
+   "adaptability": 55,
+   "ego": 30,
+   "reputation": 45
+  },
+  "ratings_rationale": "First-year coordinator; ratings are placeholders near league-average-minus.",
+  "staff_change": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.profootballrumors.com/2026/02/browns-hire-byron-storer-as-special-teams-coordinator",
+   "https://www.clevelandbrowns.com/team/coaches-roster/byron-storer",
+   "https://en.wikipedia.org/wiki/Byron_Storer"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Brian Schottenheimer",
+  "team": "Dallas Cowboys",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1973,
+  "first_year_in_this_job": 2025,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "West Coast/Coryell hybrid with a diverse run game and vertical play-action",
+   "description": "Timing-based West Coast passing with Coryell vertical shots, increasingly motion-heavy, paired with Klayton Adams's varied run designs.",
+   "base_front": null
+  },
+  "tendencies": [
+   "2025 Cowboys offense ranked near the top of the NFL in yards and passing with Dak Prescott, CeeDee Lamb and George Pickens",
+   "Historically run-committed (Seahawks 2018 led NFL in rushing); criticized in Seattle for conservatism",
+   "More motion and tempo in Dallas than earlier in his career",
+   "Culture-first, relationship-driven leadership; \"compete every day\"",
+   "Works under heavy owner/GM involvement (Jerry Jones)"
+  ],
+  "mentors": [
+   "Marty Schottenheimer (father)",
+   "Pete Carroll",
+   "Mike McCarthy",
+   "Steve Spurrier",
+   "Dick Vermeil"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1997",
+    "team": "St. Louis Rams",
+    "role": "Assistant"
+   },
+   {
+    "years": "1998",
+    "team": "Kansas City Chiefs",
+    "role": "Assistant"
+   },
+   {
+    "years": "1999",
+    "team": "Syracuse",
+    "role": "Wide receivers coach"
+   },
+   {
+    "years": "2000",
+    "team": "USC",
+    "role": "Tight ends coach"
+   },
+   {
+    "years": "2001",
+    "team": "Washington Redskins",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2002-2005",
+    "team": "San Diego Chargers",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2006-2011",
+    "team": "New York Jets",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2012-2014",
+    "team": "St. Louis Rams",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2015",
+    "team": "Georgia",
+    "role": "Offensive coordinator/QB coach"
+   },
+   {
+    "years": "2016-2017",
+    "team": "Indianapolis Colts",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2018-2020",
+    "team": "Seattle Seahawks",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2021",
+    "team": "Jacksonville Jaguars",
+    "role": "Passing game coordinator"
+   },
+   {
+    "years": "2022",
+    "team": "Dallas Cowboys",
+    "role": "Coaching analyst/consultant"
+   },
+   {
+    "years": "2023-2024",
+    "team": "Dallas Cowboys",
+    "role": "Offensive coordinator (non-play-calling)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "10-13-1 as of Wikipedia head-coach list snapshot (Oct 2026)",
+   "playoffs": "0-0",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "Two AFC Championship Games as Jets OC (2009, 2010)",
+   "Seahawks franchise scoring record as OC (2020)",
+   "Top-5 offense in first season as head coach (2025)"
+  ],
+  "reputation_text": "A lifer coordinator and son of Marty Schottenheimer who became a first-time head coach at 51. Well liked by players and credited for the offense, but the defense has been among the league's worst two years running and he stripped DC Christian Parker of play-calling on Nov 18, 2026; the record sat at 10-13-1 at Wikipedia's snapshot.",
+  "strengths": [
+   "Offensive design and Dak Prescott relationship",
+   "Locker-room culture",
+   "Experience"
+  ],
+  "weaknesses": [
+   "Defense on his watch",
+   "Limited control under Jerry Jones",
+   "Game management/close-game record"
+  ],
+  "ratings": {
+   "leadership": 76,
+   "game_management": 62,
+   "offense_acumen": 82,
+   "defense_acumen": 40,
+   "player_development": 70,
+   "discipline": 64,
+   "ego": 35,
+   "reputation": 62
+  },
+  "ratings_rationale": "Good offensive coach and culture-builder with a losing record and bad defenses; low ego by necessity in Dallas.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brian_Schottenheimer",
+   "https://www.dallascowboys.com/news/mike-pettine-to-take-over-as-cowboys-defensive-play-caller-christian-parker-remains-dc",
+   "https://www.dallascowboys.com/news/brian-schottenheimer-candid-about-christian-parker-s-future-in-dallas"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Klayton Adams",
+  "team": "Dallas Cowboys",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1983,
+  "first_year_in_this_job": 2025,
+  "play_caller": "no (HC Brian Schottenheimer calls plays)",
+  "scheme": {
+   "label": "Diverse run game (gap, duo, pin-pull, zone) within Schottenheimer's offense",
+   "description": "Offensive-line coach who designs a varied, physical run game; architect of Arizona's top-10 rushing attacks in 2023-24.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Cardinals ranked top-10 in rushing in 2023 and 2024 with him as OL coach",
+   "Heavy use of pullers and tight ends as blockers",
+   "Run-game coordinator in practice; Schottenheimer handles passing game and calls"
+  ],
+  "mentors": [
+   "Drew Petzing",
+   "Frank Reich",
+   "Chris Strausser",
+   "Mike MacIntyre"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2005-2006",
+    "team": "Boise State",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2007-2008",
+    "team": "Western Washington",
+    "role": "Run game coordinator/OL"
+   },
+   {
+    "years": "2009-2010",
+    "team": "Sacramento State",
+    "role": "OT/TE coach, then offensive line coach"
+   },
+   {
+    "years": "2011-2012",
+    "team": "San Jose State",
+    "role": "Tight ends coach"
+   },
+   {
+    "years": "2013-2018",
+    "team": "Colorado",
+    "role": "RB/TE coach, OL coach, co-offensive coordinator (2018)"
+   },
+   {
+    "years": "2019-2022",
+    "team": "Indianapolis Colts",
+    "role": "Assistant OL coach, then tight ends coach"
+   },
+   {
+    "years": "2023-2024",
+    "team": "Arizona Cardinals",
+    "role": "Offensive line coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Helped revive Dallas's run game in 2025 (Javonte Williams career year)"
+  ],
+  "reputation_text": "A rising offensive-line mind whose run designs have travelled well from Arizona to Dallas. Viewed as a strong No. 2 and potential play-caller down the road.",
+  "strengths": [
+   "Run-game creativity",
+   "Offensive line development"
+  ],
+  "weaknesses": [
+   "Has not called plays in the NFL",
+   "Pass-game responsibility limited"
+  ],
+  "ratings": {
+   "scheme_design": 72,
+   "play_calling": 52,
+   "player_development": 74,
+   "adaptability": 66,
+   "ego": 30,
+   "reputation": 62
+  },
+  "ratings_rationale": "High marks for run design and OL development; play-calling untested.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Klayton_Adams"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Christian Parker",
+  "team": "Dallas Cowboys",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1991,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no since Nov 18, 2026 (senior defensive assistant Mike Pettine calls the defense; Parker called it Weeks 1-10/11)",
+  "scheme": {
+   "label": "Fangio two-high/match quarters",
+   "description": "Vic Fangio-tree shell defense: two-high disguise, match-zone coverage, light boxes, pressure from four with selective sim pressures.",
+   "base_front": "multiple (Fangio 3-4/nickel base installed in place of Dallas's 4-3)"
+  },
+  "tendencies": [
+   "Secondary specialist: coached Patrick Surtain II in Denver and rookies Quinyon Mitchell and Cooper DeJean on the Eagles' 2024 Super Bowl defense",
+   "2026 Cowboys defense ranked near the bottom; allowed a franchise-record 584 yards at home in a 46-40 loss to the 49ers",
+   "Admitted he considered leaving after losing play-calling; Schottenheimer says he remains DC"
+  ],
+  "mentors": [
+   "Vic Fangio",
+   "Ejiro Evero",
+   "Mike Pettine"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2013-2014",
+    "team": "Virginia State",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2015-2016",
+    "team": "Norfolk State",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2017",
+    "team": "Notre Dame",
+    "role": "Defensive analyst"
+   },
+   {
+    "years": "2018",
+    "team": "Texas A&M",
+    "role": "Defensive analyst"
+   },
+   {
+    "years": "2019-2020",
+    "team": "Green Bay Packers",
+    "role": "Defensive quality control"
+   },
+   {
+    "years": "2021-2023",
+    "team": "Denver Broncos",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2024-2025",
+    "team": "Philadelphia Eagles",
+    "role": "Passing game coordinator/defensive backs coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl LIX champion (Eagles)",
+   "Coached No. 1 pass defense (Eagles 2024)"
+  ],
+  "reputation_text": "One of the hottest young defensive assistants of the 2026 cycle, hired Jan 22, 2026 at age 34. His first year as a coordinator has gone badly: Dallas added Mike Pettine in October and handed him the play sheet on Nov 18, leaving Parker's future in Dallas in doubt.",
+  "strengths": [
+   "Defensive back development",
+   "Coverage teaching",
+   "Fangio-system knowledge"
+  ],
+  "weaknesses": [
+   "First-time play-caller who lost the job mid-season",
+   "Front-seven/run-fit results",
+   "Thin Dallas personnel"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 45,
+   "player_development": 80,
+   "adaptability": 55,
+   "ego": 40,
+   "reputation": 50
+  },
+  "ratings_rationale": "Excellent position coach; coordinator debut was a clear failure in play-calling terms.",
+  "staff_change": "Still DC by title, but relieved of play-calling on Nov 18, 2026 after the Week 10 46-40 loss to San Francisco; Mike Pettine (joined as senior defensive assistant in Oct 2026) calls plays for the rest of 2026.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Parker_(American_football)",
+   "https://www.dallascowboys.com/news/mike-pettine-to-take-over-as-cowboys-defensive-play-caller-christian-parker-remains-dc",
+   "https://www.inquirer.com/eagles/cowboys-defensive-coordinator-mike-pettine-christian-parker-20261118.html"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Nick Sorensen",
+  "team": "Dallas Cowboys",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1978,
+  "first_year_in_this_job": 2025,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: Seattle/Carroll school",
+   "description": "Former 10-year NFL special-teamer; coverage- and effort-based units with a strong kicking battery (Brandon Aubrey).",
+   "base_front": null
+  },
+  "tendencies": [
+   "Brandon Aubrey's long-range field goals shape Dallas's 4th-down/field-position decisions",
+   "Defensive background (49ers DC 2024, nickel/secondary coach) adds versatility",
+   "Emphasis on ball security and takeaways (\"the ball\" coaching in Seattle/SF)"
+  ],
+  "mentors": [
+   "Pete Carroll",
+   "Kyle Shanahan",
+   "Brian Schneider",
+   "Urban Meyer"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2013-2016",
+    "team": "Seattle Seahawks",
+    "role": "Assistant special teams coach (plus assistant DB 2016)"
+   },
+   {
+    "years": "2017-2020",
+    "team": "Seattle Seahawks",
+    "role": "Secondary coach / nickel specialist"
+   },
+   {
+    "years": "2021",
+    "team": "Jacksonville Jaguars",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2022-2023",
+    "team": "San Francisco 49ers",
+    "role": "Defensive assistant / pass game specialist & nickels coach"
+   },
+   {
+    "years": "2024",
+    "team": "San Francisco 49ers",
+    "role": "Defensive coordinator (fired Jan 2025)"
+   },
+   {
+    "years": "2025-present",
+    "team": "Dallas Cowboys",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl XLVIII champion (Seahawks staff)",
+   "NFC champion staff (49ers 2023)"
+  ],
+  "reputation_text": "A respected teacher whose one season as 49ers defensive coordinator ended in a firing; he has settled back into special teams in Dallas, where the kicking game is a strength.",
+  "strengths": [
+   "Fundamentals/teaching",
+   "Versatility across phases"
+  ],
+  "weaknesses": [
+   "Unsuccessful DC stint",
+   "Return game modest"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 62,
+   "player_development": 68,
+   "adaptability": 64,
+   "ego": 35,
+   "reputation": 56
+  },
+  "ratings_rationale": "Solid special teams coach; DC stint lowers league standing slightly.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nick_Sorensen"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Sean Payton",
+  "team": "Denver Broncos",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1963,
+  "first_year_in_this_job": 2023,
+  "play_caller": "offense (gave play-calling to OC Davis Webb in Feb 2026, took it back on Oct 8, 2026)",
+  "scheme": {
+   "label": "Payton West Coast / Erhardt-Perkins hybrid",
+   "description": "Personnel-grouping-driven timing offense: screens, option routes, RB/TE matchups, shifts and formation variety with a physical run game.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Uses more personnel groupings and substitutions than almost any play-caller",
+   "Screen game and running back targets are staples",
+   "Aggressive: surprise onsides, 4th downs, fakes",
+   "Demands roster control; decisive on veterans (cut Russell Wilson at record dead-cap cost)",
+   "Prizes big offensive lines and tough, smart role players; strong special teams emphasis"
+  ],
+  "mentors": [
+   "Bill Parcells",
+   "Jon Gruden",
+   "Jim Fassel"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1988-1996",
+    "team": "San Diego State / Indiana State / Miami (OH) / Illinois",
+    "role": "Assistant (RB, WR, QB coach)"
+   },
+   {
+    "years": "1997-1998",
+    "team": "Philadelphia Eagles",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "1999-2002",
+    "team": "New York Giants",
+    "role": "QB coach, then offensive coordinator (2000-02)"
+   },
+   {
+    "years": "2003-2005",
+    "team": "Dallas Cowboys",
+    "role": "Assistant head coach/QB coach"
+   },
+   {
+    "years": "2006-2021",
+    "team": "New Orleans Saints",
+    "role": "Head coach (152-89, suspended for 2012 season)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "approx. 192-111 (Saints 152-89; Broncos 40-22 incl. 8-3 in 2026), derived from Wikipedia overall 202-121",
+   "playoffs": "10-10",
+   "prior_hc_stints": [
+    "New Orleans Saints 2006-2011, 2013-2021"
+   ]
+  },
+  "accomplishments": [
+   "Super Bowl XLIV champion",
+   "AP NFL Coach of the Year (2006)",
+   "AFC No. 1 seed and AFC Championship Game with Denver (2025, 14-3)",
+   "200+ career wins including playoffs"
+  ],
+  "reputation_text": "A future Hall of Famer who has rebuilt Denver into a contender around Bo Nix; 8-3 in 2026 per Wikipedia. His experiment of delegating play-calling to Davis Webb lasted four games before he reclaimed it, underscoring how central his own voice is.",
+  "strengths": [
+   "Play design and situational play-calling",
+   "Program building and accountability",
+   "Roster vision with GM George Paton"
+  ],
+  "weaknesses": [
+   "Abrasive at times; high control",
+   "Bountygate suspension (2012)",
+   "Reluctance to delegate"
+  ],
+  "ratings": {
+   "leadership": 90,
+   "game_management": 84,
+   "offense_acumen": 94,
+   "defense_acumen": 55,
+   "player_development": 82,
+   "discipline": 84,
+   "ego": 90,
+   "reputation": 93
+  },
+  "ratings_rationale": "Elite offensive mind and proven winner (about 192-111 regular season); very high ego/control.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sean_Payton",
+   "https://www.cbssports.com/nfl/news/broncos-sean-payton-play-calling-davis-webb",
+   "https://www.foxsports.com/stories/nfl/denver-broncos-sean-payton-offensive-playcalling"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Davis Webb",
+  "team": "Denver Broncos",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1995,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no since Oct 8, 2026 (called plays Weeks 1-4; Payton has final say, Webb still communicates with Bo Nix by some reports)",
+  "scheme": {
+   "label": "Payton system with Air Raid/spread quick-game influences",
+   "description": "Runs Payton's offense; his own background (Texas Tech/Cal Air Raid) shows in tempo, spread and quick-game ideas for Bo Nix.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Bo Nix's position coach since Nix was drafted (2024); close QB relationship",
+   "Offense ranked bottom-10 in yards and points through four games as play-caller in 2026",
+   "Interviewed for head-coaching jobs in the 2026 cycle despite being 31"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Brian Daboll",
+   "Joe Brady"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2023-2024",
+    "team": "Denver Broncos",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2025",
+    "team": "Denver Broncos",
+    "role": "Offensive pass game coordinator/quarterbacks coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Developed Bo Nix into a playoff quarterback (2024-25)"
+  ],
+  "reputation_text": "A former NFL backup quarterback regarded as a future head coach; promoted Feb 2, 2026 after Joe Lombardi was fired and handed play-calling by Payton. Losing those duties after a month dented the hype but not the long-term view of him.",
+  "strengths": [
+   "Quarterback development",
+   "Communication",
+   "Work ethic"
+  ],
+  "weaknesses": [
+   "Play-calling inexperience exposed early in 2026",
+   "Operates in Payton's shadow"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 52,
+   "player_development": 82,
+   "adaptability": 62,
+   "ego": 35,
+   "reputation": 66
+  },
+  "ratings_rationale": "Outstanding QB coach; play-calling grade reflects the early-2026 demotion.",
+  "staff_change": "Remains OC, but Payton reclaimed play-calling on Oct 8, 2026 after a 2-2 start.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Davis_Webb",
+   "https://www.espn.com/nfl/story/_/id/49035483/broncos-first-year-offensive-coordinator-davis-webb-playcaller-sean-payton",
+   "https://www.yourvalley.net/stories/sean-payton-reclaims-broncos-play-calling-duties-in-a-bid-to-jolt-a-sputtering-offense,726976"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Vance Joseph",
+  "team": "Denver Broncos",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1972,
+  "first_year_in_this_job": 2023,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "3-4 pressure/blitz-heavy with man coverage",
+   "description": "Aggressive odd-front defense: among the NFL's highest blitz and man-coverage rates, press corners and exotic pressure looks.",
+   "base_front": "3-4"
+  },
+  "tendencies": [
+   "Broncos led NFL in sacks in 2024 (63) and 2025 (franchise-record 68)",
+   "Top-5 blitz rate annually; Cover 1/Cover 0 pressure",
+   "Built around a shutdown corner (Patrick Surtain II, 2024 DPOY) and deep edge rotation",
+   "Rebounded from the 70-20 loss at Miami in 2023 to field top-3 defenses"
+  ],
+  "mentors": [
+   "Wade Phillips",
+   "Mike Nolan",
+   "Marvin Lewis",
+   "Adam Gase"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1999-2003",
+    "team": "Colorado",
+    "role": "Graduate assistant, then defensive backs coach"
+   },
+   {
+    "years": "2004",
+    "team": "Bowling Green",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2005-2010",
+    "team": "San Francisco 49ers",
+    "role": "Assistant DB, then defensive backs coach"
+   },
+   {
+    "years": "2011-2013",
+    "team": "Houston Texans",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2014-2015",
+    "team": "Cincinnati Bengals",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2016",
+    "team": "Miami Dolphins",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2017-2018",
+    "team": "Denver Broncos",
+    "role": "Head coach (11-21)"
+   },
+   {
+    "years": "2019-2022",
+    "team": "Arizona Cardinals",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "11-21 (Broncos 2017-18)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "Denver Broncos 2017-2018"
+   ]
+  },
+  "accomplishments": [
+   "PFWA Assistant Coach of the Year (2025)",
+   "NFL sack leaders 2024 and 2025",
+   "Top-3 scoring defenses 2024-25"
+  ],
+  "reputation_text": "Has gone from fired Broncos head coach to arguably the top defensive coordinator in football and a leading head-coaching candidate. Stayed in Denver for 2026 after another round of interviews.",
+  "strengths": [
+   "Pressure design",
+   "Player buy-in",
+   "Secondary coaching"
+  ],
+  "weaknesses": [
+   "First head-coaching stint (11-21)",
+   "Blitz-heavy style can be beaten by quick game/explosives"
+  ],
+  "ratings": {
+   "scheme_design": 86,
+   "play_calling": 86,
+   "player_development": 80,
+   "adaptability": 78,
+   "ego": 50,
+   "reputation": 86
+  },
+  "ratings_rationale": "Back-to-back elite defenses and Assistant Coach of the Year.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vance_Joseph"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Darren Rizzi",
+  "team": "Denver Broncos",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1970,
+  "first_year_in_this_job": 2025,
+  "play_caller": "n/a (runs special teams units; assistant head coach)",
+  "scheme": {
+   "label": "Special teams: aggressive, analytics-savvy",
+   "description": "Innovative units with fakes, blocks and a leading voice in designing the NFL's dynamic kickoff.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Co-architect of the dynamic kickoff rule",
+   "Saints units consistently top-10; frequent fakes and blocked kicks",
+   "Fiery sideline presence",
+   "Went 3-5 as Saints interim head coach in 2024"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Tony Sparano",
+   "Greg Schiano"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1993",
+    "team": "Colgate",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "1994-1998",
+    "team": "New Haven / Northeastern",
+    "role": "Assistant (ST coordinator, DC)"
+   },
+   {
+    "years": "1999-2001",
+    "team": "New Haven",
+    "role": "Head coach"
+   },
+   {
+    "years": "2002-2007",
+    "team": "Rutgers",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2008",
+    "team": "Rhode Island",
+    "role": "Head coach"
+   },
+   {
+    "years": "2009-2018",
+    "team": "Miami Dolphins",
+    "role": "Assistant ST, ST coordinator (2010-18), associate head coach (2017-18)"
+   },
+   {
+    "years": "2019-2024",
+    "team": "New Orleans Saints",
+    "role": "Special teams coordinator / assistant head coach, interim head coach (2024)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "3-5 (Saints interim 2024)",
+   "college": "18-23 (New Haven, Rhode Island)"
+  },
+  "accomplishments": [
+   "Helped write the dynamic kickoff rule (2024)",
+   "Broncos AFC No. 1 seed (2025)"
+  ],
+  "reputation_text": "One of the NFL's most respected special teams coaches and a legitimate head-coach candidate after his Saints interim stint. Reunited with Sean Payton in Denver in 2025.",
+  "strengths": [
+   "Innovation",
+   "Leadership",
+   "Situational aggressiveness"
+  ],
+  "weaknesses": [
+   "Occasional penalty/discipline issues from aggressive style"
+  ],
+  "ratings": {
+   "scheme_design": 80,
+   "play_calling": 78,
+   "player_development": 74,
+   "adaptability": 78,
+   "ego": 50,
+   "reputation": 82
+  },
+  "ratings_rationale": "Top-tier special teams coordinator with head-coach credibility.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darren_Rizzi"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Dan Campbell",
+  "team": "Detroit Lions",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1976,
+  "first_year_in_this_job": 2021,
+  "play_caller": "neither in 2026 by plan (new OC Drew Petzing hired to call plays; Campbell called the offense himself from Week 10 of 2025 and could step back in - November 2026 status not confirmed)",
+  "scheme": {
+   "label": "Physical, run-first play-action offense; man-heavy 4-3 defense",
+   "description": "Identity built on an elite offensive line, a two-back run game and play-action, with an aggressive, man-coverage defense.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Most aggressive 4th-down coach in the NFL since 2021 by attempts and go-rate",
+   "Fake punts and onside kicks are routine",
+   "Prizes \"grit\": tough, high-motor, football-character players; builds through lines of scrimmage",
+   "Emotional, authentic players' coach",
+   "Has twice taken play-calling from a coordinator (2021, 2025)"
+  ],
+  "mentors": [
+   "Sean Payton",
+   "Bill Parcells",
+   "Tony Sparano"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2010-2015",
+    "team": "Miami Dolphins",
+    "role": "Coaching intern, tight ends coach, interim head coach (2015, 5-7)"
+   },
+   {
+    "years": "2016-2020",
+    "team": "New Orleans Saints",
+    "role": "Assistant head coach/tight ends coach"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "approx. 61-45-1 (Lions 56-38-1; Dolphins interim 5-7), derived from Wikipedia overall 63-47-1",
+   "playoffs": "2-2",
+   "prior_hc_stints": [
+    "Miami Dolphins interim 2015 (5-7)"
+   ]
+  },
+  "accomplishments": [
+   "NFC North titles 2023 and 2024; 15-2 and NFC No. 1 seed in 2024",
+   "NFC Championship Game (2023)",
+   "Franchise's first playoff wins since 1991"
+  ],
+  "reputation_text": "The face of Detroit's revival and one of the league's most popular leaders. After losing both coordinators in 2025 the Lions slipped to 9-8 and missed the playoffs, but a strong 2026 (the Wikipedia record implies about 8-2 by mid-November) has restored the shine.",
+  "strengths": [
+   "Leadership and culture",
+   "4th-down aggressiveness backed by analytics",
+   "Alignment with GM Brad Holmes"
+  ],
+  "weaknesses": [
+   "Aggression occasionally backfires (2023 NFC title game)",
+   "Not a schemer; dependent on coordinators",
+   "Clock/timeout management"
+  ],
+  "ratings": {
+   "leadership": 95,
+   "game_management": 72,
+   "offense_acumen": 72,
+   "defense_acumen": 62,
+   "player_development": 82,
+   "discipline": 74,
+   "ego": 55,
+   "reputation": 88
+  },
+  "ratings_rationale": "Elite leader with good-not-great tactical grades; record about 61-45-1 regular season including Miami interim.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dan_Campbell",
+   "https://www.cbssports.com/nfl/news/detroit-lions-hire-drew-petzing-offensive-coordinator/",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-jared-goff-drew-petzing-have-worked-really-well-together"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Drew Petzing",
+  "team": "Detroit Lions",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1987,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes per preseason reporting (hired as play-caller for 2026; in-season status not re-verified)",
+  "scheme": {
+   "label": "Multiple-TE, under-center power/zone run game with play-action",
+   "description": "Heavy 12/13-personnel offense with a diverse run menu and play-action, from the Stefanski/Kubiak school.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Cardinals ranked top-10 in rushing in 2023-24 and near the top of the NFL in 12/13 personnel usage",
+   "Tight-end-centric passing (Trey McBride record seasons)",
+   "Arizona ranked 23rd in EPA/play over his tenure; passing game lacked explosives",
+   "Jared Goff called him a \"home run hire\""
+  ],
+  "mentors": [
+   "Kevin Stefanski",
+   "Gary Kubiak",
+   "Norv Turner",
+   "Pat Shurmur"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2009",
+    "team": "Harvard",
+    "role": "Volunteer assistant"
+   },
+   {
+    "years": "2010-2011",
+    "team": "Boston College",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2012",
+    "team": "Yale",
+    "role": "Outside linebackers coach"
+   },
+   {
+    "years": "2013",
+    "team": "Cleveland Browns",
+    "role": "Football operations intern"
+   },
+   {
+    "years": "2014-2019",
+    "team": "Minnesota Vikings",
+    "role": "Offensive assistant / assistant WR / assistant QB / wide receivers coach"
+   },
+   {
+    "years": "2020-2021",
+    "team": "Cleveland Browns",
+    "role": "Tight ends coach"
+   },
+   {
+    "years": "2022",
+    "team": "Cleveland Browns",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2023-2025",
+    "team": "Arizona Cardinals",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Top-10 rushing offenses in Arizona (2023-24)"
+  ],
+  "reputation_text": "Let go with the Gannon staff in Arizona, he landed quickly in a system that fits his run-heavy, big-personnel philosophy. Detroit's talent gives him a chance to rehabilitate his reputation as a play-caller.",
+  "strengths": [
+   "Run-game design",
+   "Tight end usage",
+   "Fits Detroit's identity"
+  ],
+  "weaknesses": [
+   "Passing-game explosiveness",
+   "Arizona results were mediocre overall"
+  ],
+  "ratings": {
+   "scheme_design": 72,
+   "play_calling": 66,
+   "player_development": 68,
+   "adaptability": 64,
+   "ego": 35,
+   "reputation": 62
+  },
+  "ratings_rationale": "Good run-game designer with average overall offensive output as a caller.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Drew_Petzing",
+   "https://www.espn.com/nfl/story/_/id/48949829/new-detroit-lions-oc-drew-petzing-leaving-strong-first-impression-2026-nfl-otas-offseason",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jared-goff-calls-oc-drew-petzing-a-home-run-hire"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Kelvin Sheppard",
+  "team": "Detroit Lions",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1988,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "Man-heavy 4-3 (Aaron Glenn system)",
+   "description": "Aggressive press-man coverage behind a 4-3 front that stays in base personnel more than most teams, with a big SAM linebacker.",
+   "base_front": "4-3"
+  },
+  "tendencies": [
+   "High man-coverage rate inherited from Glenn; challenges receivers at the line",
+   "More base (three-linebacker) personnel than league norm",
+   "Physical run defense is the first priority",
+   "Former NFL linebacker; demanding but relatable"
+  ],
+  "mentors": [
+   "Aaron Glenn",
+   "Dan Campbell",
+   "Ed Orgeron"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2020",
+    "team": "LSU",
+    "role": "Director of player development"
+   },
+   {
+    "years": "2021",
+    "team": "Detroit Lions",
+    "role": "Outside linebackers coach"
+   },
+   {
+    "years": "2022-2024",
+    "team": "Detroit Lions",
+    "role": "Linebackers coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Developed Jack Campbell into an All-Pro linebacker",
+   "Lions top-10 scoring defense in 2024 as LB coach"
+  ],
+  "reputation_text": "An eight-year NFL linebacker promoted when Aaron Glenn left for the Jets. Considered a rising coach with head-coaching potential; his first season as a caller (2025) was uneven as injuries hit again.",
+  "strengths": [
+   "Linebacker development",
+   "Player credibility",
+   "Run defense"
+  ],
+  "weaknesses": [
+   "Pass rush beyond Aidan Hutchinson",
+   "Man coverage exposes corners; explosive passes allowed"
+  ],
+  "ratings": {
+   "scheme_design": 66,
+   "play_calling": 66,
+   "player_development": 78,
+   "adaptability": 64,
+   "ego": 40,
+   "reputation": 64
+  },
+  "ratings_rationale": "Promising young coordinator with a short play-calling record.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kelvin_Sheppard",
+   "https://www.si.com/nfl/lions/onsi/what-detroit-lions-coordinators-need-to-prove-in-2026"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Dave Fipp",
+  "team": "Detroit Lions",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1974,
+  "first_year_in_this_job": 2021,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: aggressive fakes and elite coverage",
+   "description": "Top-ranked units known for fake punts and situational aggression that mirror Campbell's philosophy.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Lions lead the NFL in fake punt attempts/conversions since 2021",
+   "Units ranked top-5 in multiple seasons in Philadelphia and Detroit",
+   "Developed punter Jack Fox into an All-Pro"
+  ],
+  "mentors": [
+   "Chip Kelly",
+   "Doug Pederson",
+   "Dan Campbell"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1998-1999",
+    "team": "Holy Cross",
+    "role": "Special teams coordinator/secondary"
+   },
+   {
+    "years": "2000",
+    "team": "Arizona",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2001-2003",
+    "team": "Cal Poly",
+    "role": "Secondary coach, then defensive coordinator"
+   },
+   {
+    "years": "2004",
+    "team": "Nevada",
+    "role": "Co-defensive coordinator"
+   },
+   {
+    "years": "2005-2007",
+    "team": "San Jose State",
+    "role": "Co-DC/safeties, then defensive coordinator"
+   },
+   {
+    "years": "2008-2010",
+    "team": "San Francisco 49ers",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2011-2012",
+    "team": "Miami Dolphins",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2013-2020",
+    "team": "Philadelphia Eagles",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl LII champion (Eagles)",
+   "No. 1-ranked special teams units (Eagles 2014, 2016)"
+  ],
+  "reputation_text": "Widely regarded as one of the best special teams coordinators in the NFL, with a decade-plus of high-ranking units.",
+  "strengths": [
+   "Fakes/situational creativity",
+   "Coverage units",
+   "Specialist development"
+  ],
+  "weaknesses": [
+   "Kickoff coverage had dips in the dynamic-kickoff era"
+  ],
+  "ratings": {
+   "scheme_design": 82,
+   "play_calling": 80,
+   "player_development": 76,
+   "adaptability": 76,
+   "ego": 40,
+   "reputation": 82
+  },
+  "ratings_rationale": "Consistently elite units and a Super Bowl ring.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dave_Fipp"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Matt LaFleur",
+  "team": "Green Bay Packers",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1979,
+  "first_year_in_this_job": 2019,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "Shanahan/McVay wide-zone and play-action with heavy motion and RPO/quick-game",
+   "description": "Outside-zone run game with play-action and \"illusion of complexity\" motion, adapted from Rodgers-era quick game to a Jordan Love vertical attack.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Top-5 in pre-snap motion and play-action rates most seasons",
+   "Spreads targets across a young receiver group rather than a true WR1",
+   "Run-heavy with Josh Jacobs since 2024",
+   "Criticized for conservative end-of-game decisions (2025 tie vs Dallas) and playoff losses",
+   "Has changed defensive coordinators three times seeking fit (Pettine, Barry, Hafley, Gannon)"
+  ],
+  "mentors": [
+   "Kyle Shanahan",
+   "Sean McVay",
+   "Mike Shanahan",
+   "Gary Kubiak"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2003-2007",
+    "team": "Saginaw Valley State / Central Michigan / Northern Michigan / Ashland",
+    "role": "Assistant (GA, QB coach, OC)"
+   },
+   {
+    "years": "2008-2009",
+    "team": "Houston Texans",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2010-2013",
+    "team": "Washington Redskins",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2014",
+    "team": "Notre Dame",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2015-2016",
+    "team": "Atlanta Falcons",
+    "role": "Quarterbacks coach"
+   },
+   {
+    "years": "2017",
+    "team": "Los Angeles Rams",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2018",
+    "team": "Tennessee Titans",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "approx. 82-45-1 (derived from Wikipedia overall 85-51-1 incl. playoffs, late Nov 2026)",
+   "playoffs": "3-6",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "Three straight 13-win seasons (2019-21), two NFC Championship Games",
+   "Aaron Rodgers MVPs in 2020 and 2021",
+   "One of the best winning percentages among active coaches"
+  ],
+  "reputation_text": "One of the NFL's winningest active coaches by percentage, who signed a multiyear extension on Jan 17, 2026 despite questions about a 3-6 playoff record. Respected as a play designer; still chasing a Super Bowl appearance.",
+  "strengths": [
+   "Offensive design",
+   "Quarterback development (Love)",
+   "Regular-season consistency"
+  ],
+  "weaknesses": [
+   "Playoff record",
+   "Late-game conservatism",
+   "Special teams/defense volatility over the years"
+  ],
+  "ratings": {
+   "leadership": 82,
+   "game_management": 72,
+   "offense_acumen": 90,
+   "defense_acumen": 45,
+   "player_development": 82,
+   "discipline": 74,
+   "ego": 55,
+   "reputation": 85
+  },
+  "ratings_rationale": "Elite regular-season winner (about 82-45-1) with a strong offense; playoff results cap reputation.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matt_LaFleur",
+   "https://www.packers.com/news/jonathan-gannon-building-new-system-for-packers-defense-2026"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Adam Stenavich",
+  "team": "Green Bay Packers",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1983,
+  "first_year_in_this_job": 2022,
+  "play_caller": "no (HC Matt LaFleur calls plays)",
+  "scheme": {
+   "label": "Wide-zone run game within LaFleur's system",
+   "description": "Offensive-line-rooted coordinator who oversees the run game and protection plans in LaFleur's Shanahan-style offense.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Develops versatile, cross-trained offensive linemen (Zach Tom, Elgton Jenkins, Rasheed Walker)",
+   "Packers rushing attack top-10 with Josh Jacobs in 2024",
+   "Interviewed for head-coaching and OC jobs elsewhere"
+  ],
+  "mentors": [
+   "Matt LaFleur",
+   "Kyle Shanahan",
+   "John Benton",
+   "Lloyd Carr"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2011-2013",
+    "team": "Michigan",
+    "role": "Strength intern, then graduate assistant"
+   },
+   {
+    "years": "2014",
+    "team": "Northern Arizona",
+    "role": "Offensive line coach"
+   },
+   {
+    "years": "2015-2016",
+    "team": "San Jose State",
+    "role": "Offensive line coach"
+   },
+   {
+    "years": "2017-2018",
+    "team": "San Francisco 49ers",
+    "role": "Assistant offensive line coach"
+   },
+   {
+    "years": "2019-2021",
+    "team": "Green Bay Packers",
+    "role": "Offensive line coach (run game coordinator 2021)"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Packers top-10 offenses 2023-24"
+  ],
+  "reputation_text": "A steady, well-regarded line coach turned coordinator who has been LaFleur's top lieutenant since 2022. Seen as a reliable No. 2 more than a play-calling star.",
+  "strengths": [
+   "Offensive line development",
+   "Run-game planning"
+  ],
+  "weaknesses": [
+   "No play-calling experience",
+   "Low public profile"
+  ],
+  "ratings": {
+   "scheme_design": 68,
+   "play_calling": 50,
+   "player_development": 78,
+   "adaptability": 64,
+   "ego": 30,
+   "reputation": 62
+  },
+  "ratings_rationale": "Strong developer; play-calling unknown.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adam_Stenavich"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Jonathan Gannon",
+  "team": "Green Bay Packers",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1983,
+  "first_year_in_this_job": 2026,
+  "play_caller": "yes (calls the defense himself in Green Bay)",
+  "scheme": {
+   "label": "Two-high disguise/match zone, multiple fronts",
+   "description": "Disguise-first defense with two-high shells and a \"new system\" he says is tailored to player strengths; odd/3-4 looks expected after Hafley's 4-3.",
+   "base_front": "multiple (3-4 base expected; Packers were 4-3 under Hafley)"
+  },
+  "tendencies": [
+   "Packers led NFL with nine interceptions through six weeks of 2026 \"winning with an element of defensive surprise\"",
+   "Eagles 2022: 70 sacks (third-most in NFL history), No. 2 total defense, criticized for soft zone in Super Bowl LVII",
+   "Low blitz rate historically; values versatile DBs and stunt-heavy fronts",
+   "Has Micah Parsons (returning from ACL) as the centerpiece"
+  ],
+  "mentors": [
+   "Mike Zimmer",
+   "Matt Eberflus",
+   "Nick Sirianni",
+   "George Edwards"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2003-2006",
+    "team": "Louisville",
+    "role": "Student/graduate assistant"
+   },
+   {
+    "years": "2007",
+    "team": "Atlanta Falcons",
+    "role": "Defensive quality control"
+   },
+   {
+    "years": "2009-2011",
+    "team": "St. Louis Rams",
+    "role": "Scout"
+   },
+   {
+    "years": "2012-2013",
+    "team": "Tennessee Titans",
+    "role": "Defensive quality control"
+   },
+   {
+    "years": "2014-2017",
+    "team": "Minnesota Vikings",
+    "role": "Assistant defensive backs coach"
+   },
+   {
+    "years": "2018-2020",
+    "team": "Indianapolis Colts",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2021-2022",
+    "team": "Philadelphia Eagles",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2023-2025",
+    "team": "Arizona Cardinals",
+    "role": "Head coach (15-36)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "15-36 (Cardinals 2023-25: 4-13, 8-9, 3-14)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "Arizona Cardinals 2023-2025"
+   ]
+  },
+  "accomplishments": [
+   "NFC champion DC (Eagles 2022; 70 sacks)",
+   "NFL-leading interception total early in 2026"
+  ],
+  "reputation_text": "Fired by Arizona on Jan 5, 2026 after a 3-14 season, he rebounded quickly as Jeff Hafley's replacement in Green Bay. Early 2026 returns were strong, restoring his standing as a top coordinator even as his head-coaching reputation took a hit.",
+  "strengths": [
+   "Coverage disguise",
+   "Energy/communication",
+   "Secondary development"
+  ],
+  "weaknesses": [
+   "Head-coaching record",
+   "Historically passive vs elite QBs",
+   "Tampering episode during his Arizona hiring (2023)"
+  ],
+  "ratings": {
+   "scheme_design": 80,
+   "play_calling": 76,
+   "player_development": 74,
+   "adaptability": 74,
+   "ego": 55,
+   "reputation": 72
+  },
+  "ratings_rationale": "Proven coordinator (2022 Eagles, strong 2026 start) with a failed HC stint.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonathan_Gannon",
+   "https://www.packers.com/news/packers-winning-with-element-of-defensive-surprise-oct-22-2026",
+   "https://wtop.com/nfl/2026/05/new-packers-dc-jonathan-gannon-says-he-will-adjust-his-scheme-to-suit-players-strengths/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Cameron Achord",
+  "team": "Green Bay Packers",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1987,
+  "first_year_in_this_job": 2026,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: Patriots/Judge school",
+   "description": "Detail-heavy, situationally focused units from the Belichick/Joe Judge tradition.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Patriots units ranked among the NFL's best in 2020-21, then collapsed to last in DVOA in 2022",
+   "Coached All-Pro specialists (Matthew Slater, Jake Bailey, Marcus Jones as returner)",
+   "Succeeded Rich Bisaccia, who stepped down in Feb 2026"
+  ],
+  "mentors": [
+   "Bill Belichick",
+   "Joe Judge",
+   "Michael Ghobrial"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2010-2012",
+    "team": "Southern Miss",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2013-2017",
+    "team": "Southwest Mississippi CC",
+    "role": "Special teams coordinator/position coach, later offensive coordinator"
+   },
+   {
+    "years": "2018-2019",
+    "team": "New England Patriots",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2020-2023",
+    "team": "New England Patriots",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2024-2025",
+    "team": "New York Giants",
+    "role": "Assistant special teams coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl LIII champion (Patriots assistant)",
+   "Marcus Jones first-team All-Pro returner (2022)"
+  ],
+  "reputation_text": "A Belichick-trained coordinator getting a second chance at a top job after the Patriots' units declined late in his tenure. Hired by Green Bay on Feb 27, 2026.",
+  "strengths": [
+   "Situational detail",
+   "Returner development"
+  ],
+  "weaknesses": [
+   "2022-23 Patriots regression",
+   "Replacing a respected veteran in Bisaccia"
+  ],
+  "ratings": {
+   "scheme_design": 62,
+   "play_calling": 60,
+   "player_development": 64,
+   "adaptability": 58,
+   "ego": 35,
+   "reputation": 54
+  },
+  "ratings_rationale": "Mixed coordinator record: two strong years, two poor ones.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cameron_Achord"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "DeMeco Ryans",
+  "team": "Houston Texans",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1984,
+  "first_year_in_this_job": 2023,
+  "play_caller": "defense (resumed defensive play-calling on Oct 7, 2026 after an 0-4 start; DC Matt Burke had called it in 2025 and early 2026)",
+  "scheme": {
+   "label": "4-3 wide-9 attack front with Cover 3/quarters zone",
+   "description": "49ers-style attacking four-man front (wide-9 ends, stunts) with fast linebackers and zone-match coverage behind it; low blitz rate.",
+   "base_front": "4-3"
+  },
+  "tendencies": [
+   "Wins with four: among the lowest blitz rates and highest pressure rates (Will Anderson Jr., Danielle Hunter)",
+   "\"SWARM\" effort/pursuit culture; physical, borderline-penalty play style",
+   "Prizes speed at linebacker and long, ball-hawking DBs (Derek Stingley Jr., Kamari Lassiter, Jalen Pitre)",
+   "Texans defense ranked top-3 in 2025",
+   "Offense has been the weak side: fired OC Bobby Slowik after 2024, stood by Nick Caley in 2026"
+  ],
+  "mentors": [
+   "Kyle Shanahan",
+   "Robert Saleh",
+   "Gary Kubiak",
+   "Nick Saban (college coach)"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2017",
+    "team": "San Francisco 49ers",
+    "role": "Defensive quality control"
+   },
+   {
+    "years": "2018-2020",
+    "team": "San Francisco 49ers",
+    "role": "Inside linebackers coach"
+   },
+   {
+    "years": "2021-2022",
+    "team": "San Francisco 49ers",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "approx. 35-25 (derived from Wikipedia overall 38-28 incl. playoffs, Nov 2026); 34-23 at head-coach list snapshot",
+   "playoffs": "3-3",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "AFC South titles 2023 and 2024; playoff berths in each of first three seasons",
+   "AP Assistant Coach of the Year (2022)",
+   "No. 1 total defense as 49ers DC (2022)",
+   "NFL Defensive Rookie of the Year as a player (2006)"
+  ],
+  "reputation_text": "A former Texans Pro Bowl linebacker who is among the most respected leaders in the league, with three playoff wins in three years. 2026 opened with an 0-4 start that prompted him to take back the defensive calls; the Wikipedia record implies roughly 3-6 by mid-November, his first real adversity as a head coach.",
+  "strengths": [
+   "Leadership and player buy-in",
+   "Defensive scheme and development",
+   "Culture"
+  ],
+  "weaknesses": [
+   "Offensive staffing/line play",
+   "Penalties",
+   "Has not advanced past the divisional round"
+  ],
+  "ratings": {
+   "leadership": 90,
+   "game_management": 72,
+   "offense_acumen": 45,
+   "defense_acumen": 92,
+   "player_development": 84,
+   "discipline": 62,
+   "ego": 50,
+   "reputation": 84
+  },
+  "ratings_rationale": "Elite leader and defensive coach; discipline docked for penalty totals, offense remains a blind spot.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/DeMeco_Ryans",
+   "https://www.foxsports.com/articles/nfl/demeco-ryans-takes-over-defensive-playcalling-for-the-04-texans",
+   "https://www.click2houston.com/sports/2026/10/08/texans-head-coach-demeco-ryans-set-to-handle-play-calling-for-defense/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Nick Caley",
+  "team": "Houston Texans",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1983,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the offense; Ryans declined to make a change during the 2026 struggles)",
+  "scheme": {
+   "label": "Erhardt-Perkins (Patriots) with McVay-style run/play-action elements",
+   "description": "Patriots-style concept-based passing game giving the QB protection/check ownership, blended with Rams formations and run concepts.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Gives C.J. Stroud control at the line (protections, checks)",
+   "2026 goals: play faster, wider array of personnel groupings, run-pass balance",
+   "Criticized for short-yardage run calls and a stagnant offense during the 0-4 start",
+   "Tight-end coach by trade (Gronkowski, Hunter Henry)"
+  ],
+  "mentors": [
+   "Bill Belichick",
+   "Josh McDaniels",
+   "Sean McVay"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2005-2014",
+    "team": "John Carroll / Akron / Auburn / Iowa State / Eastern Illinois / Arkansas / Florida Atlantic",
+    "role": "Assistant (GA and secondary coach roles)"
+   },
+   {
+    "years": "2015-2016",
+    "team": "New England Patriots",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2017-2022",
+    "team": "New England Patriots",
+    "role": "Tight ends coach (plus fullbacks)"
+   },
+   {
+    "years": "2023",
+    "team": "Los Angeles Rams",
+    "role": "Tight ends coach"
+   },
+   {
+    "years": "2024",
+    "team": "Los Angeles Rams",
+    "role": "Tight ends coach/pass game coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "2x Super Bowl champion with Patriots (LI, LIII)",
+   "Texans won a playoff game in his first season as OC (2025)"
+  ],
+  "reputation_text": "A Belichick/McVay-trained first-time play-caller hired to fix protection and get Stroud back on track. Results have been middling and the 2026 start put him under heavy fire, though Ryans has publicly backed him.",
+  "strengths": [
+   "System knowledge from two elite trees",
+   "QB empowerment",
+   "Tight end usage"
+  ],
+  "weaknesses": [
+   "Short-yardage and red-zone play-calling",
+   "Offensive line results",
+   "Slow starts"
+  ],
+  "ratings": {
+   "scheme_design": 64,
+   "play_calling": 52,
+   "player_development": 64,
+   "adaptability": 58,
+   "ego": 40,
+   "reputation": 50
+  },
+  "ratings_rationale": "Below-average results as a caller through two seasons.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nick_Caley",
+   "https://www.nfl.com/news/demeco-ryans-not-making-oc-change-despite-texans-offensive-struggles",
+   "https://www.click2houston.com/sports/2026/06/24/where-texans-nick-caley-sees-growth-from-overhauled-offense-emphasis-on-playing-faster/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Matt Burke",
+  "team": "Houston Texans",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1976,
+  "first_year_in_this_job": 2023,
+  "play_caller": "no since Oct 7, 2026 (Ryans took the calls back; Burke called the defense in 2025 and the first four games of 2026)",
+  "scheme": {
+   "label": "4-3 wide-9 attack front (Ryans/Schwartz family)",
+   "description": "Co-architect of Houston's attacking four-man front and zone-match coverage; game-plans jointly with Ryans.",
+   "base_front": "4-3"
+  },
+  "tendencies": [
+   "Defensive-line and front specialist from the Jim Schwartz tree",
+   "Texans defense top-3 in 2025 with Burke calling plays",
+   "Analytical (Dartmouth graduate; was Jets \"game management coach\" in 2021)"
+  ],
+  "mentors": [
+   "Jim Schwartz",
+   "DeMeco Ryans",
+   "Marvin Lewis",
+   "Adam Gase"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1998-2003",
+    "team": "Bridgton Academy / Boston College / Harvard",
+    "role": "Assistant"
+   },
+   {
+    "years": "2004-2008",
+    "team": "Tennessee Titans",
+    "role": "Defensive assistant / quality control"
+   },
+   {
+    "years": "2009-2013",
+    "team": "Detroit Lions",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2014-2015",
+    "team": "Cincinnati Bengals",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2016",
+    "team": "Miami Dolphins",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2017-2018",
+    "team": "Miami Dolphins",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2019-2020",
+    "team": "Philadelphia Eagles",
+    "role": "Defensive special assistant, then run game coordinator/DL"
+   },
+   {
+    "years": "2021",
+    "team": "New York Jets",
+    "role": "Game management coach"
+   },
+   {
+    "years": "2022",
+    "team": "Arizona Cardinals",
+    "role": "Defensive line coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Texans top-5 defenses 2024-25",
+   "Three straight playoff appearances with Houston"
+  ],
+  "reputation_text": "A cerebral, well-travelled assistant whose stock rose when he called a top-three defense in 2025, earning head-coach interview buzz. Losing the play sheet back to Ryans in October 2026 was framed as a communication fix, not a demotion, but it clouds his profile.",
+  "strengths": [
+   "Front/pass-rush design",
+   "Analytics and game management",
+   "Collaboration with Ryans"
+  ],
+  "weaknesses": [
+   "Miami DC stint was poor",
+   "No longer the play-caller"
+  ],
+  "ratings": {
+   "scheme_design": 72,
+   "play_calling": 68,
+   "player_development": 74,
+   "adaptability": 66,
+   "ego": 30,
+   "reputation": 66
+  },
+  "ratings_rationale": "Strong 2025 as caller within Ryans's system; system credit is shared.",
+  "staff_change": "Remains DC, but HC DeMeco Ryans took over defensive play-calling on Oct 7, 2026.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matt_Burke_(American_football)",
+   "https://www.foxsports.com/articles/nfl/demeco-ryans-takes-over-defensive-playcalling-for-the-04-texans",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-burke-took-over-defensive-play-calling-before-texans-shutout-win"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Frank Ross",
+  "team": "Houston Texans",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1987,
+  "first_year_in_this_job": 2021,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: coverage and field-goal operation",
+   "description": "Well-organized units that ranked among the NFL's best in 2022-24 with strong kicking (Ka'imi Fairbairn) and coverage.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Texans special teams ranked top-5 in composite metrics in multiple seasons",
+   "Survived two head-coaching changes (Culley, Smith, Ryans)",
+   "Scouting background with the Patriots"
+  ],
+  "mentors": [
+   "Bubba Ventrone",
+   "Frank Reich"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2011-2017",
+    "team": "New England Patriots",
+    "role": "Scouting assistant / scout (approx.)"
+   },
+   {
+    "years": "2018-2020",
+    "team": "Indianapolis Colts",
+    "role": "Assistant special teams coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Top-ranked Texans special teams units 2022-23"
+  ],
+  "reputation_text": "One of the younger coordinators in the league when hired at 33, now an established and respected special teams coach retained by three Texans head coaches.",
+  "strengths": [
+   "Organization",
+   "Coverage units",
+   "Kicker management"
+  ],
+  "weaknesses": [
+   "Return game inconsistent"
+  ],
+  "ratings": {
+   "scheme_design": 72,
+   "play_calling": 72,
+   "player_development": 68,
+   "adaptability": 70,
+   "ego": 30,
+   "reputation": 70
+  },
+  "ratings_rationale": "Consistently good units across regimes.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Ross_(American_football)"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Shane Steichen",
+  "team": "Indianapolis Colts",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1985,
+  "first_year_in_this_job": 2023,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "RPO-heavy spread with QB-run game and vertical (Coryell-rooted) shots",
+   "description": "Adaptable shotgun offense: RPOs, zone-read and designed QB runs, tempo, and deep shots, tailored each year to the quarterback.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Tailors to QB: Herbert rookie record (2020), Hurts MVP-runner-up season (2022), Minshew/Flacco/Richardson/Daniel Jones in Indy",
+   "Among league leaders in RPO and no-huddle usage",
+   "Since 2023 Colts rank in top half in EPA, yards per play and yards per game",
+   "Late-game play-calling criticized (2025 collapse at Kansas City; again in Week 2 of 2026)",
+   "Leans on Jonathan Taylor and the run game when ahead"
+  ],
+  "mentors": [
+   "Norv Turner",
+   "Frank Reich",
+   "Nick Sirianni",
+   "Ken Whisenhunt",
+   "Anthony Lynn"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2007-2009",
+    "team": "UNLV",
+    "role": "Student/graduate assistant"
+   },
+   {
+    "years": "2010",
+    "team": "Louisville",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2011-2012",
+    "team": "San Diego Chargers",
+    "role": "Defensive assistant"
+   },
+   {
+    "years": "2013",
+    "team": "Cleveland Browns",
+    "role": "Offensive quality control"
+   },
+   {
+    "years": "2014-2019",
+    "team": "San Diego/Los Angeles Chargers",
+    "role": "Offensive QC, quarterbacks coach (2016-19), interim OC (2019)"
+   },
+   {
+    "years": "2020",
+    "team": "Los Angeles Chargers",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2021-2022",
+    "team": "Philadelphia Eagles",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "27-30 as of Wikipedia head-coach list snapshot (Oct 2026)",
+   "playoffs": "0-0",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "NFC champion OC (Eagles 2022; No. 3 scoring offense)",
+   "Colts started 8-2 in 2025 before Daniel Jones's injury"
+  ],
+  "reputation_text": "A respected play-caller who has yet to make the playoffs in three-plus seasons; the 2025 Colts went from 8-2 to 8-9. New owner Carlie Irsay-Gordon kept him for 2026, but he entered the year high on hot-seat lists and was 27-30 at Wikipedia's snapshot.",
+  "strengths": [
+   "Play design and QB tailoring",
+   "Composure",
+   "Getting production from backups"
+  ],
+  "weaknesses": [
+   "No playoff berths",
+   "Late-season collapses",
+   "Situational play-calling"
+  ],
+  "ratings": {
+   "leadership": 72,
+   "game_management": 62,
+   "offense_acumen": 86,
+   "defense_acumen": 40,
+   "player_development": 70,
+   "discipline": 66,
+   "ego": 45,
+   "reputation": 64
+  },
+  "ratings_rationale": "Very good offensive mind; results and game management keep overall standing average.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shane_Steichen",
+   "https://www.foxsports.com/articles/nfl/coach-shane-steichen-rethinking-his-playcalling-that-led-to-colts-collapse-at-kansas-city",
+   "https://www.tsn.ca/nfl/article/the-case-for-and-against-the-colts-keeping-steichen-n1-50229437/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Jim Bob Cooter",
+  "team": "Indianapolis Colts",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1984,
+  "first_year_in_this_job": 2023,
+  "play_caller": "no (HC Shane Steichen calls plays)",
+  "scheme": {
+   "label": "Steichen's RPO/spread system; personal background in Peyton Manning-style quick game",
+   "description": "Game-plan coordinator and QB-room voice; earlier Lions offenses were short-passing, timing based.",
+   "base_front": null
+  },
+  "tendencies": [
+   "As Lions OC (2016-18) emphasized quick, high-percentage throws; Matthew Stafford set completion-rate highs",
+   "Trusted QB communicator",
+   "Has not called plays since 2018"
+  ],
+  "mentors": [
+   "Peyton Manning (as assistant)",
+   "Jim Caldwell",
+   "Doug Pederson",
+   "Shane Steichen"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2007-2008",
+    "team": "Tennessee",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2009-2011",
+    "team": "Indianapolis Colts",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2012",
+    "team": "Kansas City Chiefs",
+    "role": "Offensive quality control"
+   },
+   {
+    "years": "2013",
+    "team": "Denver Broncos",
+    "role": "Offensive assistant"
+   },
+   {
+    "years": "2014-2018",
+    "team": "Detroit Lions",
+    "role": "Quarterbacks coach, then offensive coordinator (2015-18)"
+   },
+   {
+    "years": "2019-2020",
+    "team": "New York Jets",
+    "role": "Running backs coach"
+   },
+   {
+    "years": "2021",
+    "team": "Philadelphia Eagles",
+    "role": "Consultant"
+   },
+   {
+    "years": "2022",
+    "team": "Jacksonville Jaguars",
+    "role": "Passing game coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Lions playoff berth as OC (2016)",
+   "Jaguars AFC South title as pass game coordinator (2022)"
+  ],
+  "reputation_text": "A well-regarded quarterback tutor working in the shadow of a play-calling head coach. Solid reputation, modest profile.",
+  "strengths": [
+   "Quarterback coaching",
+   "Experience"
+  ],
+  "weaknesses": [
+   "Lions offenses were conservative",
+   "Not a current play-caller"
+  ],
+  "ratings": {
+   "scheme_design": 64,
+   "play_calling": 58,
+   "player_development": 70,
+   "adaptability": 62,
+   "ego": 30,
+   "reputation": 58
+  },
+  "ratings_rationale": "Capable veteran No. 2.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jim_Bob_Cooter"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Lou Anarumo",
+  "team": "Indianapolis Colts",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1966,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "Multiple/amoeba with heavy disguise",
+   "description": "Game-plan-specific defense that changes fronts and coverages weekly: drop-eight looks, simulated pressures, late rotations.",
+   "base_front": "multiple (4-3 personnel base)"
+  },
+  "tendencies": [
+   "Known for second-half adjustments and plans that troubled Patrick Mahomes (2021-22 Bengals)",
+   "Mixes 3-safety looks, drop-8 and zero-pressure; man/zone balance varies by opponent",
+   "Values versatile safeties and smart veterans",
+   "Bengals units declined 2023-24; Colts 2025 only marginally improved and started 2026 poorly"
+  ],
+  "mentors": [
+   "Joe Philbin",
+   "Pat Shurmur",
+   "Zac Taylor",
+   "Joe Tiller"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1989-2011",
+    "team": "Wagner / Syracuse / Merchant Marine / Harvard / Marshall / Purdue",
+    "role": "Assistant (DB coach, DC at Merchant Marine)"
+   },
+   {
+    "years": "2012-2017",
+    "team": "Miami Dolphins",
+    "role": "Defensive backs coach (interim DC 2015)"
+   },
+   {
+    "years": "2018",
+    "team": "New York Giants",
+    "role": "Defensive backs coach"
+   },
+   {
+    "years": "2019-2024",
+    "team": "Cincinnati Bengals",
+    "role": "Defensive coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "AFC champion DC (Bengals 2021, Super Bowl LVI)",
+   "Back-to-back AFC title games 2021-22"
+  ],
+  "reputation_text": "Nicknamed \"the mad scientist\" for his postseason game plans in Cincinnati, he was fired after 2024 and hired by the Colts. His Indianapolis defenses have underwhelmed, and Steichen had to publicly express confidence in him in 2026.",
+  "strengths": [
+   "Game-specific planning",
+   "Disguise",
+   "In-game adjustments"
+  ],
+  "weaknesses": [
+   "Recent results (2023-26)",
+   "Pass-rush generation",
+   "Complexity for young players"
+  ],
+  "ratings": {
+   "scheme_design": 78,
+   "play_calling": 72,
+   "player_development": 68,
+   "adaptability": 82,
+   "ego": 40,
+   "reputation": 68
+  },
+  "ratings_rationale": "Creative and adaptable; reputation resting increasingly on 2021-22.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lou_Anarumo",
+   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-steichen-i-have-confidence-in-dc-lou-anarumo-no-doubt-about-it"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Brian Mason",
+  "team": "Indianapolis Colts",
+  "role": "STC",
+  "status": "current",
+  "birth_year": null,
+  "first_year_in_this_job": 2023,
+  "play_caller": "n/a (runs special teams units)",
+  "scheme": {
+   "label": "Special teams: block-oriented, aggressive",
+   "description": "College-bred coordinator known for punt/kick block schemes (Notre Dame blocked seven punts in 2022).",
+   "base_front": null
+  },
+  "tendencies": [
+   "Punt-block specialist; aggressive rush designs",
+   "Colts units have ranked above average in his tenure",
+   "High-energy teacher"
+  ],
+  "mentors": [
+   "Luke Fickell",
+   "Marcus Freeman",
+   "Urban Meyer"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2007-2011",
+    "team": "Denison / Bluffton",
+    "role": "Student assistant, then defensive line coach"
+   },
+   {
+    "years": "2012",
+    "team": "Kent State",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2013-2014",
+    "team": "Purdue",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2015-2016",
+    "team": "Ohio State",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2017",
+    "team": "Cincinnati (college)",
+    "role": "Director of recruiting"
+   },
+   {
+    "years": "2018-2021",
+    "team": "Cincinnati (college)",
+    "role": "Special teams coordinator"
+   },
+   {
+    "years": "2022",
+    "team": "Notre Dame",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Notre Dame led FBS with seven blocked punts (2022)",
+   "College Football Playoff with Cincinnati (2021)"
+  ],
+  "reputation_text": "A fast riser from the college ranks viewed as one of the brighter young special teams minds. Birth year not listed on Wikipedia (null).",
+  "strengths": [
+   "Block schemes",
+   "Energy"
+  ],
+  "weaknesses": [
+   "Limited NFL tenure"
+  ],
+  "ratings": {
+   "scheme_design": 70,
+   "play_calling": 66,
+   "player_development": 66,
+   "adaptability": 66,
+   "ego": 30,
+   "reputation": 62
+  },
+  "ratings_rationale": "Good early NFL results and strong college reputation.",
+  "staff_change": null,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brian_Mason_(American_football)"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Liam Coen",
+  "team": "Jacksonville Jaguars",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1985,
+  "first_year_in_this_job": 2025,
+  "play_caller": "offense (HC calls offensive plays)",
+  "scheme": {
+   "label": "McVay system with a diversified run game",
+   "description": "McVay-tree offense (condensed formations, motion, play-action) with a wider run menu - gap, duo and zone - and heavy screen game.",
+   "base_front": null
+  },
+  "tendencies": [
+   "2024 Bucs: top-5 in scoring and rushing efficiency; Baker Mayfield career year",
+   "Heavy motion and under-center play-action; screens to backs and receivers",
+   "Revived Trevor Lawrence in 2025",
+   "Demanding, intense sideline demeanor",
+   "Controversial exit from Tampa (reneged on staying) shows ambition"
+  ],
+  "mentors": [
+   "Sean McVay",
+   "Mark Whipple",
+   "Mark Stoops",
+   "Todd Bowles"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2010-2017",
+    "team": "Brown / Rhode Island / UMass / Maine",
+    "role": "QB coach, pass game coordinator, offensive coordinator (Maine 2016-17)"
+   },
+   {
+    "years": "2018-2020",
+    "team": "Los Angeles Rams",
+    "role": "Assistant WR coach, then assistant QB coach"
+   },
+   {
+    "years": "2021",
+    "team": "Kentucky",
+    "role": "Offensive coordinator/QB coach"
+   },
+   {
+    "years": "2022",
+    "team": "Los Angeles Rams",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2023",
+    "team": "Kentucky",
+    "role": "Offensive coordinator/QB coach"
+   },
+   {
+    "years": "2024",
+    "team": "Tampa Bay Buccaneers",
+    "role": "Offensive coordinator"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "20-7 (13-4 in 2025; 7-3 in 2026 per Wikipedia, Nov 2026)",
+   "playoffs": "0-1",
+   "prior_hc_stints": []
+  },
+  "accomplishments": [
+   "AFC South title at 13-4 in first season (2025)",
+   "7-3 and first in AFC South in 2026 (Wikipedia)",
+   "Top-5 offense as Bucs OC (2024)"
+  ],
+  "reputation_text": "One of the league's brightest young head coaches after a 13-4 debut and a strong 2026 start. Regarded as a top play-caller and quarterback fixer; both of his coordinators drew head-coaching interest and were extended in January 2026.",
+  "strengths": [
+   "Play-calling and run-game variety",
+   "Quarterback development",
+   "Staff assembly"
+  ],
+  "weaknesses": [
+   "Short track record",
+   "One-and-done in 2025 playoffs",
+   "Intensity/abrasiveness"
+  ],
+  "ratings": {
+   "leadership": 84,
+   "game_management": 76,
+   "offense_acumen": 92,
+   "defense_acumen": 48,
+   "player_development": 82,
+   "discipline": 76,
+   "ego": 60,
+   "reputation": 86
+  },
+  "ratings_rationale": "Excellent early results (about 20-7) and elite offensive acumen.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liam_Coen",
+   "https://www.jaguars.com/team/coaches-roster",
+   "https://www.si.com/nfl/jaguars/onsi/jacksonville-3-observations-retaining-anthony-campanile-grant-udinski"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Grant Udinski",
+  "team": "Jacksonville Jaguars",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1996,
+  "first_year_in_this_job": 2025,
+  "play_caller": "no (HC Liam Coen calls plays; Udinski has called preseason games)",
+  "scheme": {
+   "label": "McVay/O'Connell system",
+   "description": "Game-plan and QB-room coordinator in Coen's offense, from Kevin O'Connell's Vikings branch of the McVay tree.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Credited with helping Sam Darnold's 2024 breakout in Minnesota",
+   "Tireless worker famous for sleeping at the facility",
+   "Drew Browns head-coach interest in January 2026 before signing an extension"
+  ],
+  "mentors": [
+   "Kevin O'Connell",
+   "Liam Coen",
+   "Matt Rhule",
+   "Wes Phillips"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2019",
+    "team": "Baylor",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "2020-2021",
+    "team": "Carolina Panthers",
+    "role": "Coaching assistant"
+   },
+   {
+    "years": "2022-2024",
+    "team": "Minnesota Vikings",
+    "role": "Assistant to head coach, assistant QB coach, assistant OC/assistant QB coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Jaguars top-10 scoring offense and division title (2025)"
+  ],
+  "reputation_text": "A 30-year-old wunderkind who is already a head-coaching candidate without ever having called plays in a regular-season game. Viewed as a future head coach.",
+  "strengths": [
+   "Quarterback development",
+   "Work ethic and intelligence"
+  ],
+  "weaknesses": [
+   "No regular-season play-calling",
+   "Very young"
+  ],
+  "ratings": {
+   "scheme_design": 68,
+   "play_calling": 52,
+   "player_development": 76,
+   "adaptability": 66,
+   "ego": 30,
+   "reputation": 66
+  },
+  "ratings_rationale": "High-ceiling coach; play-calling unproven.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grant_Udinski",
+   "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/oc-grant-udinski-to-call-majority-of-jaguars-plays-in-preseason"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Anthony Campanile",
+  "team": "Jacksonville Jaguars",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1982,
+  "first_year_in_this_job": 2025,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "4-3 zone/vision defense with emphasis on run stopping and takeaways",
+   "description": "Physical four-man front with zone coverage that keeps DBs' eyes on the quarterback to generate turnovers.",
+   "base_front": "4-3"
+  },
+  "tendencies": [
+   "2025 Jaguars set franchise records for fewest rushing yards allowed per game and for takeaways",
+   "Fiery New Jersey high-school-coach energy; tackling and effort are the calling card",
+   "Linebacker teacher; zone eyes and rally-and-tackle over heavy man"
+  ],
+  "mentors": [
+   "Jeff Hafley",
+   "Brian Flores",
+   "Vic Fangio",
+   "Don Brown"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2006-2011",
+    "team": "Fair Lawn HS / Don Bosco Prep (NJ)",
+    "role": "Assistant, defensive and offensive coordinator"
+   },
+   {
+    "years": "2012-2015",
+    "team": "Rutgers",
+    "role": "Defensive assistant, TE coach, WR coach"
+   },
+   {
+    "years": "2016-2018",
+    "team": "Boston College",
+    "role": "Defensive backs coach, co-defensive coordinator (2018)"
+   },
+   {
+    "years": "2019",
+    "team": "Michigan",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2020-2023",
+    "team": "Miami Dolphins",
+    "role": "Linebackers coach"
+   },
+   {
+    "years": "2024",
+    "team": "Green Bay Packers",
+    "role": "Linebackers coach/run game coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Franchise-record run defense and takeaways (2025)",
+   "Interviewed for Cardinals head job (Jan 2026)"
+  ],
+  "reputation_text": "A breakout coordinator in 2025 who interviewed for the Cardinals' head-coaching job and then signed an extension on Jan 27, 2026. Seen as a likely head coach within a cycle or two.",
+  "strengths": [
+   "Run defense",
+   "Takeaway culture",
+   "Motivation"
+  ],
+  "weaknesses": [
+   "Only two seasons as a caller",
+   "Pass-rush depth dependent on Josh Hines-Allen/Travon Walker"
+  ],
+  "ratings": {
+   "scheme_design": 78,
+   "play_calling": 78,
+   "player_development": 78,
+   "adaptability": 72,
+   "ego": 40,
+   "reputation": 78
+  },
+  "ratings_rationale": "Immediate turnaround in first coordinator job.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Campanile",
+   "https://www.jaguars.com/team/coaches-roster"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Heath Farwell",
+  "team": "Jacksonville Jaguars",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1981,
+  "first_year_in_this_job": 2022,
+  "play_caller": "n/a (runs special teams units; associate head coach since June 2026)",
+  "scheme": {
+   "label": "Special teams: coverage-ace mentality",
+   "description": "Former Pro Bowl special-teamer whose units are fast, physical and consistently ranked in the top third.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Jaguars units top-10 in most seasons since 2022; Cam Little's record-range field goals affect 4th-down choices",
+   "Retained across the Pederson-to-Coen transition",
+   "Title bump to associate head coach signals leadership role"
+  ],
+  "mentors": [
+   "Sean McDermott",
+   "Brian Schneider",
+   "Pete Carroll"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2016-2017",
+    "team": "Seattle Seahawks",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2018",
+    "team": "Carolina Panthers",
+    "role": "Assistant special teams coach"
+   },
+   {
+    "years": "2019-2021",
+    "team": "Buffalo Bills",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "Super Bowl XLVIII champion as a player (Seahawks)",
+   "Pro Bowl special-teamer (2009)"
+  ],
+  "reputation_text": "Highly regarded and frequently mentioned as a future head-coach interview candidate from the special teams ranks.",
+  "strengths": [
+   "Coverage units",
+   "Leadership",
+   "Player credibility"
+  ],
+  "weaknesses": [
+   "2021 Bills units dipped before his departure"
+  ],
+  "ratings": {
+   "scheme_design": 76,
+   "play_calling": 76,
+   "player_development": 72,
+   "adaptability": 72,
+   "ego": 35,
+   "reputation": 76
+  },
+  "ratings_rationale": "Consistently strong units and growing leadership role.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heath_Farwell"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Andy Reid",
+  "team": "Kansas City Chiefs",
+  "role": "HC",
+  "status": "current",
+  "birth_year": 1958,
+  "first_year_in_this_job": 2013,
+  "play_caller": "offense (HC calls offensive plays; described as a joint staff effort)",
+  "scheme": {
+   "label": "West Coast base with spread/RPO, shotgun and trick-play innovation",
+   "description": "Walsh/Holmgren West Coast timing offense expanded with college spread, RPOs, screens and exotic red-zone designs around Patrick Mahomes.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Pass-heavy on early downs for two decades; elite screen game",
+   "Best post-bye and scripted-opening record in the NFL",
+   "Red-zone gadget plays every week",
+   "2026 offense changed style (more varied personnel, run commitment) after a 6-11 season",
+   "Prizes versatile linemen, tight ends and speed; loyal to staff, delegates defense entirely to Spagnuolo"
+  ],
+  "mentors": [
+   "Mike Holmgren",
+   "LaVell Edwards",
+   "Bill Walsh (tree)"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1982",
+    "team": "BYU",
+    "role": "Graduate assistant"
+   },
+   {
+    "years": "1983-1985",
+    "team": "San Francisco State",
+    "role": "Offensive line coach"
+   },
+   {
+    "years": "1986",
+    "team": "Northern Arizona",
+    "role": "Offensive line coach"
+   },
+   {
+    "years": "1987-1988",
+    "team": "UTEP",
+    "role": "Offensive line coach"
+   },
+   {
+    "years": "1989-1991",
+    "team": "Missouri",
+    "role": "Offensive line coach"
+   },
+   {
+    "years": "1992-1998",
+    "team": "Green Bay Packers",
+    "role": "TE/assistant OL coach, then quarterbacks coach"
+   },
+   {
+    "years": "1999-2012",
+    "team": "Philadelphia Eagles",
+    "role": "Head coach (130-93-1)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "approx. 287-160-1 (derived from Wikipedia overall 315-177-1 incl. playoffs, Nov 2026); 284-157-1 at head-coach list snapshot",
+   "playoffs": "28-17",
+   "prior_hc_stints": [
+    "Philadelphia Eagles 1999-2012 (130-93-1)"
+   ]
+  },
+  "accomplishments": [
+   "3x Super Bowl champion (LIV, LVII, LVIII); 5 Super Bowl appearances with KC, 1 with Philadelphia",
+   "AP Coach of the Year (2002)",
+   "Fourth-most wins in NFL history; most combined wins among active coaches",
+   "Super Bowl XXXI champion as Packers assistant"
+  ],
+  "reputation_text": "A first-ballot Hall of Famer still coaching at 68. The Chiefs' dynasty stumbled to 6-11 in 2025 with Mahomes hurt, prompting the biggest staff turnover of his Kansas City tenure (including Eric Bieniemy's return) and talk of reinvention in 2026.",
+  "strengths": [
+   "Offensive design",
+   "Quarterback development",
+   "Staff loyalty and player relationships",
+   "Preparation"
+  ],
+  "weaknesses": [
+   "Clock management",
+   "Age/succession",
+   "Offense had grown stale 2023-25"
+  ],
+  "ratings": {
+   "leadership": 95,
+   "game_management": 78,
+   "offense_acumen": 97,
+   "defense_acumen": 55,
+   "player_development": 92,
+   "discipline": 76,
+   "ego": 60,
+   "reputation": 98
+  },
+  "ratings_rationale": "All-time great; game-management is the lone historical knock.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Reid",
+   "https://www.kctv5.com/2026/09/15/chiefs-offense-changes-style-keeps-throwback-red-zone-tricks-high-scoring-performance/",
+   "https://www.tsn.ca/nfl/article/can-reid-reinvent-himself-and-right-the-chiefs-n1-48414312/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Eric Bieniemy",
+  "team": "Kansas City Chiefs",
+  "role": "OC",
+  "status": "current",
+  "birth_year": 1969,
+  "first_year_in_this_job": 2026,
+  "play_caller": "no (HC Andy Reid calls plays)",
+  "scheme": {
+   "label": "Reid West Coast/spread system",
+   "description": "Coordinates installation, game plan and accountability in Reid's offense; his own Washington offense was extremely pass-heavy.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Known as a demanding, loud accountability coach",
+   "Chiefs offenses ranked top-6 in scoring every year of his first stint (2018-22)",
+   "2023 Commanders led NFL in pass attempts under his play-calling; UCLA offense ranked 117th in yards in 2024",
+   "Brought back to restore edge and run-game commitment"
+  ],
+  "mentors": [
+   "Andy Reid",
+   "Brad Childress",
+   "Gary Barnett"
+  ],
+  "previous_jobs": [
+   {
+    "years": "2001-2002",
+    "team": "Colorado",
+    "role": "Running backs coach"
+   },
+   {
+    "years": "2003-2005",
+    "team": "UCLA",
+    "role": "Running backs coach/recruiting coordinator"
+   },
+   {
+    "years": "2006-2010",
+    "team": "Minnesota Vikings",
+    "role": "Running backs coach (assistant head coach 2010)"
+   },
+   {
+    "years": "2011-2012",
+    "team": "Colorado",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2013-2017",
+    "team": "Kansas City Chiefs",
+    "role": "Running backs coach"
+   },
+   {
+    "years": "2018-2022",
+    "team": "Kansas City Chiefs",
+    "role": "Offensive coordinator"
+   },
+   {
+    "years": "2023",
+    "team": "Washington Commanders",
+    "role": "Assistant head coach/offensive coordinator"
+   },
+   {
+    "years": "2024",
+    "team": "UCLA",
+    "role": "Assistant head coach/offensive coordinator"
+   },
+   {
+    "years": "2025",
+    "team": "Chicago Bears",
+    "role": "Running backs coach"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "2x Super Bowl champion as Chiefs OC (LIV, LVII)",
+   "Coached Adrian Peterson, Jamaal Charles and Kareem Hunt to rushing titles/All-Pro seasons"
+  ],
+  "reputation_text": "Once the most-discussed head-coaching candidate never to get a job, his stints calling plays in Washington and at UCLA went poorly. He returned to Kansas City on Jan 23, 2026 in his familiar role beside Reid; his family suffered a widely reported shooting incident in July 2026.",
+  "strengths": [
+   "Accountability and intensity",
+   "Running back development",
+   "Familiarity with Reid and Mahomes"
+  ],
+  "weaknesses": [
+   "Independent play-calling record",
+   "Abrasive style did not land everywhere"
+  ],
+  "ratings": {
+   "scheme_design": 64,
+   "play_calling": 52,
+   "player_development": 74,
+   "adaptability": 58,
+   "ego": 55,
+   "reputation": 66
+  },
+  "ratings_rationale": "Very successful within Reid's structure, poor outside it.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Bieniemy",
+   "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-andy-reid-confirms-suspicions-about-whether-new-offensive-coordinator-eric-bieniemy-will-call-plays-in-2026/"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Steve Spagnuolo",
+  "team": "Kansas City Chiefs",
+  "role": "DC",
+  "status": "current",
+  "birth_year": 1959,
+  "first_year_in_this_job": 2019,
+  "play_caller": "yes (calls the defense)",
+  "scheme": {
+   "label": "4-3 pressure package with exotic blitzes and disguised coverage",
+   "description": "Jim Johnson-inspired blitz-heavy defense: DB pressures, zero looks that drop out, late-rotating coverages, press-man corners.",
+   "base_front": "4-3 (nickel/dime heavy)"
+  },
+  "tendencies": [
+   "Top-5 blitz rate most seasons; among the highest rates of DB blitzes",
+   "Saves exotic calls for high-leverage and playoff moments",
+   "Slow starts, late-season/playoff peaks are a pattern",
+   "Prizes long, physical press corners and versatile safeties/slot defenders (Trent McDuffie, Justin Reid types)",
+   "Chris Jones moved all over the front"
+  ],
+  "mentors": [
+   "Jim Johnson",
+   "Andy Reid",
+   "Tom Coughlin",
+   "John Harbaugh"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1981-1998",
+    "team": "UMass / Lafayette / UConn / Maine / Rutgers / Bowling Green / NFL Europe (Barcelona, Frankfurt)",
+    "role": "Assistant (DL, DB, coordinator roles)"
+   },
+   {
+    "years": "1999-2006",
+    "team": "Philadelphia Eagles",
+    "role": "Defensive assistant, DB coach, linebackers coach"
+   },
+   {
+    "years": "2007-2008",
+    "team": "New York Giants",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2009-2011",
+    "team": "St. Louis Rams",
+    "role": "Head coach (10-38)"
+   },
+   {
+    "years": "2012",
+    "team": "New Orleans Saints",
+    "role": "Defensive coordinator"
+   },
+   {
+    "years": "2013-2014",
+    "team": "Baltimore Ravens",
+    "role": "Senior defensive assistant / secondary coach"
+   },
+   {
+    "years": "2015-2017",
+    "team": "New York Giants",
+    "role": "Defensive coordinator (interim head coach 2017, 1-3)"
+   }
+  ],
+  "head_coaching_record": {
+   "nfl_regular_season": "11-41 (Rams 10-38; Giants interim 1-3)",
+   "playoffs": "0-0",
+   "prior_hc_stints": [
+    "St. Louis Rams 2009-2011",
+    "New York Giants interim 2017"
+   ]
+  },
+  "accomplishments": [
+   "Only coordinator to win four Super Bowls (XLII with Giants; LIV, LVII, LVIII with Chiefs)",
+   "No. 2 scoring defense (Chiefs 2023)",
+   "Held the 18-0 Patriots to 14 points in Super Bowl XLII"
+  ],
+  "reputation_text": "Considered the best big-game defensive play-caller of his era and a future Hall of Fame assistant candidate. At 66 (67 in December 2026) he keeps getting head-coach interviews but is defined by his Kansas City partnership with Reid.",
+  "strengths": [
+   "Pressure design",
+   "Playoff game plans",
+   "Developing young defensive backs"
+  ],
+  "weaknesses": [
+   "Head-coaching record (11-41)",
+   "Slow early-season defenses",
+   "Vulnerable to run when blitz-heavy"
+  ],
+  "ratings": {
+   "scheme_design": 92,
+   "play_calling": 93,
+   "player_development": 82,
+   "adaptability": 84,
+   "ego": 45,
+   "reputation": 95
+  },
+  "ratings_rationale": "Four rings as a play-caller; elite on every coordinator axis.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steve_Spagnuolo"
+  ],
+  "data_as_of": "2026-11-29"
+ },
+ {
+  "name": "Dave Toub",
+  "team": "Kansas City Chiefs",
+  "role": "STC",
+  "status": "current",
+  "birth_year": 1962,
+  "first_year_in_this_job": 2013,
+  "play_caller": "n/a (runs special teams units; assistant head coach)",
+  "scheme": {
+   "label": "Special teams: return-game excellence and trick plays",
+   "description": "Hall-of-Fame-caliber coordinator whose units have produced record-setting returners and consistent top-10 rankings for two decades.",
+   "base_front": null
+  },
+  "tendencies": [
+   "Coached Devin Hester's record return career in Chicago; Tyreek Hill, Knile Davis, Mecole Hardman returns in KC",
+   "Creative with rules (helped popularize new kickoff tactics) and fakes",
+   "Units have slipped from elite to above-average in recent seasons"
+  ],
+  "mentors": [
+   "Andy Reid",
+   "John Harbaugh",
+   "Lovie Smith"
+  ],
+  "previous_jobs": [
+   {
+    "years": "1989-2000",
+    "team": "Missouri",
+    "role": "Strength and conditioning coach, later defensive line coach"
+   },
+   {
+    "years": "2001-2003",
+    "team": "Philadelphia Eagles",
+    "role": "Special teams & quality control coach"
+   },
+   {
+    "years": "2004-2012",
+    "team": "Chicago Bears",
+    "role": "Special teams coordinator"
+   }
+  ],
+  "head_coaching_record": null,
+  "accomplishments": [
+   "3x Super Bowl champion with Chiefs",
+   "Bears units ranked No. 1 multiple times; NFC champion (2006)",
+   "Assistant head coach since 2018; multiple head-coach interviews"
+  ],
+  "reputation_text": "Widely regarded as the best special teams coordinator of his generation and a trusted Reid lieutenant since their Philadelphia days. At 64, retirement speculation surfaces annually.",
+  "strengths": [
+   "Return-game design",
+   "Rules innovation",
+   "Longevity/consistency"
+  ],
+  "weaknesses": [
+   "Recent units less dominant",
+   "Age"
+  ],
+  "ratings": {
+   "scheme_design": 88,
+   "play_calling": 84,
+   "player_development": 80,
+   "adaptability": 78,
+   "ego": 40,
+   "reputation": 92
+  },
+  "ratings_rationale": "Two decades of elite special teams and three rings.",
+  "staff_change": null,
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dave_Toub"
+  ],
+  "data_as_of": "2026-11-29"
+ }
+]
