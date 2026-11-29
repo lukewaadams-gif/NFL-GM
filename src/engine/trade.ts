@@ -366,9 +366,9 @@ export function executeTrade(state: GameState, pr: TradeProposal): TradeResult {
         if (counted.length <= limit) break;
         const cut = counted.filter(p => !pids.includes(p.id)).sort((a, b) => playerValue(state, a.id, t, { own: true }) - playerValue(state, b.id, t, { own: true }))[0];
         if (!cut) break;
-        stripDepth(state, t, cut.id); cut.team = null; cut.status = 'FA';
-        state.transactions.push({ date: state.date, team: t, kind: 'release', text: `The ${teamName(state, t)} released ${cut.pos} ${cut.name}.`, pids: [cut.id] });
-        capHooks.onRelease?.(state, cut.id, t);
+        if (capHooks.onRelease) capHooks.onRelease(state, cut.id, t);   // the integrator's release applies cap effects, waivers and the log entry
+        else { stripDepth(state, t, cut.id); cut.team = null; cut.status = 'FA'; cut.contract = undefined; state.transactions.push({ date: state.date, team: t, kind: 'release', text: `The ${teamName(state, t)} released ${cut.pos} ${cut.name}.`, pids: [cut.id] }); }
+        if (cut.team === t) break;
         invalidateValueCache(state);
       }
     }

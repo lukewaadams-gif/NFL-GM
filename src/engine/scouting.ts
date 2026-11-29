@@ -86,7 +86,8 @@ export function estimate(s: GameState, x: Player | Prospect, acc = accuracy(s, x
   }
   const team = s.teams[s.userTeam];
   const ovr = calcOvr(attrs, x.pos);
-  const pot = Math.round(clamp(x.pot + bias * 0.6 + hashNorm(sid, x.id, 'pot') * spread * 0.9, ovr, 99));
+  let pot = Math.round(clamp(x.pot + bias * 0.6 + hashNorm(sid, x.id, 'pot') * spread * 0.9, ovr, 99));
+  if (!isProspect(x) && x.age >= 29) pot = Math.min(pot, ovr + (x.age >= 31 ? 0 : 2));   // nobody projects growth for a veteran
   void team;
   return { ovr, pot, attrs };
 }

@@ -231,6 +231,8 @@ export function playerValue(state: GameState, pid: string, forTeam?: string, opt
   if (p.age < 26) talent += Math.max(0, interp(proj[2], TALENT_PTS) - interp(ovr0, TALENT_PTS)) * 0.6 * posF;
   if (p.inj?.seasonEnding) talent *= 0.85; else if (p.inj) talent *= 0.95;
   let v = surplus * PTS_PER_M + talent;
+  // clubs do not dump their own franchise players over an expensive contract
+  if (team && (opts.own || p.team === team.id)) { if (p.pos === 'QB' && ovr0 >= 82) v = Math.max(v, talent); else if (ovr0 >= 88) v = Math.max(v, talent * 0.6); }
   if (v < 0) return Math.round(Math.max(v, -gtdLeft * PTS_PER_M));   // an acquirer can always cut a non-guaranteed deal
   if ((p.pers?.durability ?? 50) < 35) v *= 0.93;
   if (p.status === 'PS') v *= 0.6;
