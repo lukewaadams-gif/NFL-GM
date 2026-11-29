@@ -565,7 +565,7 @@ export function aiTradeDay(state: GameState): TradeProposal[] {
   let n = Math.floor(rate); if (chance(state, rate - n)) n++;
   for (let i = 0; i < n; i++) { const pr = tryAiAiTrade(state); if (pr) out.push(pr); }
   const blockBoost = teamPlayers(state, state.userTeam).some(p => p.onBlock) ? 0.12 : 0;
-  if (chance(state, Math.min(0.5, 0.015 + rate * 0.3 + blockBoost))) { const pr = tryOfferToUser(state); if (pr) out.push(pr); }
+  if (chance(state, Math.min(0.75, 0.07 + rate * 0.6 + blockBoost))) { for (let k = 0; k < 3; k++) { const pr = tryOfferToUser(state); if (pr) { out.push(pr); break; } } }
   return out;
 }
 

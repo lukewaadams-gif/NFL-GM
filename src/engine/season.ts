@@ -21,6 +21,7 @@ import { rookieContract } from './cap';
 import { releasePlayer } from './roster';
 import { weeklyNews, gameRecap, awardsNews } from './newsgen';
 import { setOvrWeights } from './ratings';
+import { weeklyInbox } from './inboxgen';
 
 /** Wire the modules together. Call once after creating or loading a game. */
 export function installHooks(s: GameState) {
@@ -241,6 +242,7 @@ export function advanceDay(s: GameState) {
     const y = capYear(s); for (const t of Object.values(s.teams)) { let cash = 0; for (const p of Object.values(s.players)) if (p.team === t.id && p.contract) cash += cashPaid(p.contract, y); t.finance.season.playerCash += cash / 52; }
     for (const id in s.teams) updateGoalProgress(s, id);
     if (season) weeklyNews(s);
+    weeklyInbox(s);
     if (new Date(s.date + 'T12:00:00Z').getUTCDate() <= 7) refreshScouting(s);
     // offseason depth signings by AI clubs after the first wave of free agency
     if (s.phase === 'FREE_AGENCY' && s.flags.faOpened && s.date >= addDays(String(s.flags.faOpened), 12)) for (const id in s.teams) if (id !== s.userTeam) aiOffseasonFill(s, id, 68);

@@ -28,11 +28,13 @@ function accentFor(s: GameState) {
   const lum = (hex: string) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16 & 255) + 0.587 * (n >> 8 & 255) + 0.114 * (n & 255)) / 255; };
   const sat = (hex: string) => { const n = parseInt(hex.slice(1), 16); const r = n >> 16 & 255, g = n >> 8 & 255, b = n & 255; const mx = Math.max(r, g, b), mn = Math.min(r, g, b); return mx ? (mx - mn) / mx : 0; };
   const valid = cols.filter(c => /^#[0-9a-f]{6}$/i.test(c));
-  let c = valid.find(x => lum(x) > 0.22 && lum(x) < 0.8 && sat(x) > 0.35) ?? valid[0] ?? '#2f9e6b';
-  if (lum(c) < 0.22) c = mix(c, '#ffffff', 0.38);
-  if (lum(c) > 0.8 || sat(c) < 0.15) c = '#5a6b78';
+  let c = valid.find(x => sat(x) > 0.35 && lum(x) < 0.8) ?? valid[0] ?? '#2f9e6b';
+  if (sat(c) < 0.15) c = '#5a6b78';
+  else { let n = 0; while (lum(c) < 0.3 && n++ < 12) c = lift(c); }
   return { accent: c, accent2: mix(c, '#000000', 0.35), on: lum(c) > 0.6 ? '#101418' : '#ffffff' };
 }
+/** Brighten a colour while keeping its hue and saturation. */
+function lift(hex: string) { const n = parseInt(hex.slice(1), 16); const ch = [n >> 16 & 255, n >> 8 & 255, n & 255].map(v => Math.min(255, Math.round(v * 1.18 + 10))); return '#' + ch.map(v => v.toString(16).padStart(2, '0')).join(''); }
 function mix(a: string, b: string, t: number) { const p = (h: string) => { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }; const x = p(a), y = p(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); }
 
 // ---------------------------------------------------------------- simulation control
