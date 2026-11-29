@@ -8,7 +8,7 @@ import { makeStaff, makeCoachCandidate } from './people';
 import { autoDepth } from './depth';
 import { expectedRole } from './morale';
 import { completeRealProspect, generateFiller } from './prospects';
-import { rookieContract, teamCapSummary, minimumContract } from './cap';
+import { rookieContract, teamCapSummary, minimumContract, practiceSquadContract } from './cap';
 import { teamNeeds, teamStrategy } from './value';
 import { autoAllocate, autoBoard } from './scouting';
 import { DEFAULT_TEND, SCHEME } from './schemes';
@@ -85,6 +85,22 @@ export function newGame(pack: DataPack, opts: NewGameOptions): GameState {
     if (p.draft?.pick && p.draft.year === s.season && c.source === 'estimated-minimum') p.contract = rookieContract(s, p.draft.pick, s.season, p.draft.round ?? undefined);
     else if (p.draft?.pick && c.signed === p.draft.year && p.exp <= 4) { c.rookie = true; if (p.draft.round === 1 && !c.fifthYearOption && c.years.filter(y => !y.void).length >= 1) c.fifthYearOption = p.exp === 3 ? 'available' : c.fifthYearOption; }
     else if (!c.years.length) p.contract = minimumContract(p.exp, s.season);
+  }
+
+  // ---- opening rosters: the Week 1 snapshot counts game-day practice-squad elevations as active; put each club at 53 and 17
+  for (const t of Object.values(s.teams)) {
+    const act = Object.values(s.players).filter(p => p.team === t.id && p.status === 'A');
+    const extra = act.length - 53;
+    if (extra > 0) {
+      const cnt: Record<string, number> = {}; for (const p of act) if (!p.inj) cnt[p.pos] = (cnt[p.pos] ?? 0) + 1;
+      const keep: Record<string, number> = { K: 1, P: 1, LS: 1, QB: 2 }; let left = extra;
+      for (const p of act.slice().sort((a, b) => (a.contract?.source === 'estimated-minimum' ? 0 : 1) - (b.contract?.source === 'estimated-minimum' ? 0 : 1) || a.ovr - b.ovr)) {
+        if (left <= 0) break; if ((cnt[p.pos] ?? 0) <= (keep[p.pos] ?? 2) && !p.inj) continue;
+        p.status = 'PS'; p.contract = practiceSquadContract(s, p.exp, s.season); if (!p.inj) cnt[p.pos]--; left--;
+      }
+    }
+    const ps = Object.values(s.players).filter(p => p.team === t.id && p.status === 'PS').sort((a, b) => a.pot - b.pot);
+    for (const p of ps.slice(0, Math.max(0, ps.length - 17))) { p.team = null; p.status = 'FA'; p.contract = undefined; p.lastTeam = t.id; }
   }
 
   // ---- coaches (Week 1 holders); later interim hires and fictional candidates go to the pool
