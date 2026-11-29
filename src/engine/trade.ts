@@ -38,6 +38,7 @@ const inSeason = (s: GameState) => s.phase === 'REGULAR' || s.phase === 'PLAYOFF
 const rostered = (p: Player) => p.status === 'A' || p.status === 'PS' || p.status === 'IR' || p.status === 'PUP' || p.status === 'SUSP';
 const teamName = (s: GameState, id: string) => s.teams[id]?.name ?? id;
 const sameAsset = (a: TradeAsset, b: TradeAsset) => (a.t === 'player' && b.t === 'player' ? a.pid === b.pid : a.t === 'pick' && b.t === 'pick' && a.season === b.season && a.round === b.round && a.orig === b.orig);
+const an = (x: string) => (/^\d/.test(x) ? 'a ' + x : x);
 const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]);
 
 /** Date of the trade deadline for the current season (from the calendar when it has one, else early November). */
@@ -192,7 +193,7 @@ export function makeItWork(state: GameState, pr: TradeProposal): MakeItWork {
       if (good(withAdded(pr, other, [c.a]))) singles.push(c);
     }
     const alts: TradeAlternative[] = [];
-    const say = (as: TradeAsset[]) => `We would need you to add ${list(as.map(a => describeAsset(state, a, other)))}.`;
+    const say = (as: TradeAsset[]) => `We would need you to add ${list(as.map(a => an(describeAsset(state, a, other))))}.`;
     if (singles.length) {
       const first = singles.slice().sort((x, y) => (x.v - (x.pref ? singles[0].v * 0.2 : 0)) - (y.v - (y.pref ? singles[0].v * 0.2 : 0)))[0];
       const picks = [first, singles.find(c => c.a.t === 'pick'), singles.find(c => c.a.t === 'player')];
@@ -219,7 +220,7 @@ export function makeItWork(state: GameState, pr: TradeProposal): MakeItWork {
     const alts: TradeAlternative[] = [];
     const bestPick = okc.find(c => c.a.t === 'pick');
     const bestPlayer = okc.filter(c => c.a.t === 'player').sort((x, y) => y.u - x.u)[0];
-    for (const c of [bestPick, bestPlayer]) if (c) alts.push(mk(ai, [c.a], `You are giving us more than we need. We can add ${describeAsset(state, c.a, ai)}.`));
+    for (const c of [bestPick, bestPlayer]) if (c) alts.push(mk(ai, [c.a], `You are giving us more than we need. We can add ${an(describeAsset(state, c.a, ai))}.`));
     if (alts.length) return { status: 'offer', text: alts[0].text, alternatives: alts };
   }
   return { status: 'fair', text: ev.reaction, alternatives: [] };
@@ -261,7 +262,8 @@ export function shopAsset(state: GameState, teamId: string, assets: TradeAsset[]
     const V = packageValue(assets.map(a => assetValue(state, a, b, false)));
     const budget = (V - 15) / (1 + Math.max(m, -0.05));
     const none = (text: string) => offers.push({ team: b, offer: null, userValue: 0, text });
-    if (budget < 25) { none('Not interested.'); continue; }
+    const cold = assets.every(a => a.t === 'player' && (state.teams[b].needs ?? teamNeeds(state, b))[state.players[a.pid]?.pos as Pos]! < 38);
+    if (budget < 25 || cold) { none('Not interested.'); continue; }
     const mine = tradeableAssets(state, b).map(a => ({ a, v: assetValue(state, a, b, true), u: assetValue(state, a, teamId, false) })).filter(c => c.v > 0 && c.u > 0);
     const build = (kind: 'player' | 'picks'): { give: TradeAsset[]; u: number } | null => {
       const give: TradeAsset[] = []; let left = budget, u = 0;
@@ -284,7 +286,7 @@ export function shopAsset(state: GameState, teamId: string, assets: TradeAsset[]
     for (const k of opts) { const o = build(k); if (o && (!best || o.u > best.u)) best = o; }
     if (!best) { none(want === 'player' ? 'They have no player to offer that fits what you asked for.' : 'They could not put together an offer.'); continue; }
     const offer = { ...base, give: best.give, note: 'Offer in response to your call.' };
-    offers.push({ team: b, offer, userValue: packageValue(best.give.map(a => assetValue(state, a, teamId, false))), text: `The ${teamName(state, b)} offer ${list(best.give.map(a => describeAsset(state, a, b)))}.` });
+    offers.push({ team: b, offer, userValue: packageValue(best.give.map(a => assetValue(state, a, teamId, false))), text: `The ${teamName(state, b)} offer ${list(best.give.map(a => an(describeAsset(state, a, b))))}.` });
   }
   offers.sort((x, y) => y.userValue - x.userValue);
   return { ok: true, offers };
@@ -305,7 +307,7 @@ export function submitProposal(state: GameState, pr: TradeProposal): { ok: boole
 }
 
 function describeTrade(state: GameState, pr: TradeProposal): string {
-  const g = pr.give.map(a => describeAsset(state, a, pr.from)), r = pr.get.map(a => describeAsset(state, a, pr.to));
+  const g = pr.give.map(a => an(describeAsset(state, a, pr.from))), r = pr.get.map(a => an(describeAsset(state, a, pr.to)));
   if (!r.length) return `The ${teamName(state, pr.from)} sent ${list(g)} to the ${teamName(state, pr.to)}.`;
   if (!g.length) return `The ${teamName(state, pr.to)} sent ${list(r)} to the ${teamName(state, pr.from)}.`;
   return `The ${teamName(state, pr.from)} traded ${list(g)} to the ${teamName(state, pr.to)} for ${list(r)}.`;
@@ -451,7 +453,7 @@ function dailyTradeRate(state: GameState): number {
   if (!tradeWindowOpen(state)) return 0;
   const month = +state.date.slice(5, 7), day = +state.date.slice(8, 10);
   switch (state.phase) {
-    case 'REGULAR': { const d = daysBetween(state.date, tradeDeadline(state)); return d < 0 ? 0 : d <= 7 ? 1.1 : d <= 14 ? 0.3 : 0.05; }
+    case 'REGULAR': { const d = daysBetween(state.date, tradeDeadline(state)); return d < 0 ? 0 : d <= 7 ? 1.1 : d <= 14 ? 0.35 : 0.08; }
     case 'PLAYOFFS': case 'POSTSEASON': case 'TAGS': case 'DRAFT': case 'DONE': return 0;
     case 'FREE_AGENCY': return 0.3;
     case 'PRE_DRAFT': return 0.06;
@@ -468,6 +470,7 @@ function ownPicks(state: GameState, team: string): DraftPick[] {
 function recentlyInvolved(state: GameState, pid: string, days = 21): boolean {
   return state.trades.some(t => daysBetween(t.date, state.date) <= days && [...t.give, ...t.get].some(a => a.t === 'player' && a.pid === pid));
 }
+const recentDeals = (state: GameState, team: string) => state.tradeLog.filter(t => t.teams.includes(team) && daysBetween(t.date, state.date) <= 30).length;
 function sellable(state: GameState, p: Player, team: string): boolean {
   if (p.status !== 'A' || p.exp < 1 || p.contract?.ntc || p.inj) return false;
   if (p.onBlock || p.tradeRequest) return true;
@@ -491,7 +494,7 @@ function tryAiAiTrade(state: GameState): TradeProposal | null {
     for (const b of ids) {
       if (b === seller) continue;
       const tb = state.teams[b];
-      if ((tb.needs?.[p.pos] ?? 50) < 52 || (state.teams[seller].strategy !== 'contend' && tb.strategy === 'rebuild' && p.age >= 28)) continue;
+      if (recentDeals(state, b) >= 2 || (tb.needs?.[p.pos] ?? 50) < 52 || (state.teams[seller].strategy !== 'contend' && tb.strategy === 'rebuild' && p.age >= 28)) continue;
       const vb = playerValue(state, p.id, b);
       if (vb < own * 1.05) continue;
       const picks = ownPicks(state, b).map(k => ({ k, vb: pickValue(state, k, b), vs: pickValue(state, k, seller) })).filter(c => c.vb <= vb * 0.97 && c.vs >= own * 1.02).sort((x, y) => x.vb - y.vb);
@@ -499,7 +502,7 @@ function tryAiAiTrade(state: GameState): TradeProposal | null {
       const c = picks[Math.min(picks.length - 1, Math.floor(rand(state) * 2))];
       const pr: TradeProposal = { id: '', date: state.date, from: b, to: seller, give: [pickAsset(c.k)], get: [{ t: 'player', pid: p.id }], status: 'draft' };
       if (tradeBlockers(state, pr).length) continue;
-      const gain = (vb - c.vb) * (0.6 + (tb.gm?.tradeFreq ?? 50) / 100);
+      const gain = (vb - c.vb) * (0.6 + (tb.gm?.tradeFreq ?? 50) / 100) * (0.5 + rand(state));
       if (!best || gain > best.gain) best = { pr, gain };
     }
     if (best) { best.pr.id = nextId(state, 'tr'); state.trades.push(best.pr); if (executeTrade(state, best.pr).ok) return best.pr; best.pr.status = 'rejected'; return null; }
@@ -511,13 +514,17 @@ function tryOfferToUser(state: GameState): TradeProposal | null {
   const u = state.userTeam; if (!state.teams[u]) return null;
   if (state.trades.filter(t => t.status === 'pending' && t.to === u).length >= 2) return null;
   const ids = Object.keys(state.teams).filter(t => t !== u);
-  const b = weighted(state, ids, t => state.teams[t].gm?.tradeFreq ?? 50);
+  for (let i = 0; i < 8; i++) { const pr = offerFrom(state, weighted(state, ids, t => state.teams[t].gm?.tradeFreq ?? 50)); if (pr) return pr; }
+  return null;
+}
+function offerFrom(state: GameState, b: string): TradeProposal | null {
+  const u = state.userTeam;
   const tb = state.teams[b]; const m = Math.max(0, tradeMargin(state));
   const userNeeds = state.teams[u].needs ?? teamNeeds(state, u);
-  const finish = (pr: TradeProposal, note: string): TradeProposal | null => {
+  const finish = (pr: TradeProposal, note: string, fair = 0.8): TradeProposal | null => {
     if (tradeBlockers(state, pr).length || !evaluateTrade(state, pr, b).acceptable) return null;
     const mine = evaluateTrade(state, pr, u);
-    if (mine.getValue < mine.giveValue * 0.92) return null;     // must make sense for the user as well
+    if (mine.getValue < mine.giveValue * fair) return null;     // must make sense for the user as well
     pr.id = nextId(state, 'tr'); pr.status = 'pending'; pr.respondBy = addDays(state.date, 2); pr.note = note;
     state.trades.push(pr); return pr;
   };
@@ -528,17 +535,17 @@ function tryOfferToUser(state: GameState): TradeProposal | null {
     const p = weighted(state, targets, x => (x.onBlock ? 4 : 1) * Math.max(1, x.ovr - 65));
     const vb = playerValue(state, p.id, b); const vu = playerValue(state, p.id, u, { own: true });
     if (vb < 60) return null;
-    const c = ownPicks(state, b).map(k => ({ k, vb: pickValue(state, k, b), vu: pickValue(state, k, u) })).filter(x => x.vb * (1 + m) + 15 <= vb && x.vu >= vu * 0.95).sort((x, y) => x.vb - y.vb)[0];
+    const c = ownPicks(state, b).map(k => ({ k, vb: pickValue(state, k, b), vu: pickValue(state, k, u) })).filter(x => x.vb * (1 + m) + 15 <= vb && x.vu >= vu * (p.onBlock ? 0.7 : 0.82)).sort((x, y) => x.vb - y.vb)[0];
     if (!c) return null;
     return finish({ id: '', date: state.date, from: b, to: u, give: [pickAsset(c.k)], get: [{ t: 'player', pid: p.id }], status: 'draft' },
-      `The ${tb.nick} need help at ${p.pos} and like ${p.name}.`);
+      `The ${tb.nick} need help at ${p.pos} and like ${p.name}.`, p.onBlock ? 0.68 : 0.8);
   }
   // the AI club offers a player it can spare at a position the user needs
   const spare = teamPlayers(state, b).filter(p => sellable(state, p, b) && !recentlyInvolved(state, p.id) && (userNeeds[p.pos] ?? 50) >= 58 && p.ovr >= 72);
   if (!spare.length) return null;
   const p = weighted(state, spare, x => Math.max(1, x.ovr - 68) * ((userNeeds[x.pos] ?? 50) - 40));
   const own = playerValue(state, p.id, b, { own: true }); const vu = playerValue(state, p.id, u);
-  const c = ownPicks(state, u).map(k => ({ k, vb: pickValue(state, k, b), vu: pickValue(state, k, u) })).filter(x => x.vb >= own * (1 + m) + 15 && x.vu <= vu * 1.05).sort((x, y) => x.vb - y.vb)[0];
+  const c = ownPicks(state, u).map(k => ({ k, vb: pickValue(state, k, b), vu: pickValue(state, k, u) })).filter(x => x.vb >= own * (1 + m) + 15 && x.vu <= vu * 1.2).sort((x, y) => x.vb - y.vb)[0];
   if (!c) return null;
   return finish({ id: '', date: state.date, from: b, to: u, give: [{ t: 'player', pid: p.id }], get: [pickAsset(c.k)], status: 'draft' },
     `The ${tb.nick} are listening on ${p.name} and think he fits what you need at ${p.pos}.`);
@@ -558,7 +565,7 @@ export function aiTradeDay(state: GameState): TradeProposal[] {
   let n = Math.floor(rate); if (chance(state, rate - n)) n++;
   for (let i = 0; i < n; i++) { const pr = tryAiAiTrade(state); if (pr) out.push(pr); }
   const blockBoost = teamPlayers(state, state.userTeam).some(p => p.onBlock) ? 0.12 : 0;
-  if (chance(state, Math.min(0.5, rate * 0.15 + blockBoost))) { const pr = tryOfferToUser(state); if (pr) out.push(pr); }
+  if (chance(state, Math.min(0.5, 0.015 + rate * 0.3 + blockBoost))) { const pr = tryOfferToUser(state); if (pr) out.push(pr); }
   return out;
 }
 
@@ -574,7 +581,7 @@ export interface TradeOpinion { who: 'scout' | 'coach'; name: string; verdict: '
 export function tradeAdvice(state: GameState, pr: TradeProposal, userTeam: string): { scout: TradeOpinion; coach: TradeOpinion } {
   const s = sides(pr, userTeam); const team = state.teams[userTeam];
   const scout = team.scout ? state.staff[team.scout] : undefined; const hc = team.hc ? state.coaches[team.hc] : undefined;
-  const sd = 6 - (scout?.ratings?.nfl ?? 55) / 25;
+  const sd = 4 - (scout?.ratings?.nfl ?? 55) / 30;
   const seen = (pid: string) => {
     const p = state.players[pid]; const v = state.scouting?.views?.[pid];
     if (v) return { ovr: v.ovr, pot: v.pot };
@@ -611,7 +618,7 @@ export function tradeAdvice(state: GameState, pr: TradeProposal, userTeam: strin
   }
   let cv: TradeOpinion['verdict'], ct: string;
   if (now >= 2) { cv = 'for'; ct = `${fitNote || 'This helps us'}. It makes us better right now${lossNote ? `, even if ${lossNote}` : ''}.`; }
-  else if (now <= -2) { cv = 'against'; ct = `I cannot sign off on this. ${lossNote ? lossNote.charAt(0).toUpperCase() + lossNote.slice(1) : 'It weakens the team I have to put on the field'}${fitNote ? `, and ${fitNote}` : ''}.`; }
+  else if (now <= -2) { cv = 'against'; ct = `I cannot sign off on this. ${lossNote ? lossNote.charAt(0).toUpperCase() + lossNote.slice(1) : 'It weakens the team I have to put on the field'}${fitNote ? `, even though ${fitNote}` : ''}.`; }
   else { cv = 'neutral'; ct = `${fitNote ? fitNote + ', but it' : 'It'} does not change much for us on Sundays. Draft picks do not help me win this week.`; }
   return { scout: { who: 'scout', name: scout?.name ?? 'Head scout', verdict: sv, text: st }, coach: { who: 'coach', name: hc?.name ?? 'Head coach', verdict: cv, text: ct } };
 }

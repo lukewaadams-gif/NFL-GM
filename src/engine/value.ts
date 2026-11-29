@@ -45,8 +45,8 @@ const interp = (x: number, pts: [number, number][]): number => {
   for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; return y0 + (y1 - y0) * (x - x0) / (x1 - x0); }
   return pts[pts.length - 1][1];
 };
-const CAP_SHARE: [number, number][] = [[55, 0.002], [60, 0.003], [65, 0.006], [70, 0.013], [75, 0.028], [80, 0.06], [85, 0.105], [90, 0.155], [95, 0.19], [99, 0.21]];
-const TALENT_PTS: [number, number][] = [[60, 0], [65, 30], [70, 90], [75, 200], [80, 420], [85, 800], [90, 1300], [95, 1800], [99, 2200]];
+const CAP_SHARE: [number, number][] = [[55, 0.002], [60, 0.003], [65, 0.005], [70, 0.008], [75, 0.018], [80, 0.045], [85, 0.1], [90, 0.155], [95, 0.19], [99, 0.21]];
+const TALENT_PTS: [number, number][] = [[60, 0], [65, 30], [70, 90], [75, 200], [80, 420], [85, 800], [90, 1200], [95, 1600], [99, 1900]];
 
 function ensureWeights(state: GameState) { if (!Object.keys(ovrWeights('QB')).length && state.meta?.ovrWeights) setOvrWeights(state.meta); }
 
@@ -133,7 +133,7 @@ export function teamNeeds(state: GameState, teamId: string): Partial<Record<Pos,
     const sorted = at.slice().sort((a, b) => schemeOvr(b, team) - schemeOvr(a, team));
     const top = sorted.slice(0, n);
     let avg = 0; for (let i = 0; i < n; i++) avg += top[i] ? schemeOvr(top[i], team) : 45; avg /= n;
-    let need = 50 + (L.posAvg[pos] - avg) * (pos === 'QB' ? 7 : 6);
+    let need = 50 + (L.posAvg[pos] - avg) * (pos === 'QB' ? 5 : 4);
     for (const p of top) if (p.age > PRIME_END[pos] + 1) need += 6;
     const wantDepth = n + (n >= 2 ? 2 : 1);
     if (sorted.length < wantDepth) need += 8 * (wantDepth - sorted.length);
@@ -150,7 +150,7 @@ export function teamStrategy(state: GameState, teamId: string): 'contend' | 'neu
   const core = (L.byTeam[teamId] || []).filter(available).sort((a, b) => b.ovr - a.ovr).slice(0, 22);
   const age = core.length ? core.reduce((a, x) => a + x.age, 0) / core.length : 27;
   const gp = team.record ? team.record.w + team.record.l + team.record.t : 0;
-  const hi = gp >= 6 ? 0.58 : 0.55, lo = gp >= 6 ? 0.4 : 0.44;
+  const hi = gp >= 6 ? 0.58 : 0.59, lo = gp >= 6 ? 0.4 : 0.4;
   let s: 'contend' | 'neutral' | 'rebuild' = p >= hi ? 'contend' : p <= lo ? 'rebuild' : 'neutral';
   if (s === 'neutral' && age >= 28.3 && p >= 0.5) s = 'contend';
   if (s === 'neutral' && age <= 26 && p < 0.47) s = 'rebuild';
@@ -170,10 +170,10 @@ function pickBias(state: GameState, team: Team | undefined): number {
 // ---------------------------------------------------------------------------------------------
 /** Projected overall for the next `years` seasons (index 0 = now) from age, position and potential. */
 export function projectOvr(pos: Pos, age: number, ovr: number, pot: number, years = 5): number[] {
-  const out = [ovr]; let cur = ovr; const cap = Math.min(pot, ovr + 14);
+  const out = [ovr]; let cur = ovr; const cap = Math.min(pot, ovr + 8);
   for (let t = 1; t < years; t++) {
     const a = age + t - 1;   // age during the season that just ended
-    if (a < 26 && cap > cur) cur += (cap - cur) * (a < 22 ? 0.4 : a < 23 ? 0.35 : a < 24 ? 0.3 : a < 25 ? 0.22 : 0.15);
+    if (a < 26 && cap > cur) cur += (cap - cur) * (a < 22 ? 0.3 : a < 23 ? 0.26 : a < 24 ? 0.2 : a < 25 ? 0.15 : 0.1);
     const past = age + t - PRIME_END[pos];
     if (past > 0) cur -= pos === 'RB' ? (past <= 2 ? 2.5 : 4) : (past <= 2 ? 1.5 : 3);
     out.push(cur);
@@ -209,7 +209,7 @@ export function playerValue(state: GameState, pid: string, forTeam?: string, opt
   let optionUsed = false;
   for (let t = 0; t < H; t++) {
     const y = year0 + t; const mv = marketApy(state, p.pos, proj[t], y) * (state.capByYear[year0] ?? 300) / (state.capByYear[y] ?? state.meta.cap[y] ?? (state.capByYear[year0] ?? 300));
-    const cy = contractYear(p, y); const w = Math.pow(0.82, t) * (t === 0 ? frac0 : 1);
+    const cy = contractYear(p, y); const w = Math.pow(0.75, t) * (t === 0 ? frac0 : 1);
     const scaleBack = (state.capByYear[year0] ?? 300) / (state.capByYear[y] ?? state.meta.cap[y] ?? (state.capByYear[year0] ?? 300));
     if (cy && !cy.void) {
       const cost = (cy.base + cy.roster + cy.workout + (cy.incentives || 0)) * scaleBack;
@@ -225,7 +225,7 @@ export function playerValue(state: GameState, pid: string, forTeam?: string, opt
       surplus += w * mv * (p.age + t <= 27 ? 0.09 : 0.03); // re-signing rights
     }
   }
-  const posF = (0.45 + POS_VALUE[p.pos]) * (p.pos === 'K' || p.pos === 'P' || p.pos === 'LS' ? 0.5 : 1);
+  const posF = 0.45 + POS_VALUE[p.pos];
   const ageF = clamp(1 - 0.12 * (p.age - (PRIME_END[p.pos] - 2)), 0.2, 1);
   let talent = interp(ovr0, TALENT_PTS) * posF * ageF;
   if (p.age < 26) talent += Math.max(0, interp(proj[2], TALENT_PTS) - interp(ovr0, TALENT_PTS)) * 0.6 * posF;
@@ -234,6 +234,7 @@ export function playerValue(state: GameState, pid: string, forTeam?: string, opt
   if (v < 0) return Math.round(Math.max(v, -gtdLeft * PTS_PER_M));   // an acquirer can always cut a non-guaranteed deal
   if ((p.pers?.durability ?? 50) < 35) v *= 0.93;
   if (p.status === 'PS') v *= 0.6;
+  if (p.pos === 'K' || p.pos === 'P' || p.pos === 'LS') v *= 0.3;
   if (team) {
     if (opts.own || p.team === team.id) {
       const top = topAt(teamPlayers(state, team.id), p.pos, Math.max(1, STARTERS[p.pos]), team);

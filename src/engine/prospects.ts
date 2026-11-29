@@ -14,7 +14,7 @@ const SIZE: Record<Pos, [number, number]> = {   // height (in), weight (lb)
   QB: [75, 220], RB: [70.5, 212], FB: [72, 240], WR: [72.5, 200], TE: [77, 250], OT: [77.5, 315], OG: [76, 315], C: [75, 305],
   EDGE: [76, 258], DT: [75, 305], LB: [73.5, 235], CB: [71.5, 193], S: [72.5, 205], K: [72, 195], P: [74, 210], LS: [74, 240],
 };
-const BOARD_ADJ: Record<Pos, number> = { QB: 3, EDGE: 1, OT: 1, CB: 1, WR: 1, DT: 0.5, RB: -1, S: -1, LB: -1, TE: -1, OG: -1, C: -1, FB: -8, K: -14, P: -14, LS: -18 };
+const BOARD_ADJ: Record<Pos, number> = { QB: 3, EDGE: 1, OT: 1, CB: 1, WR: 1, DT: 0.5, RB: -2.5, S: -1.5, LB: -1.5, TE: -1.5, OG: -1.5, C: -2, FB: -8, K: -14, P: -14, LS: -18 };
 const SCHOOLS: Record<string, string[]> = {
   SEC: ['Georgia', 'Alabama', 'LSU', 'Texas', 'Tennessee', 'Ole Miss', 'Florida', 'Texas A&M', 'Oklahoma', 'Auburn', 'South Carolina', 'Missouri', 'Arkansas', 'Kentucky', 'Mississippi State', 'Vanderbilt'],
   'Big Ten': ['Ohio State', 'Michigan', 'Penn State', 'Oregon', 'USC', 'Iowa', 'Wisconsin', 'Washington', 'Nebraska', 'Minnesota', 'UCLA', 'Illinois', 'Michigan State', 'Indiana', 'Maryland', 'Rutgers', 'Purdue', 'Northwestern'],
@@ -65,7 +65,7 @@ function buildAttrs(meta: PackMeta, pos: Pos, ovr: number, gap: number, norm: No
   const keys = [...(meta.attrs[pos] || []), 'spd', 'str', 'agi', 'awr']; const attrs: Attrs = {};
   const ath = ATH[pos];
   for (const k of keys) {
-    if (k === 'spd' || k === 'str' || k === 'agi') attrs[k] = clamp(ath[k === 'spd' ? 0 : k === 'str' ? 1 : 2] + (ovr - 68) * 0.35 + norm(k) * 3.8 + (tilt[k] || 0), 30, 99);
+    if (k === 'spd' || k === 'str' || k === 'agi') attrs[k] = clamp(ath[k === 'spd' ? 0 : k === 'str' ? 1 : 2] + (ovr - 68) * 0.2 + norm(k) * 3.8 + (tilt[k] || 0), 30, 99);
     else if (k === 'awr') attrs[k] = clamp(ovr - 4 + norm(k) * 5 + (tilt[k] || 0), 28, 99);
     else attrs[k] = clamp(ovr + norm(k) * 5 + (tilt[k] || 0), 28, 99);
   }
@@ -81,13 +81,13 @@ function personality(norm: Norm, awr: number, medical: number, character: number
   return { leadership: t('lead'), workEthic: t('work', 58 - character * 0.15), loyalty: t('loy'), greed: t('greed', 50), winner: t('win'), intelligence: t('int', 35 + awr * 0.3, 12),
     temperament: t('temp', 60 - character * 0.3), durability: t('dur', 72 - medical * 0.6, 10) };
 }
-function gapFor(rank: number, age: number, z: number): number { return clamp(13 - 4 * Math.min(1, rank / 200) + (22 - age) * 1.2 + z * 3.5, 2, 22); }
+function gapFor(rank: number, age: number, z: number): number { return clamp(10.5 - 3 * Math.min(1, rank / 200) + (22 - age) * 0.8 + z * 2.5, 2, 16); }
 
 /** Combine/pro-day numbers implied by a prospect's athletic ratings (stable per prospect; pro-day times run slightly faster). Pure. */
 export function workoutNumbers(p: Prospect, proDay = false): { forty: number; bench: number; vertical: number; broad: number; cone: number; shuttle: number } {
   const n = (tag: string) => hashNorm(p.id, tag); const a = p.attrs; const ex = (a.spd + a.agi) / 2;
   return {
-    forty: round(4.22 + (99 - a.spd) * 0.0215 + n('forty') * 0.025 - (proDay ? 0.02 : 0), 2),
+    forty: round(4.24 + (99 - a.spd) * 0.0222 + n('forty') * 0.025 - (proDay ? 0.02 : 0), 2),
     bench: Math.max(4, Math.round(12 + (a.str - 55) * 0.53 + n('bench') * 2)),
     vertical: round(28 + (ex - 60) / 3 + n('vert') * 1.5, 1),
     broad: Math.round(100 + (ex - 60) * 0.9 + n('broad') * 3),
@@ -259,7 +259,7 @@ export function declareAndTrim(state: GameState, season?: number): { declared: s
       p.combine = c;
     }
     // the media board reacts to workouts: fast risers, slow fallers
-    rankMedia(list, p => { const r = p.consensusRank ?? 400; const z = p.combine?.forty != null ? clamp((p.attrs.spd - ATH[p.pos][0] - (p.ovr - 68) * 0.35) / 3.8, -2, 2) : 0; return -r + z * (2 + r * 0.035); });
+    rankMedia(list, p => { const r = p.consensusRank ?? 400; const z = p.combine?.forty != null ? clamp((p.attrs.spd - ATH[p.pos][0] - (p.ovr - 68) * 0.2) / 3.8, -2, 2) : 0; return -r + z * (2 + r * 0.035); });
   }
   if (state.date >= `${Y}-03-25` && !state.flags[`class${Y}_prodays`]) {
     state.flags[`class${Y}_prodays`] = true; res.proDays = true;

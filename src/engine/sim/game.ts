@@ -17,17 +17,17 @@ export interface SimTeamStats extends TeamGameStats {
 export interface SimOptions { keepPbp?: boolean }
 
 // ------------------------------------------------------------------ tuning constants
-const HFA = 0.8;             // home edge in rating points applied to every matchup (about 1.8 points a game)
+const HFA = 0.9;             // home edge in rating points applied to every matchup (about 1.8 points a game)
 const PACE_ADJ = 3.5;        // seconds added to the play-caller's pace for a normal running-clock snap
 const PASS_ADJ = -0.05;      // shift on neutral pass rate
 const CMP_BASE = [0.812, 0.717, 0.567, 0.362];   // behind line, short, medium, deep
 const INT_BASE = [0.012, 0.05, 0.085, 0.1];     // P(interception | incompletion)
 const YAC_MEAN = [8.6, 4.5, 3.9, 5.0];
-const RUN_BASE = 3.62;       // mean line yards before second-level gains
+const RUN_BASE = 3.68;       // mean line yards before second-level gains
 const SACK_GIVEN_PRESSURE = 0.225;
 const EDGE_PRESSURE = 0.092, DT_PRESSURE = 0.05, BLITZ_PRESSURE = 0.075;
 const INJ_PER_PLAY = 0.0122;
-const FORM_SD = 1.5;          // per-game unit form in rating points (any given Sunday)
+const FORM_SD = 1.75;         // per-game unit form in rating points (any given Sunday)
 const QB_BASE = 80;
 
 interface SP {
@@ -140,6 +140,8 @@ const clk = (c: number) => { const s = Math.max(0, Math.ceil(c)); return `${Math
 const qName = (q: number) => (q <= 4 ? `Q${q}` : q === 5 ? 'OT' : `${q - 4}OT`);
 const yds = (n: number) => (n === 0 ? 'no gain' : n < 0 ? `a loss of ${-n} yard${n === -1 ? '' : 's'}` : `${n} yard${n === 1 ? '' : 's'}`);
 const DIRS = ['left', 'middle', 'right'];
+/** Text-only variety that does not consume the RNG (so play-by-play on/off gives the same game). */
+const tx = (g: G, n: number) => (g.ball * 7 + Math.floor(g.clock) * 3 + g.down) % n;
 function sitText(g: G): string { const tg = 100 - g.ball; return `${ORD[g.down]} & ${g.togo >= tg ? 'Goal' : g.togo} at ${spotOf(g.ball, g.off, g.def)} — `; }
 
 // ------------------------------------------------------------------ clock, drives, possession
@@ -206,7 +208,7 @@ function scoreLine(g: G, t: TC, text: string) {
 
 // ------------------------------------------------------------------ kicking
 function fgProb(k: SP, dist: number): number {
-  const a = k.p.attrs; const eff = dist - (at(a, 'kac', 60) - 72) * 0.12; const d50 = 61 + (at(a, 'kpw', 60) - 77) * 0.25;
+  const a = k.p.attrs; const eff = dist - (at(a, 'kac', 60) - 72) * 0.12 + (dist > 57 ? (dist - 57) * 0.6 : 0); const d50 = 60.1 + (at(a, 'kpw', 60) - 77) * 0.2;
   return 0.992 / (1 + Math.exp((eff - d50) / 6.3));
 }
 /** Touchdown by `t`: adds six, resolves the try and queues the kickoff. `desc` is the scoring-summary text without the try. */
@@ -546,7 +548,7 @@ function runPlay(g: G, qbSneak: boolean) {
   inc(g, car, 'car'); inc(g, car, 'ryd', y); o.stats.rushAtt++; o.stats.rushYds += y; o.stats.yds += y; o.stats.plays++;
   const zone = y <= 1 ? 0 : y <= 8 ? 1 : 2; const tk = tackler(g, zone);
   let txt = '';
-  if (g.pbp) txt = `${sitText(g)}${car.nm} ${qbSneak ? 'sneaks up the middle' : isQB ? `keeps it ${DIRS[Math.floor(rand(st) * 3)]}` : `runs ${['left end', 'left tackle', 'left guard', 'up the middle', 'right guard', 'right tackle', 'right end'][Math.floor(rand(st) * 7)]}`} for ${yds(y)}`;
+  if (g.pbp) txt = `${sitText(g)}${car.nm} ${qbSneak ? 'sneaks up the middle' : isQB ? `keeps it ${DIRS[tx(g, 3)]}` : `runs ${['left end', 'left tackle', 'left guard', 'up the middle', 'right guard', 'right tackle', 'right end'][tx(g, 7)]}`} for ${yds(y)}`;
   const playSec = 4 + Math.min(10, Math.abs(y) * 0.2) + rand(st) * 2;
   if (td) {
     inc(g, car, 'rtd'); if (g.pbp) g.pbp.push(`${txt}, TOUCHDOWN`);
@@ -673,11 +675,11 @@ function passPlay(g: G, heave: boolean) {
   const open = depth === 3 ? rcv.deep : rcv.route;
   let pC = CMP_BASE[depth] + (acc - QB_BASE) * 0.0042 + (open - covR + edge) * 0.0048 + (rcv.hands - 81) * 0.002
     + (pa ? 0.02 : 0) - (pressured ? 0.13 : 0) + (blitz && !pressured ? 0.025 : 0) + (tD.twoHigh - 0.45) * (depth === 3 ? -0.08 : depth === 1 ? 0.04 : 0);
-  if (endZone) pC -= 0.06;
+  if (toGoal <= 10) pC -= 0.045; if (endZone) pC -= 0.06;
   if (heave) pC = 0.07;
   if (pC > 0.95) pC = 0.95; else if (pC < 0.04) pC = 0.04;
   inc(g, qb, 'att'); inc(g, rcv, 'tgt'); o.stats.passAtt++; o.stats.plays++;
-  const dirTxt = g.pbp ? `pass ${air >= 15 ? 'deep' : 'short'} ${DIRS[Math.floor(rand(st) * 3)]}` : '';
+  const dirTxt = g.pbp ? `pass ${air >= 15 ? 'deep' : 'short'} ${DIRS[tx(g, 3)]}` : '';
   if (rand(st) < pC) {
     // ---- catch and run
     let yac = 0;
@@ -735,9 +737,9 @@ function passPlay(g: G, heave: boolean) {
     if (g.pbp) g.pbp.push(`${pre}${qb.nm} ${dirTxt} intended for ${rcv.nm} INTERCEPTED by ${picker.nm} at the ${spotOf(Math.max(1, 100 - Math.min(99, spot)), d, o)}, returned ${ret} yards`);
     changePoss(g, nb, 'Interception'); return;
   }
-  let brk = false;
-  if (r2 < pI + 0.34 * Math.exp((cov.bsk - 80) * 0.02)) { inc(g, cov, 'pd'); brk = true; }
-  if (g.pbp) g.pbp.push(`${pre}${qb.nm} ${dirTxt} intended for ${rcv.nm} incomplete${brk ? ` (broken up by ${cov.nm})` : ''}`);
+  let brk = false; let cov2 = cov;
+  if (r2 < pI + 0.34 * Math.exp((cov.bsk - 80) * 0.02)) { brk = true; if (rand(st) < 0.45) cov2 = g.onD[4 + Math.floor(rand(st) * (g.nD - 4))]; inc(g, cov2, 'pd'); }
+  if (g.pbp) g.pbp.push(`${pre}${qb.nm} ${dirTxt} intended for ${rcv.nm} incomplete${brk ? ` (broken up by ${cov2.nm})` : ''}`);
   finish(g, 0, false, 5 + rand(st) * 2 + (depth === 3 ? 2 : 0), false, '', rand(st) < (pressured ? 0.014 : 0.003) * d.penMult);
   void kind;
 }
@@ -894,7 +896,7 @@ function endQuarter(g: G) {
   if (g.q === 4) {
     if (h.score !== a.score) { endDrive(g, 'End of game'); g.over = true; return; }
     endDrive(g, 'End of regulation');
-    g.q = 5; g.clock = g.playoff ? 900 : 600; h.to = 2; a.to = 2;
+    g.q = 5; g.clock = g.playoff ? 900 : 600; h.to = 2; a.to = 2; h.qtr[4] = 0; a.qtr[4] = 0;
     const recv = rand(g.st) < 0.5 ? h : a;
     g.otPhase = 1; g.otFirst = recv; g.kick = recv === h ? a : h; g.kickSafety = false;
     if (g.pbp) g.pbp.push(`--- Overtime --- ${a.id} ${a.score}, ${h.id} ${h.score}. ${recv.id} will receive`);

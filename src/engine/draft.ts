@@ -110,13 +110,13 @@ export function boardScore(state: GameState, teamId: string, p: Prospect, round:
   const needs = team.needs ?? teamNeeds(state, teamId); const need = needs[p.pos] ?? 50;
   const v = teamView(state, teamId, p); const wPot = 0.4 + 0.3 * risk;
   const own = (1 - wPot) * v.ovr + wPot * v.pot;
-  const r = p.consensusRank ?? 330; const cons = rookieOvrCurve(r) + wPot * (13 - 4 * Math.min(1, r / 200));
+  const r = p.consensusRank ?? 330; const cons = rookieOvrCurve(r) + wPot * (10.5 - 3 * Math.min(1, r / 200));
   let s = 0.7 * own + 0.3 * cons;
   if (ST(p.pos)) { if (round < 5 || need < 58) return -Infinity; s = own - 12 + (need - 50) / 50 * 6; }
   else s += (POS_VALUE[p.pos] - 0.45) * 7 + (need - 50) / 50 * (round <= 1 ? 2.5 : 3.5);
   if (p.pos === 'QB') {
     if (hasFranchiseQb(state, teamId)) { if (round <= 2) return -Infinity; s -= 3; }
-    else { const b = bestQb(state, teamId); if (b < 76 && round <= 2) s += 2.5; else if (b >= 80) s -= 2; }
+    else { const b = bestQb(state, teamId); if (b < 76 && round <= 2) s += 1.5; else if (b >= 80) s -= 2; }
   }
   const med = p.medical + hashNorm(teamId, p.id, 'med') * 10, chr = p.character + hashNorm(teamId, p.id, 'chr') * 12;
   s -= Math.max(0, med - 45) * 0.1 * (1.3 - risk) + Math.max(0, chr - 45) * 0.08 * (1.3 - risk);
@@ -244,6 +244,7 @@ export function autoDraftUserPick(state: GameState): DraftLogEntry | null {
 // ---------------------------------------------------------------------------------------------
 // Draft-day trades
 // ---------------------------------------------------------------------------------------------
+const wantMin = (round: number) => (round === 1 ? 2.2 : round <= 3 ? 1.6 : 1.2);
 const asAsset = (k: DraftPick): TradeAsset => ({ t: 'pick', season: k.season, round: k.round, orig: k.orig });
 /** How much a club wants to move up from its next pick (index j) to the current one: grade of its top player minus the grade it expects to be left with. */
 function desire(state: GameState, teamId: string, round: number, gapPicks: number): number {
@@ -285,7 +286,7 @@ export function aiDraftTradeOffers(state: GameState): TradeProposal[] {
     const cands: { t: string; j: number; want: number }[] = [];
     for (const t in state.teams) {
       if (t === u) continue; const j = nextPickIndex(state, t, cur + 1, win); if (j < 0 || j - cur < 2) continue;
-      const want = desire(state, t, k.round, j - cur); if (want >= 2.2) cands.push({ t, j, want });
+      const want = desire(state, t, k.round, j - cur); if (want >= wantMin(k.round)) cands.push({ t, j, want });
     }
     cands.sort((a, b) => b.want - a.want);
     for (const c of cands.slice(0, 2)) {
@@ -299,7 +300,7 @@ export function aiDraftTradeOffers(state: GameState): TradeProposal[] {
   const flag = `draftOffer_${d.season}_${k.round}`;
   if (state.flags[flag]) return out;
   const j = nextPickIndex(state, u, cur + 1, win); if (j < 0 || j - cur < 2) return out;
-  if (desire(state, k.owner, k.round, j - cur) >= 1.2 || !chance(state, 0.35)) return out;
+  if (desire(state, k.owner, k.round, j - cur) >= wantMin(k.round) + 0.8 || !chance(state, 0.35)) return out;
   const mine = d.order[j]; const have = chartValue(state, mine.pick ?? j + 1);
   const extra = sweetener(state, u, mine, have, curVal * 1.06); if (!extra || !extra.length) return out;
   state.flags[flag] = true;
@@ -308,17 +309,17 @@ export function aiDraftTradeOffers(state: GameState): TradeProposal[] {
 }
 function aiAiDraftTrade(state: GameState): string | null {
   const k = onClock(state); if (!k) return null; const d = state.draft!; const cur = d.current; const u = state.userTeam;
-  const p = (k.round === 1 ? 0.2 : k.round <= 3 ? 0.12 : 0.06) * clamp(state.settings?.tradeFrequency ?? 50, 0, 100) / 50;
+  const p = (k.round === 1 ? 0.25 : k.round <= 3 ? 0.16 : 0.08) * clamp(state.settings?.tradeFrequency ?? 50, 0, 100) / 50;
   if (!chance(state, p)) return null;
   const win = k.round <= 2 ? 14 : 10; let best: { t: string; j: number; want: number } | null = null;
   const seen = new Set<string>();
   for (let j = cur + 3; j < Math.min(d.order.length, cur + win + 1); j++) {
     const t = d.order[j].owner; if (t === u || t === k.owner || seen.has(t)) continue; seen.add(t);
-    if (nextPickIndex(state, t, cur + 1, j - cur - 1) >= 0) continue;
+    if (nextPickIndex(state, t, cur + 1, j - cur - 2) >= 0) continue;
     const want = desire(state, t, k.round, j - cur) * (0.7 + (state.teams[t].gm?.tradeFreq ?? 50) / 160);
-    if (want >= 2.4 && (!best || want > best.want)) best = { t, j, want };
+    if (want >= wantMin(k.round) + 0.2 && (!best || want > best.want)) best = { t, j, want };
   }
-  if (!best || desire(state, k.owner, k.round, best.j - cur) >= 2) return null;
+  if (!best || desire(state, k.owner, k.round, best.j - cur) > best.want * 0.8) return null;
   const theirs = d.order[best.j]; const curVal = chartValue(state, k.pick ?? cur + 1);
   const extra = sweetener(state, best.t, theirs, chartValue(state, theirs.pick ?? best.j + 1), curVal * 1.02); if (!extra) return null;
   const pr: TradeProposal = { id: nextId(state, 'tr'), date: state.date, from: best.t, to: k.owner, give: [theirs, ...extra].map(asAsset), get: [asAsset(k)], status: 'draft', note: 'Draft-day trade' };

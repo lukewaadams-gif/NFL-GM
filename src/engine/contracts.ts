@@ -29,7 +29,7 @@ export const MARKET = {
    * so elite players land in the real ranges (QB $50-65M, RB $12-20M at a $301.2M cap).
    */
   curve: {
-    QB: { top: 21, mid: 80, w: 3.5 }, RB: { top: 7.25, mid: 87, w: 4 }, FB: { top: 1.75, mid: 76, w: 4.5 }, WR: { top: 11.75, mid: 84, w: 3 },
+    QB: { top: 21, mid: 80, w: 3.5 }, RB: { top: 7, mid: 87, w: 4 }, FB: { top: 1.75, mid: 76, w: 4.5 }, WR: { top: 11.75, mid: 84, w: 3 },
     TE: { top: 5.75, mid: 83, w: 4 }, OT: { top: 9.5, mid: 80, w: 3 }, OG: { top: 7.75, mid: 80, w: 3.5 }, C: { top: 7.5, mid: 85, w: 4 },
     EDGE: { top: 14, mid: 84, w: 4 }, DT: { top: 10.25, mid: 84, w: 3.5 }, LB: { top: 6.5, mid: 85, w: 4 }, CB: { top: 10.75, mid: 86, w: 3.5 },
     S: { top: 8.75, mid: 87, w: 4.5 }, K: { top: 2.25, mid: 76, w: 3 }, P: { top: 1.5, mid: 76, w: 4.5 }, LS: { top: 0.7, mid: 80, w: 6 },
@@ -44,7 +44,7 @@ export const MARKET = {
   starters: { QB: 1, RB: 1, FB: 1, WR: 3, TE: 1, OT: 2, OG: 2, C: 1, EDGE: 2, DT: 2, LB: 2, CB: 3, S: 2, K: 1, P: 1, LS: 1 } as Record<Pos, number>,
   /** Offer scoring: discount rate, weight of non-guaranteed money in year 0, its yearly decay, weight of incentives. */
   discount: 0.08, unguaranteed: 0.85, decay: 0.82, incentives: 0.2,
-  /** Years compared when scoring offers; years an offer does not cover are valued at a share of the player's market APY. */
+  /** Longest term scored, and the share of his market APY a player counts on for a year without a contract. */
   horizon: 6, reentry: 0.5,
   /** Agents open this far above market value (plus up to `greedSpread` either way for greed). */
   openingPremium: 1.06, greedSpread: 0.1,
@@ -310,12 +310,18 @@ function baseAsk(state: GameState, p: Player, context: NegContext, startYear: nu
   return { terms: buildTerms(apy, market.years, gtd, expAt(state, p, startYear), startYear, market.capShare >= 0.12), market };
 }
 
-/** Player's own score for offer terms: risk-weighted value plus what he expects to earn in the horizon years the offer does not cover. */
-function playerScore(p: Player, terms: OfferTerms, market: MarketValue): number {
+/**
+ * Player's own score for offer terms: risk-weighted value of the money, plus what he expects to earn on his next deal in
+ * the years of his asking term that the offer does not cover, minus what he gives up in years the offer locks in beyond
+ * his asking term (`askYears`). Monotonic in every money field.
+ */
+function playerScore(p: Player, terms: OfferTerms, market: MarketValue, askYears: number): number {
   const u = MARKET.unguaranteed * (1 - 0.025 * clamp(p.age - 28, 0, 8));
   let v = weightedOfferValue(terms, { unguaranteed: u });
   const a0 = ageFactor(p.pos, p.age);
-  for (let t = terms.years; t < MARKET.horizon; t++) v += market.apy * (ageFactor(p.pos, p.age + t) / a0) * MARKET.reentry / (1 + MARKET.discount) ** t;
+  const next = (t: number) => market.apy * (ageFactor(p.pos, p.age + t) / a0) * MARKET.reentry / (1 + MARKET.discount) ** t;
+  for (let t = terms.years; t < askYears; t++) v += next(t);
+  for (let t = askYears; t < Math.min(terms.years, MARKET.horizon); t++) v -= next(t);
   if (terms.ntc) v *= 1.01;
   return v;
 }
@@ -326,7 +332,7 @@ function fitTermsToScore(state: GameState, p: Player, terms: OfferTerms, market:
   let lo = 0.4, hi = 2.2;
   for (let i = 0; i < 26; i++) {
     const mid = (lo + hi) / 2;
-    if (playerScore(p, scaleTerms(terms, mid, exp, startYear), market) * factor < target) lo = mid; else hi = mid;
+    if (playerScore(p, scaleTerms(terms, mid, exp, startYear), market, terms.years) * factor < target) lo = mid; else hi = mid;
   }
   return scaleTerms(terms, hi, exp, startYear);
 }
@@ -344,7 +350,7 @@ export function playerDemand(state: GameState, pid: string, teamId: string, cont
   const startYear = offerStartYear(state, p, teamId);
   const { terms: ask, market } = baseAsk(state, p, context, startYear, askMult, notes);
   const tf = teamFactors(state, p, teamId);
-  const target = playerScore(p, ask, market);
+  const target = playerScore(p, ask, market, ask.years);
   const terms = Math.abs(tf.factor - 1) < 0.002 ? ask : fitTermsToScore(state, p, ask, market, tf.factor, target, startYear);
   if (tf.loyalty > 0.03) notes.push('He likes it here and will give the club a discount.');
   if (tf.contender > 0.04) notes.push('He wants to win and sees a contender.');
@@ -431,8 +437,8 @@ export function evaluateOffer(state: GameState, pid: string, offer: Pick<Contrac
   const startYear = offerStartYear(state, p, offer.team);
   const { terms: ask, market } = baseAsk(state, p, context, startYear, neg?.askMult ?? 1);
   const factors = teamFactors(state, p, offer.team, depth);
-  const moneyScore = playerScore(p, offer.terms, market);
-  const askScore = playerScore(p, ask, market);
+  const moneyScore = playerScore(p, offer.terms, market, ask.years);
+  const askScore = playerScore(p, ask, market, ask.years);
   const mood = neg?.mood ?? 50;
   const acceptAt = MARKET.acceptAt - (mood - 50) * 0.001;
   const score = moneyScore * factors.factor;
@@ -567,10 +573,11 @@ export function submitOffer(state: GameState, pid: string, terms: OfferTerms, te
   const exp = expAt(state, p, startYear);
   const bad = validateTerms(terms, exp, startYear);
   if (bad) return { ok: false, reason: bad };
-  for (const o of state.offers) if (o.pid === pid && o.team === teamId && o.status === 'pending') o.status = 'withdrawn';
   const hit = capHit(contractFromOffer(terms, startYear, exp), startYear);
-  const room = capRoomAfter(state, teamId, hit, startYear) - pendingOfferCap(state, teamId, startYear);
-  if (room < -0.0005) return { ok: false, reason: `Not enough cap space: this offer needs ${fmtMoney(-room, 2)} more room in ${startYear}${pendingOfferCap(state, teamId, startYear) > 0 ? ' (other pending offers are holding space)' : ''}.` };
+  const held = r3(pendingOfferCapDetail(state, teamId).reduce((a, x) => a + (x.year === startYear && x.pid !== pid ? x.capHit : 0), 0));
+  const room = capRoomAfter(state, teamId, hit, startYear) - held;
+  if (room < -0.0005) return { ok: false, reason: `Not enough cap space: this offer needs ${fmtMoney(-room, 2)} more room in ${startYear}${held > 0 ? ' (other pending offers are holding space)' : ''}.` };
+  for (const o of state.offers) if (o.pid === pid && o.team === teamId && o.status === 'pending') o.status = 'withdrawn';
   const offer: ContractOffer = { id: nextId(state, 'o'), pid, team: teamId, terms, date: state.date, kind: neg.context === 'fa' ? 'fa' : 'extension', status: 'pending' };
   if (teamId === state.userTeam) offer.byUser = true;
   const ev = evaluateOffer(state, pid, offer);
@@ -639,7 +646,7 @@ export function aiCompetingOffers(state: GameState, pid: string, opts: { autoOpe
     if (!chance(state, 0.2 * need * (0.5 + spend) * (cheap ? 0.45 : 0.5 + 0.5 * quality))) continue;
     const tf = teamFactors(state, p, teamId, depth);
     if (p.pers.winner >= 75 && tf.quality < -0.4 && !cheap && pending.length) continue;
-    const mult = clamp(0.86 + 0.2 * spend + 0.08 * need + randNorm(state, 0, 0.04), 0.75, 1.3);
+    const mult = clamp(0.82 + 0.2 * spend + 0.08 * need + randNorm(state, 0, 0.04), 0.75, 1.3);
     const terms = cheap ? buildTerms(min, 1, 0, exp, cy) : buildTerms(Math.max(min, market.apy * mult), market.years, market.gtdShare, exp, cy);
     const hit = capHit(contractFromOffer(terms, cy, exp), cy);
     if (capRoomAfter(state, teamId, hit, cy) - pendingOfferCap(state, teamId, cy) < 0.5) continue;

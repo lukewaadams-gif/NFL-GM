@@ -35,6 +35,7 @@ export interface Contract {
   fifthYearOption?: 'available' | 'exercised' | 'declined';
   tag?: 'franchise' | 'transition' | 'rfa' | 'erfa';
   restructured?: number[]; // years in which a restructure was done
+  vsb?: boolean; tender?: string; nltbe?: number;
 }
 
 export type RosterStatus = 'A' | 'PS' | 'IR' | 'PUP' | 'SUSP' | 'FA' | 'RET' | 'DRAFT';
@@ -62,6 +63,7 @@ export interface Player {
   onBlock?: boolean; shopped?: boolean; holdout?: boolean; tradeRequest?: boolean;
   psElevations?: number; irReturnUsed?: boolean; acquired?: string; yearsWithTeam?: number;
   fictional?: boolean;
+  lastTeam?: string | null; faStatus?: string;
 }
 
 export interface OwnerProfile { name: string; patience: number; spending: number; meddling: number }
@@ -97,6 +99,7 @@ export interface Team {
   psProtected?: string[];
   tagsUsed?: Record<string, string>;      // year -> player id
   eliminated?: boolean; playoffSeed?: number | null;
+  june1Used?: Record<string, number>;
 }
 
 export type CoachRole = 'HC' | 'OC' | 'DC' | 'STC';
@@ -175,7 +178,7 @@ export interface GameBox {
   injuries?: { pid: string; desc: string; weeks: number }[];
   potg?: string;
 }
-export interface TeamGameStats { pts: number; plays: number; yds: number; passYds: number; rushYds: number; firstDowns: number; to: number; sacks: number; pen: number; penYds: number; top: number; thirdAtt: number; thirdConv: number; fourthAtt: number; fourthConv: number; punts: number }
+export interface TeamGameStats { pts: number; plays: number; yds: number; passYds: number; rushYds: number; firstDowns: number; to: number; sacks: number; pen: number; penYds: number; top: number; thirdAtt: number; thirdConv: number; fourthAtt: number; fourthConv: number; punts: number; passAtt?: number; passCmp?: number; rushAtt?: number; sackYds?: number; sacksTaken?: number; intThrown?: number; fumLost?: number; fgm?: number; fga?: number; tds?: number }
 export interface DriveSummary { team: string; q: number; start: number; plays: number; yds: number; result: string }
 
 export type MessageKind = 'trade' | 'contract' | 'chemistry' | 'news' | 'injury' | 'owner' | 'staff' | 'scouting' | 'league' | 'transaction' | 'draft';
@@ -204,6 +207,7 @@ export interface Negotiation {   // one per player (or coach/staff) the user is 
   decisionDate: string | null; history: { date: string; who: 'you' | 'agent'; text: string; terms?: OfferTerms }[];
   refusesToTalk?: string;                                 // reason
   interest: { team: string; level: number }[];          // rival interest shown to the user
+  context?: string; team?: string; opened?: string; askMult?: number; rounds?: number; refusalKind?: string; closed?: string; ai?: boolean; lastDrift?: string;
 }
 
 export type TradeAsset =
@@ -214,7 +218,7 @@ export interface TradeProposal {
   status: 'draft' | 'pending' | 'accepted' | 'rejected' | 'countered' | 'expired'; byUser?: boolean; note?: string; respondBy?: string;
 }
 
-export interface Transaction { date: string; team: string | null; kind: string; text: string; pids?: string[] }
+export interface Transaction { date: string; team: string | null; kind: string; text: string; pids?: string[]; payload?: any }
 
 export type Automation = 'you' | 'staff';
 export interface Settings {
@@ -271,6 +275,7 @@ export interface DraftState {
   season: number; order: DraftPick[]; current: number; done: boolean; paused: boolean;
   log: { pick: number; round: number; team: string; pid: string; note?: string }[];
   udfaOpen?: boolean; grades?: Record<string, { grade: string; text: string }>;
+  needsAtStart?: Record<string, Partial<Record<Pos, number>>>;
 }
 
 export interface GmProfile { name: string; age: number; background: string; reputation: number; hired: number; contractYears: number; salary: number; fired?: boolean;
