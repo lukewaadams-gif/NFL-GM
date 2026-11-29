@@ -338,8 +338,9 @@ def age_on(bd, date=START_DATE):
 PEAK = {'QB': 29, 'RB': 25.5, 'FB': 27, 'WR': 26.5, 'TE': 27.5, 'OT': 28, 'OG': 28, 'C': 28.5, 'EDGE': 26.5, 'DT': 27, 'LB': 26.5, 'CB': 26, 'S': 27, 'K': 31, 'P': 31, 'LS': 31}
 def potential(gid, pos, ovr, age, dval, exp):
     yrs = max(0.0, PEAK[pos] - age)
-    growth = yrs * (1.6 + 2.2 * min(dval / 1500.0, 1.2)) * (0.75 + 0.5 * h01(gid, 'potg'))
-    if exp == 0: growth += 3 + 4 * h01(gid, 'rook')
+    growth = yrs * (0.8 + 1.3 * min(dval / 1500.0, 1.2)) * (0.6 + 0.8 * h01(gid, 'potg'))
+    if exp == 0: growth += 1 + 3 * h01(gid, 'rook')
+    growth = min(growth, 9 + 9 * h01(gid, 'potcap'))
     return int(round(clamp(ovr + growth + max(0, 2 * hnorm(gid, 'potn')), ovr, 99)))
 
 def personality(gid, pos, age, ovr, exp):
@@ -372,6 +373,8 @@ def build_contract(gid, exp, status):
             wb = fnum(s.get('workout_bonus')); ob = fnum(s.get('option_bonus')); other = fnum(s.get('other_bonus'))
             capn = fnum(s.get('cap_number')); gtd = fnum(s.get('guaranteed_salary'))
             void = capn == 0 and fnum(s.get('cash_paid')) == 0 and y > SEASON   # listed year with no cap or cash = void/placeholder year
+            if base >= 90:   # dummy salary ($99M-$500M) that marks a placeholder year meant to force a new deal: only the bonus proration is real
+                void = True; base = 0.0; rb = 0.0; wb = 0.0; other = 0.0; gtd = 0.0
             if void and pro == 0: continue
             yrs.append(dict(y=y, base=round(base, 3), pro=round(pro, 3), roster=round(rb, 3), workout=round(wb + other, 3), option=round(ob, 3),
                             gtd=round(min(gtd, base + rb + wb), 3), void=bool(void)))

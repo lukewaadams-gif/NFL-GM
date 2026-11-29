@@ -55,7 +55,7 @@ export function accuracy(s: GameState, x: Player | Prospect): number {
     const skill = scoutSkill(sc, x.conf);
     const row = SCOUT_CONF_KEY[x.conf] ? x.conf : null;
     const eff = row ? (s.scouting.effort[row]?.[group] ?? 0) : avgCollegeEffort(s, group);
-    let a = 0.22 + (skill - 40) / 60 * 0.3 + eff * 0.085;
+    let a = 0.33 + (skill - 40) / 60 * 0.3 + eff * 0.1;
     if (s.scouting.watch.includes(x.id)) a += 0.12;
     if (isAfter(s, 'combine')) a += 0.07; if (isAfter(s, 'proDays')) a += 0.04;
     if (s.scouting.visits.includes(x.id)) a += 0.1;
