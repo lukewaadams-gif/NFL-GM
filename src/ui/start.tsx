@@ -24,6 +24,7 @@ export function Start({ pack }: { pack: DataPack }) {
       <div style={{ padding: '18px 0 10px' }}>
         <h1 style={{ fontSize: '54px', lineHeight: 1 }}>NFL GM</h1>
         <div class="muted" style={{ maxWidth: '65ch', marginTop: '6px' }}>Run a real front office: the cap, contracts, trades, scouting, the draft and your staff. This prototype covers the 2026 season and the 2027 offseason. Ratings are estimates derived from public data.</div>
+        <div class="dim small" style={{ marginTop: '6px' }}>An unofficial, non-commercial fan project. Not affiliated with or endorsed by the NFL, its clubs or its players.</div>
       </div>
       {saved && <div class="panel" style={{ marginBottom: '12px' }}><div class="pb row"><span class="grow">A saved career was found in this browser.</span><button class="btn primary" onClick={() => { store.busy = 'Loading'; notify(); void loadGame().then(ok => { store.busy = null; notify(); if (!ok) setErr('The save could not be loaded.'); }); }}>Continue career</button></div></div>}
       <div class="grid cols-3">
