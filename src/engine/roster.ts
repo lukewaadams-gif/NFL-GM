@@ -7,7 +7,7 @@ import { tx, msg, news, requestStop } from './inbox';
 import { addDays, by } from './util';
 import { chance } from './rng';
 
-export const LIMITS = { active: 53, offseason: 90, ps: 16, irReturns: 8 };
+export const LIMITS = { active: 53, offseason: 90, ps: 17, irReturns: 8 };   // practice squad: 16 plus one international-pathway exemption
 export const inRegularSeason = (s: GameState) => s.phase === 'REGULAR' || s.phase === 'PLAYOFFS';
 export const teamPlayers = (s: GameState, teamId: string) => Object.values(s.players).filter(p => p.team === teamId);
 export function rosterCounts(s: GameState, teamId: string) {
@@ -52,7 +52,7 @@ export function signMinimum(s: GameState, pid: string, teamId: string, toPractic
   if (s.waivers.some(w => w.pid === pid)) return { ok: false, reason: 'Player is on waivers; put in a claim instead.' };
   const c = rosterCounts(s, teamId); const year = capYear(s);
   if (toPracticeSquad) {
-    if (c.ps >= LIMITS.ps) return { ok: false, reason: 'Practice squad is full (16).' };
+    if (c.ps >= LIMITS.ps) return { ok: false, reason: 'Practice squad is full.' };
     if (!inRegularSeason(s)) return { ok: false, reason: 'Practice squads only exist during the season.' };
     p.contract = practiceSquadContract(s, p.exp, year, Math.max(1, 19 - s.week)); p.status = 'PS';
   } else {
@@ -78,7 +78,7 @@ export function demoteToPS(s: GameState, pid: string): { ok: boolean; reason?: s
   const p = s.players[pid]; if (!p || p.status !== 'A' || !p.team) return { ok: false, reason: 'Not on the active roster.' };
   if (!inRegularSeason(s)) return { ok: false, reason: 'Practice squads only exist during the season.' };
   if (p.exp > 2 && Object.values(s.players).filter(x => x.team === p.team && x.status === 'PS' && x.exp > 2).length >= 6) return { ok: false, reason: 'Only six practice-squad spots can go to veterans.' };
-  if (rosterCounts(s, p.team).ps >= LIMITS.ps) return { ok: false, reason: 'Practice squad is full (16).' };
+  if (rosterCounts(s, p.team).ps >= LIMITS.ps) return { ok: false, reason: 'Practice squad is full.' };
   if (p.contract && p.contract.apy > 1.5) return { ok: false, reason: 'His contract is too large for the practice squad; he would have to be released first.' };
   clearFromTeam(s, p); p.contract = practiceSquadContract(s, p.exp, capYear(s), Math.max(1, 19 - s.week)); p.status = 'PS';
   tx(s, p.team, 'ps', `${s.teams[p.team].nick} move ${p.pos} ${p.name} to the practice squad (cleared waivers)`, [pid]); return { ok: true };
@@ -111,8 +111,8 @@ export function processWaivers(s: GameState) {
     const claimers = new Set(w.claims);
     for (const t of order) {   // AI interest
       if (t.id === s.userTeam || t.id === w.from) continue;
-      const need = (t.needs?.[p.pos] ?? 30); const c = rosterCounts(s, t.id);
-      if (p.ovr >= 70 && need >= 55 && c.active < LIMITS.active + (inRegularSeason(s) ? 0 : 37) && chance(s, 0.35)) claimers.add(t.id);
+      const need = (t.needs?.[p.pos] ?? 30);
+      if (p.ovr >= 70 && need >= 55 && chance(s, 0.35) && rosterCounts(s, t.id).active < LIMITS.active + (inRegularSeason(s) ? 0 : 37)) claimers.add(t.id);
     }
     const winner = order.find(t => claimers.has(t.id));
     if (winner) {
@@ -135,15 +135,19 @@ const MIN_AT: Partial<Record<Pos, number>> = { QB: 2, RB: 3, WR: 5, TE: 3, OT: 3
 function countAt(s: GameState, teamId: string, pos: Pos, healthyOnly = true) { return Object.values(s.players).filter(p => p.team === teamId && p.status === 'A' && p.pos === pos && (!healthyOnly || !p.inj)).length; }
 /** Cut the least valuable active players until the club is at the limit (never below a minimum at each position). */
 export function trimRoster(s: GameState, teamId: string, limit?: number) {
-  const lim = limit ?? rosterCounts(s, teamId).limit; let guard = 60;
-  while (guard-- > 0) {
-    const c = rosterCounts(s, teamId); const over = inRegularSeason(s) ? c.active - lim : c.active + c.ps - lim;
+  const c = rosterCounts(s, teamId); const lim = limit ?? c.limit;
+  let over = inRegularSeason(s) ? c.active - lim : c.active + c.ps - lim;
+  if (over <= 0) return;
+  const mine = Object.values(s.players).filter(p => p.team === teamId && p.status === 'A');
+  const cnt: Partial<Record<Pos, number>> = {}; for (const p of mine) cnt[p.pos] = (cnt[p.pos] ?? 0) + 1;
+  const cands = mine.map(p => ({ p, v: playerValue(s, p.id, teamId, { own: true }) - (p.inj ? 20 : 0) })).sort((a, b) => a.v - b.v);
+  let psCount = c.ps;
+  for (const { p: cut } of cands) {
     if (over <= 0) break;
-    const cands = Object.values(s.players).filter(p => p.team === teamId && p.status === 'A' && countAt(s, teamId, p.pos, false) > (MIN_AT[p.pos] ?? 1))
-      .sort(by(p => playerValue(s, p.id, teamId, { own: true }) - (p.inj ? 20 : 0), false));
-    const cut = cands[0]; if (!cut) break;
-    if (inRegularSeason(s) && cut.exp <= 2 && rosterCounts(s, teamId).ps < LIMITS.ps && (!cut.contract || cut.contract.apy <= 1.5)) demoteToPS(s, cut.id);
-    else releasePlayer(s, cut.id);
+    if ((cnt[cut.pos] ?? 0) <= (MIN_AT[cut.pos] ?? 1)) continue;
+    cnt[cut.pos]!--; over--;
+    if (inRegularSeason(s) && cut.exp <= 2 && psCount < LIMITS.ps && (!cut.contract || cut.contract.apy <= 1.5) && demoteToPS(s, cut.id).ok) { psCount++; continue; }
+    releasePlayer(s, cut.id);
   }
 }
 /** Best available free agent at a position for a club (by rating in its scheme). */
@@ -161,7 +165,9 @@ export function aiRosterDay(s: GameState, teamId: string) {
     else if (p.status === 'IR' && (!p.inj || (p.inj.weeksLeft ?? 0) <= 0) && p.inj?.canReturn !== false) { if (rosterCounts(s, teamId).active >= LIMITS.active && season) trimRoster(s, teamId, LIMITS.active - 1); activateFromIR(s, p.id); }
   }
   if (season) {
+    const healthy: Partial<Record<Pos, number>> = {}; for (const p of Object.values(s.players)) if (p.team === teamId && p.status === 'A' && !p.inj) healthy[p.pos] = (healthy[p.pos] ?? 0) + 1;
     for (const pos of Object.keys(MIN_AT) as Pos[]) {
+      if ((healthy[pos] ?? 0) >= Math.max(STARTERS[pos] ?? 1, (MIN_AT[pos] ?? 1) - 1)) continue;
       let guard = 4;
       while (countAt(s, teamId, pos) < Math.max(STARTERS[pos] ?? 1, (MIN_AT[pos] ?? 1) - 1) && guard-- > 0) {
         const ps = teamPlayers(s, teamId).filter(p => p.status === 'PS' && p.pos === pos && !p.inj).sort(by(p => p.ovr))[0];
@@ -174,7 +180,8 @@ export function aiRosterDay(s: GameState, teamId: string) {
     // keep the practice squad stocked with young players
     let guard = 6;
     while (rosterCounts(s, teamId).ps < LIMITS.ps - 2 && guard-- > 0) {
-      const need = (Object.keys(MIN_AT) as Pos[]).sort(by(pos => (t.needs?.[pos] ?? 30) - teamPlayers(s, teamId).filter(p => p.status === 'PS' && p.pos === pos).length * 25))[0];
+      const psCnt: Partial<Record<Pos, number>> = {}; for (const p of Object.values(s.players)) if (p.team === teamId && p.status === 'PS') psCnt[p.pos] = (psCnt[p.pos] ?? 0) + 1;
+      const need = (Object.keys(MIN_AT) as Pos[]).sort(by(pos => (t.needs?.[pos] ?? 30) - (psCnt[pos] ?? 0) * 25))[0];
       const fa = Object.values(s.players).filter(p => p.status === 'FA' && p.pos === need && p.exp <= 2 && !p.inj && !s.waivers.some(w => w.pid === p.id)).sort(by(p => p.pot))[0];
       if (!fa || !signMinimum(s, fa.id, teamId, true).ok) break;
     }

@@ -55,7 +55,15 @@ export function closeFinanceYear(s: GameState, year: number) {
 }
 
 /** Rank of a team's talent 1-32 (used to set realistic expectations). */
+const TR = new WeakMap<GameState, { date: string; rank: Record<string, number> }>();
 export function talentRank(s: GameState, teamId: string): number {
+  const c = TR.get(s); if (c && c.date === s.date && c.rank[teamId]) return c.rank[teamId];
+  const by: Record<string, number[]> = {}; for (const p of Object.values(s.players)) if (p.team && p.status !== 'PS') (by[p.team] ??= []).push(p.ovr * (p.pos === 'QB' ? 1.35 : 1));
+  const sc: Record<string, number> = {}; for (const id in s.teams) sc[id] = (by[id] ?? []).sort((a, b) => b - a).slice(0, 30).reduce((a, b) => a + b, 0);
+  const rank: Record<string, number> = {}; for (const id in s.teams) { let r = 1; for (const o in s.teams) if (o !== id && sc[o] > sc[id]) r++; rank[id] = r; }
+  TR.set(s, { date: s.date, rank }); return rank[teamId];
+}
+function talentRankSlow(s: GameState, teamId: string): number {
   const score = (id: string) => { const ps = Object.values(s.players).filter(p => p.team === id && p.status !== 'PS').map(p => p.ovr * (p.pos === 'QB' ? 1.35 : 1)).sort((a, b) => b - a).slice(0, 30); return ps.reduce((a, b) => a + b, 0); };
   const mine = score(teamId); let rank = 1; for (const id in s.teams) if (id !== teamId && score(id) > mine) rank++;
   return rank;
@@ -143,4 +151,4 @@ export function seasonReview(s: GameState) {
 export function jobOffers(s: GameState): string[] {
   return Object.values(s.teams).filter(t => t.id !== s.userTeam).sort((a, b) => (a.record.w - b.record.w) || (a.owner.patience - b.owner.patience)).slice(0, 3 + (s.gmProfile.reputation > 60 ? 2 : 0)).map(t => t.id);
 }
-export { randInt };
+export { randInt }; void talentRankSlow;

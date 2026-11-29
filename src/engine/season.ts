@@ -13,7 +13,7 @@ import { refreshScouting, autoBoard, autoAllocate } from './scouting';
 import { respondToProposals, aiTradeDay, tradeWindowOpen, capHooks } from './trade';
 import { applyTradeCap, cashPaid, capYear, teamCapSummary } from './cap';
 import { invalidateValueCache, teamNeeds, teamStrategy } from './value';
-import { faDaily, openTagWindow, aiResignOwn, rolloverLeagueYear, aiOffseasonFill, fifthYearDecisions } from './freeagency';
+import { faDaily, openTagWindow, aiResignOwn, rolloverLeagueYear, aiOffseasonFill, fifthYearDecisions, aiCapFix } from './freeagency';
 import { staffingDaily, coachingCarousel, staffContractsTick } from './staffing';
 import { declareAndTrim } from './prospects';
 import { startDraft, advanceDraft, udfaPhase, draftGrades, clearDraftClass, draftHooks } from './draft';
@@ -38,7 +38,7 @@ export function playGame(s: GameState, g: Game) {
   for (const id of [g.home, g.away]) autoDepth(s, id);
   const user = g.home === s.userTeam || g.away === s.userTeam;
   const box: GameBox = simulateGame(s, g, { keepPbp: user || g.type !== 'REG' });
-  const key = String(g.season);
+  const key = g.type === 'REG' ? String(g.season) : `${g.season}P`;
   for (const pid in box.players) {
     const p = s.players[pid]; if (!p) continue;
     addLine((p.stats[key] ??= {}), box.players[pid]);
@@ -233,6 +233,7 @@ export function advanceDay(s: GameState) {
   if (weekday(s.date) === 2) {
     healInjuries(s);
     for (const id in s.teams) { if (id === s.userTeam && s.settings.auto.rosterMoves === 'you') { autoDepth(s, id); continue; } if (season || s.phase === 'CAMP') aiRosterDay(s, id); else autoDepth(s, id); }
+    for (const id in s.teams) if (id !== s.userTeam || s.settings.auto.restructures === 'staff') aiCapFix(s, id, 0.5);
     invalidateValueCache(s);
     for (const id in s.teams) { s.teams[id].needs = teamNeeds(s, id); s.teams[id].strategy = teamStrategy(s, id); }
     weeklyMorale(s); if (season) { weeklyDevelopment(s); weeklyIncidents(s); }
