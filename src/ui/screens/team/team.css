@@ -35,3 +35,7 @@
 .team-face { display: flex; align-items: center; gap: 10px; }
 .team-pct { display: grid; grid-template-columns: minmax(120px, 190px) 70px minmax(60px, 1fr) 44px; gap: 4px 8px; align-items: center; }
 .team-result { display: inline-block; width: 18px; font-weight: 700; }
+/* keep the row actions in view while the wide roster tables scroll sideways */
+.team-roster table.t th:last-child, .team-roster table.t td:last-child { position: sticky; right: 0; background: var(--panel); box-shadow: -8px 0 8px -8px rgba(0, 0, 0, 0.6); }
+.team-roster table.t th:last-child { background: var(--accent); z-index: 2; }
+.team-roster table.t select { max-width: 190px; padding-block: 1px; }

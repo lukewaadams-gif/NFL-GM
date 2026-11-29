@@ -168,7 +168,11 @@ export function aiCapFix(s: GameState, teamId: string, room = 1.5) {
     if (best) { const need = room - cs.space; const amt = Math.min(best.amount, best.amount * Math.min(1, (need + 0.5) / best.save)); const r = applyRestructure(s, best.pid, amt, best.voidYears); if (r.ok) { tx(s, teamId, 'restructure', `${s.teams[teamId].nick} restructure the contract of ${s.players[best.pid].pos} ${s.players[best.pid].name}, creating ${fmtMoney(r.capSavedNow)} of cap room`, [best.pid]); continue; } }
     // 2) release: most cap saved per unit of value lost
     let cut: { pid: string; score: number } | null = null;
-    for (const p of mine) { const imp = releaseImpact(s, p.id); if (!imp.ok || imp.savingsNow < 0.8) continue; const v = Math.max(5, playerValue(s, p.id, teamId, { own: true })); const sc = imp.savingsNow / v; if (!cut || sc > cut.score) cut = { pid: p.id, score: sc }; }
+    // good players are a last resort: first look only at players a club could actually live without
+    for (const maxOvr of [77, 84, 99]) {
+      for (const p of mine) { if (p.ovr > maxOvr) continue; const imp = releaseImpact(s, p.id); if (!imp.ok || imp.savingsNow < 0.5) continue; const v = Math.max(5, playerValue(s, p.id, teamId, { own: true })); const sc = imp.savingsNow / v; if (!cut || sc > cut.score) cut = { pid: p.id, score: sc }; }
+      if (cut) break;
+    }
     if (!cut) return;
     const p = s.players[cut.pid]; if (p.ovr >= 82) news(s, `${s.teams[teamId].nick} release ${p.last} in cap move`, `The ${s.teams[teamId].name} released ${p.pos} ${p.name} to get under the salary cap.`, teamId, ['contract']);
     releasePlayer(s, cut.pid);
