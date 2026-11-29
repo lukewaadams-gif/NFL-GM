@@ -58,9 +58,9 @@ export function Roster() {
     c.push({
       key: 'act', label: 'Actions', render: p => (
         <span class="row tight" style={{ flexWrap: 'nowrap' }}>
-          {zone === 'A' && season && <button class="btn sm" id={`ps-${p.id}`} onClick={() => moveTo(p.id, 'PS', s)}>To practice squad</button>}
-          {zone === 'A' && p.inj && <button class="btn sm" id={`ir-${p.id}`} onClick={() => moveTo(p.id, 'IR', s)}>To injured reserve</button>}
-          {zone === 'PS' && <button class="btn sm" id={`promote-${p.id}`} onClick={() => moveTo(p.id, 'A', s)}>Promote to active roster</button>}
+          {zone === 'A' && season && <button class="btn sm" id={`ps-${p.id}`} title="Move to the practice squad" onClick={() => moveTo(p.id, 'PS', s)}>To PS</button>}
+          {zone === 'A' && p.inj && <button class="btn sm" id={`ir-${p.id}`} title="Place on injured reserve" onClick={() => moveTo(p.id, 'IR', s)}>To IR</button>}
+          {zone === 'PS' && <button class="btn sm" id={`promote-${p.id}`} title="Sign to the 53-man active roster" onClick={() => moveTo(p.id, 'A', s)}>Promote</button>}
           {zone === 'IR' && p.status === 'IR' && <button class="btn sm" id={`activate-${p.id}`} disabled={(p.inj?.weeksLeft ?? 0) > 0} title={(p.inj?.weeksLeft ?? 0) > 0 ? 'Not healthy yet' : undefined} onClick={() => moveTo(p.id, 'A', s)}>Activate</button>}
           <button class="btn sm danger" id={`release-${p.id}`} onClick={() => setRelease(p.id)}>Release</button>
         </span>
@@ -83,7 +83,7 @@ export function Roster() {
       {problems.length > 0 && <div class="team-warn" role="alert"><b class="warn">Roster problems to fix</b><ul style={{ margin: '4px 0 0', paddingLeft: '18px' }}>{problems.map(x => <li>{x}</li>)}</ul></div>}
       <Panel title="Roster Summary">
         <div class="row" style={{ gap: '18px' }}>
-          <span>Active <b class={season && counts.active > LIMITS.active ? 'bad' : ''}>{counts.active}</b>/{LIMITS.active}</span>
+          <span>Active <b class={season && counts.active > LIMITS.active ? 'bad' : ''}>{counts.active}</b>{season ? `/${LIMITS.active}` : ''}</span>
           <span>Practice squad <b class={counts.ps > LIMITS.ps ? 'bad' : ''}>{counts.ps}</b>/{LIMITS.ps}</span>
           <span>Reserve lists <b>{counts.ir + counts.other}</b></span>
           <span>Total under contract <b>{counts.total}</b>{!season && <span class="muted"> (offseason limit {LIMITS.offseason})</span>}</span>
@@ -92,9 +92,9 @@ export function Roster() {
           <span class="dim small">Drag a player to another panel to move him, or use the buttons in his row.</span>
         </div>
       </Panel>
-      <div class="team-roster" style={{ marginTop: '12px' }}>
+      <div class={`team-roster ${focusOn ? 'wide' : ''}`} style={{ marginTop: '12px' }}>
         <div {...zoneProps('A')}>
-          <Panel title={`Active Roster (${active.length}/${LIMITS.active})`} right={<span class="small muted">Cap <Money v={capTotal(active)} /></span>} flush>
+          <Panel title={season ? `Active Roster (${active.length}/${LIMITS.active})` : `Roster (${active.length}; offseason limit ${LIMITS.offseason})`} right={<span class="small muted">Cap <Money v={capTotal(active)} /></span>} flush>
             <Table rows={active} cols={cols('A')} initialSort="pos" desc={false} rowKey={p => p.id} rowProps={rowProps} empty="No active players." />
           </Panel>
         </div>

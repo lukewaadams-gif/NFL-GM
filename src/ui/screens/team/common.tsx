@@ -17,12 +17,12 @@ export function report(r: { ok: boolean; reason?: string }, okText?: string): bo
 
 /** Seasons left on a player's deal(s) from the current league year on (void years do not count). */
 export function yearsLeft(s: GameState, p: Player): number {
-  const cy = capYear(s); let n = 0;
+  const cy = capYear(s); let n = 0; if (!p.team) return 0;
   for (const c of [p.contract, p.extension]) if (c) for (const y of c.years) if (!y.void && y.y >= cy) n++;
   return n;
 }
 export function contractLine(s: GameState, p: Player): string {
-  const c = p.contract; if (!c) return 'No contract';
+  const c = p.team ? p.contract : undefined; if (!c) return 'No contract';
   const real = c.years.filter(y => !y.void); const last = real.length ? real[real.length - 1].y : c.signed;
   return `${real.length} year${real.length === 1 ? '' : 's'}, $${c.total.toFixed(1)}M total, $${c.apy.toFixed(2)}M a year, through ${last}`;
 }

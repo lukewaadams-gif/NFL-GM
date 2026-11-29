@@ -24,6 +24,10 @@ function Face({ mood }: { mood: number }) {
     </svg>
   );
 }
+function Diff({ a, b }: { a: number; b: number }) {
+  if (Math.abs(a - b) < 0.005) return <span class="dim small">(you match it)</span>;
+  return <span class={a > b ? 'good small' : 'bad small'}>(you are {fmtMoney(Math.abs(a - b), 2)} {a > b ? 'over' : 'under'})</span>;
+}
 function contextFor(s: GameState, p: Player): NegContext {
   if (p.team === s.userTeam && p.contract) return lastContractYear(p.contract) > capYear(s) ? 'extension' : 'resign';
   return 'fa';
@@ -101,10 +105,11 @@ export function ContractScreen({ id }: { id: string }) {
       </div>
       <div class="team-offer">
         <div class="stack">
+          {own && context === 'resign' && <Tags p={p} />}
           <Panel title="Personal Details">
             <KV rows={[
               ['Player', <PlayerLink id={pid} />], ['Position', p.pos], ['Age', Math.floor(p.age)], ['Height / Weight', `${fmtHt(p.ht)}${p.wt ? `, ${p.wt} lb` : ''}`], ['Experience', p.exp ? `${p.exp} season${p.exp === 1 ? '' : 's'}` : 'Rookie'],
-              ['Status', STATUS_LABEL[p.status] ?? p.status], ['Morale', own ? MORALE_LABEL(p.morale) : '-'], ['Current contract', p.contract ? contractLine(s, p) : 'None'],
+              ['Status', STATUS_LABEL[p.status] ?? p.status], ['Morale', own ? MORALE_LABEL(p.morale) : '-'], ['Current contract', p.team && p.contract ? contractLine(s, p) : 'None'],
               ['Free agent class', (() => { const f = playerFreeAgentType(s, pid); return f === 'UFA' ? 'Unrestricted' : f === 'RFA' ? 'Restricted' : 'Exclusive rights'; })()],
             ]} />
           </Panel>
@@ -122,7 +127,6 @@ export function ContractScreen({ id }: { id: string }) {
             ]} />
             {caps.now.top51 && startYear === cy && <div class="small dim" style={{ marginTop: '4px' }}>Offseason: only the 51 largest cap charges count, so a new deal pushes out the smallest one.</div>}
           </Panel>
-          {own && context === 'resign' && <Tags p={p} />}
         </div>
         <div class="stack">
           <div class="grid cols-3">
@@ -189,7 +193,7 @@ export function ContractScreen({ id }: { id: string }) {
                   ['Your offer', <b>{sum.years} year{sum.years > 1 ? 's' : ''}, <Money v={sum.total} d={2} /></b>], ['Average per year', <Money v={sum.apy} d={2} />], ['Guaranteed', <Money v={sum.guaranteed} d={2} />], [`First-year cap hit (${startYear})`, <Money v={hit} d={2} />],
                 ]} />
                 <KV rows={[
-                  ['His demand', <b>{dem.years} year{dem.years > 1 ? 's' : ''}, <Money v={dem.total} d={2} /></b>], ['Average per year', <span><Money v={dem.apy} d={2} /> <span class={sum.apy >= dem.apy ? 'good small' : 'bad small'}>({sum.apy >= dem.apy ? '+' : '-'}{fmtMoney(Math.abs(sum.apy - dem.apy), 2)})</span></span>], ['Guaranteed', <span><Money v={dem.guaranteed} d={2} /> <span class={sum.guaranteed >= dem.guaranteed ? 'good small' : 'bad small'}>({sum.guaranteed >= dem.guaranteed ? '+' : '-'}{fmtMoney(Math.abs(sum.guaranteed - dem.guaranteed), 2)})</span></span>], [`Space left in ${startYear}`, <Money v={roomAfter} d={2} sign />],
+                  ['His demand', <b>{dem.years} year{dem.years > 1 ? 's' : ''}, <Money v={dem.total} d={2} /></b>], ['Average per year', <span><Money v={dem.apy} d={2} /> <Diff a={sum.apy} b={dem.apy} /></span>], ['Guaranteed', <span><Money v={dem.guaranteed} d={2} /> <Diff a={sum.guaranteed} b={dem.guaranteed} /></span>], [`Space left in ${startYear}`, <Money v={roomAfter} d={2} sign />],
                 ]} />
               </div>
               {invalid && <div class="bad" style={{ marginTop: '8px' }} role="alert">{invalid} Change the terms before you submit.</div>}

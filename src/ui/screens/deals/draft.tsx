@@ -9,7 +9,7 @@ import { scoutReport, ACC_LABEL } from '../../../engine/scouting';
 import { nextDraftSeason, teamPlayers, STARTERS } from '../../../engine/value';
 import { rookieContract, capHit, teamCapSummary, playerCapHit } from '../../../engine/cap';
 import { eventDate } from '../../../engine/calendar';
-import { daysBetween, fmtDate, fmtHt, leagueYear } from '../../../engine/util';
+import { daysBetween, addDays, fmtDate, fmtHt, leagueYear } from '../../../engine/util';
 import { useGame, act, toast, go, store } from '../../store';
 import { Panel, Table, Rt, Money, Pill, Bar, PlayerLink, TeamLink, CoachLink, Select, view, posRank, type Col } from '../../kit';
 import { ORD, AssetLine, pickParam } from './common';
@@ -92,7 +92,7 @@ function PreDraft({ s }: { s: GameState }) {
   return (
     <div class="grid cols-3">
       <Panel title={`${season} NFL Draft`}>
-        {known ? <><div class="deals-count">{days}</div><div class="muted center">{days === 1 ? 'day' : 'days'} until the draft opens on {fmtDate(date)}</div></> : <div class="muted">The date of the next draft has not been set.</div>}
+        {known ? <><div class="deals-count">{days}</div><div class="muted center">{days === 0 ? 'The draft opens today. Press Continue to start it.' : `${days === 1 ? 'day' : 'days'} until the draft opens on ${fmtDate(date)}`}</div></> : <div class="muted">The date of the next draft has not been set.</div>}
         <div class="muted" style={{ marginTop: '10px' }}>The Draft Room opens when the draft starts. Until then, set your scouting assignments, build your board and use your pre-draft visits. The draft order is fixed once the season and the playoffs are over.</div>
         <div class="row" style={{ marginTop: '10px' }}><button class="btn" onClick={() => go('board')}>Open my board</button><button class="btn" onClick={() => go('prospects')}>Open the prospect list</button><button class="btn" onClick={() => go('scouting')}>Open assignments</button></div>
       </Panel>
@@ -330,7 +330,7 @@ function PostDraft({ s }: { s: GameState }) {
           ]} />
         </Panel>
       </div>
-      {udfaOpen && <Panel title={`Undrafted free agents (${udfas.length} available)`} flush right={<span class="muted small">Your roster: {rosterCount} of 90. Three-year minimum contracts.{closeDate ? ` The market closes on ${fmtDate(closeDate > s.date ? closeDate : s.date, false)} or a few days after.` : ''} <input id="udfa-q" type="search" placeholder="Name or position" value={q} style={{ width: '140px' }} onInput={e => setQ((e.target as HTMLInputElement).value)} /></span>}>
+      {udfaOpen && <Panel title={`Undrafted free agents (${udfas.length} available)`} flush right={<span class="muted small">Your roster: {rosterCount} of 90. Three-year minimum contracts.{closeDate ? ` The market closes on ${fmtDate(addDays(closeDate, 3), false)}.` : ''} <input id="udfa-q" type="search" placeholder="Name or position" value={q} style={{ width: '140px' }} onInput={e => setQ((e.target as HTMLInputElement).value)} /></span>}>
         <Table key={ql} rows={ql ? udfas.filter(r => r.p.name.toLowerCase().includes(ql) || r.p.pos.toLowerCase() === ql) : udfas} cols={ucols} max={60} maxHeight={420} rowKey={r => r.p.id} empty="Nobody is left." />
       </Panel>}
       {!udfaOpen && s.flags[`udfaClosed_${s.season}`] && <Panel><div class="muted">Undrafted free agency has closed. Unsigned college players are now ordinary free agents or out of football.</div></Panel>}

@@ -39,3 +39,4 @@
 .team-roster table.t th:last-child, .team-roster table.t td:last-child { position: sticky; right: 0; background: var(--panel); box-shadow: -8px 0 8px -8px rgba(0, 0, 0, 0.6); }
 .team-roster table.t th:last-child { background: var(--accent); z-index: 2; }
 .team-roster table.t select { max-width: 190px; padding-block: 1px; }
+@media (min-width: 1101px) { .team-roster.wide { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); } }

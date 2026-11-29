@@ -187,6 +187,9 @@ export function TradeScreen(props: { team?: string; pid?: string; id?: string })
   const lockedKind: 'incoming' | 'sent' | null = !editing && source?.status === 'pending' ? (source.to === user ? 'incoming' : 'sent') : null;
   const locked = !!lockedKind;
   const open = T.tradeWindowOpen(s);
+  // an untouched copy of the other club's own pending offer: they already said yes to this
+  const theirOffer = !!source && source.status === 'pending' && source.to === user && editing
+    && JSON.stringify(userSides(s, source).mine) === JSON.stringify(deal.mine) && JSON.stringify(userSides(s, source).theirs) === JSON.stringify(deal.theirs);
   const setDeal = (d: Deal) => { setDealRaw(d); setMiw(null); setNotice(null); saved = { ...d, sourceId: undefined }; };
   const other = deal.other;
 
@@ -268,7 +271,8 @@ export function TradeScreen(props: { team?: string; pid?: string; id?: string })
   return (
     <div class="stack">
       {!open && <Panel><div class="warn bold">Trades are closed. The trade deadline passed on {fmtDate(deadline)}; deals can be made again when the new league year opens on {fmtDate(eventDate(s, 'leagueYear'))}. You can still look at rosters and plan a deal.</div></Panel>}
-      {notice && <Panel><div class="row"><span class="good grow">{notice}</span><button class="btn sm" onClick={() => go('tradepending')}>Open pending offers</button></div></Panel>}
+      {notice && <Panel><div class="row"><span class="good grow">{notice}</span>{s.draft && !s.draft.done && <button class="btn sm primary" id="trade-back-draft" onClick={() => go('draft')}>Return to the Draft Room</button>}<button class="btn sm" onClick={() => go('tradepending')}>Open pending offers</button></div></Panel>}
+      {!notice && s.draft && !s.draft.done && <Panel><div class="row"><span class="grow muted">The draft is waiting for you.</span><button class="btn sm" id="trade-back-draft" onClick={() => go('draft')}>Return to the Draft Room</button></div></Panel>}
       {lockedKind === 'incoming' && <Panel><div class="row"><span class="grow"><b>Offer from the {s.teams[other].name}</b>{source?.note ? <span class="muted"> — {source.note}</span> : null}{source?.respondBy ? <span class="muted"> Answer by {fmtDate(source.respondBy)}.</span> : null}</span>
         <button class="btn primary" id="trade-accept" disabled={!open} onClick={accept}>Accept</button><button class="btn danger" id="trade-reject" onClick={reject}>Reject</button><button class="btn" id="trade-counter" onClick={() => setEditing(true)}>Edit into a counter-offer</button></div></Panel>}
       {lockedKind === 'sent' && <Panel><div class="row"><span class="grow"><b>Your offer to the {s.teams[other].name} is awaiting their reply.</b> <span class="muted">They answer the morning after you send it.</span></span><button class="btn danger" id="trade-withdraw" onClick={withdraw}>Withdraw</button></div></Panel>}
@@ -284,7 +288,7 @@ export function TradeScreen(props: { team?: string; pid?: string; id?: string })
             <div class="stack" style={{ gap: '8px' }}>
               <div>{say(user, deal.mine)}<br />{say(other, deal.theirs)}</div>
               {calc.blockers.length > 0 && <div class="bad">{calc.blockers.map(b => <div>Cannot go through: {b}</div>)}</div>}
-              {lockedKind !== 'incoming' && <div><div class="small muted">{gm ? `${gm}, ${s.teams[other].nick} general manager` : `${s.teams[other].nick} general manager`}</div><div class="speech">{calc.reaction}</div></div>}
+              {lockedKind !== 'incoming' && <div><div class="small muted">{gm ? `${gm}, ${s.teams[other].nick} general manager` : `${s.teams[other].nick} general manager`}</div><div class="speech">{theirOffer && !calc.blockers.length ? 'This is the offer we made. Say yes and we have a deal.' : calc.reaction}</div></div>}
               {miw && <div>
                 <div class="small muted">What it would take</div>
                 <div class="speech">{miw.status === 'fair' ? 'This deal is acceptable as it stands. ' : ''}{miw.text}</div>
@@ -298,9 +302,10 @@ export function TradeScreen(props: { team?: string; pid?: string; id?: string })
             </div>
           )}
           {!locked && <div class="row" style={{ marginTop: '10px' }}>
-            <button class="btn" id="trade-makework" disabled={empty || !open} onClick={makeWork}>Make this work now</button>
-            {calc.acceptable && <button class="btn primary" id="trade-complete" disabled={!open} onClick={complete}>Complete trade</button>}
-            <button class="btn" id="trade-submit" disabled={empty || !open || calc.blockers.length > 0} onClick={submit}>Submit offer</button>
+            <button class="btn" id="trade-makework" disabled={empty || !open || theirOffer} onClick={makeWork}>Make this work now</button>
+            {theirOffer ? <button class="btn primary" id="trade-accept" disabled={!open} onClick={accept}>Accept their offer</button>
+              : calc.acceptable && <button class="btn primary" id="trade-complete" disabled={!open} onClick={complete}>Complete trade</button>}
+            <button class="btn" id="trade-submit" disabled={empty || !open || calc.blockers.length > 0 || theirOffer} title={theirOffer ? 'Change the deal first: this is still their offer' : undefined} onClick={submit}>Submit offer</button>
             <button class="btn" id="trade-clear" disabled={empty} onClick={clear}>Clear</button>
           </div>}
           {!locked && !empty && <div class="dim small" style={{ marginTop: '6px' }}>"Make this work now" asks the other general manager what he needs today. "Submit offer" leaves it with him: the answer comes tomorrow morning.</div>}

@@ -73,7 +73,7 @@ function Summary({ p }: { p: Player }) {
             ['Drafted', draftLine(p)],
             ['Team', <TeamLink id={p.team} full />],
             ['Acquired', p.team ? `${p.acquired ? fmtDate(p.acquired, false) : 'Before this career'}${p.yearsWithTeam ? ` · ${p.yearsWithTeam} season${p.yearsWithTeam === 1 ? '' : 's'} with the club` : ''}` : '-'],
-            ['Contract', p.contract ? <a class="link" onClick={() => go('contract', { id: p.id })}>{contractLine(s, p)}</a> : 'None'],
+            ['Contract', p.team && p.contract ? <a class="link" onClick={() => go('contract', { id: p.id })}>{contractLine(s, p)}</a> : 'None'],
             ['Role expectation', ROLE_LABEL[p.role ?? ''] ?? '-'],
           ]} />
         </Panel>
@@ -176,14 +176,14 @@ function FifthYear({ p }: { p: Player }) {
       {!o.eligible && <div class="muted small" style={{ marginTop: '6px' }}>{o.reason}</div>}
       <div class="row" style={{ marginTop: '8px' }}>
         <button id="fyo-exercise" class="btn primary" disabled={!o.eligible} onClick={() => { const r = act(st => { const x = exerciseFifthYearOption(st, p.id); if (st.players[p.id].contract?.fifthYearOption === 'exercised') tx(st, p.team, 'option', `${st.teams[p.team!].nick} exercise the fifth-year option on ${p.pos} ${p.name} (${fmtMoney(x.value, 2)})`, [p.id]); return x; }); toast(s.players[p.id].contract?.fifthYearOption === 'exercised' ? `Option exercised: ${fmtMoney(r.value, 2)} for ${r.year}.` : r.reason ?? 'The option could not be exercised.'); }}>Exercise fifth-year option</button>
-        <button id="fyo-decline" class="btn" onClick={() => { act(st => declineFifthYearOption(st, p.id)); toast('Fifth-year option declined.'); }}>Decline option</button>
+        <button id="fyo-decline" class="btn" disabled={!o.eligible} onClick={() => { act(st => declineFifthYearOption(st, p.id)); toast('Fifth-year option declined.'); }}>Decline option</button>
       </div>
     </Panel>
   );
 }
 
 function ContractTab({ p, onRelease }: { p: Player; onRelease: () => void }) {
-  const s = useGame(); const own = p.team === s.userTeam; const c = p.contract; const cy = capYear(s);
+  const s = useGame(); const own = p.team === s.userTeam; const c = p.team ? p.contract : undefined; const cy = capYear(s);
   if (!c) return (
     <Panel title="Contract">
       <div class="row"><span>{p.name} is not under contract.</span>{p.status === 'FA' && <button id="ct-talk" class="btn primary" onClick={() => go('contract', { id: p.id })}>Open contract talks</button>}</div>
@@ -240,7 +240,7 @@ function StatsTab({ p }: { p: Player }) {
       <Panel title="Simulated Statistics" flush>
         <StatTable first="Season" cols={SIM_COLS} empty="He has not played in a simulated game yet." rows={keys.map(k => ({ label: k.endsWith('P') ? `${k.slice(0, -1)} playoffs` : k, line: p.stats[k] }))} />
       </Panel>
-      <Panel title="Real-Life Statistics" right={<span class="small dim">Actual seasons before this career began</span>} flush>
+      <Panel title="Real-Life Statistics" right={<span class="small dim">Actual NFL seasons from the record books</span>} flush>
         <StatTable first="Season" cols={REAL_COLS} empty="No real-life statistics on file for him." rows={Object.keys(real).sort().map(k => ({ label: k, line: real[k] }))} />
       </Panel>
     </div>

@@ -11,7 +11,8 @@
 .deals-offer { border: 1px solid var(--line); border-radius: 5px; padding: 8px 10px; margin-bottom: 8px; background: color-mix(in srgb, var(--panel2) 50%, transparent); }
 .deals-offerrow { display: flex; gap: 10px; align-items: center; padding: 5px 0; border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
 .deals-wrap { white-space: normal; }
-td .deals-wrap, td.deals-wrap { white-space: normal; min-width: 240px; }
+table.t td.deals-wrap, table.t td .deals-wrap { white-space: normal; }
+table.t td.deals-wrap { min-width: 220px; }
 .deals-grades { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; }
 .deals-stage { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; padding: 3px 8px; border-left: 3px solid var(--line2); }
 .deals-stage.on { border-left-color: var(--good); background: color-mix(in srgb, var(--good) 9%, transparent); }

@@ -55,7 +55,7 @@ function baseCols(s: GameState, team: boolean): Col<Row>[] {
     { key: 'pot', label: 'POT', title: 'Potential', align: 'r', sort: r => r.pot, render: r => <Rt v={r.pot} dim /> },
   ];
   if (team) c.push({ key: 'team', label: 'Team', sort: r => r.p.team ?? 'ZZZ', render: r => <TeamLink id={r.p.team} /> },
-    { key: 'cap', label: `${cy} Cap`, title: 'Cap hit this league year', align: 'r', sort: r => playerCapHit(r.p, cy), render: r => (r.p.contract ? <Money v={playerCapHit(r.p, cy)} d={2} /> : <span class="dim">-</span>) },
+    { key: 'cap', label: `${cy} Cap`, title: 'Cap hit this league year', align: 'r', sort: r => (r.p.team ? playerCapHit(r.p, cy) : 0), render: r => (r.p.team && r.p.contract ? <Money v={playerCapHit(r.p, cy)} d={2} /> : <span class="dim">-</span>) },
     { key: 'yrs', label: 'Yrs', title: 'Contract years left including this one', align: 'r', sort: r => yearsLeft(s, r.p), render: r => yearsLeft(s, r.p) || '-' });
   c.push({ key: 'stat', label: `${s.season} Season`, render: r => <span class="muted">{keyStat(r.p, s.season) || keyStat(r.p, s.season - 1)}</span> });
   return c;
